@@ -37,6 +37,8 @@ jobs:
     steps:
       - name: ریپو حاصل کریں
         uses: actions/checkout@v4
+        with:
+          fetch-depth: 0
 
       - name: زِپ چیک، اَن زِپ اور فالتو زِپ ڈیلیٹ
         shell: python
@@ -125,6 +127,7 @@ jobs:
         run: |
           git config user.name  "github-actions[bot]"
           git config user.email "41898283+github-actions[bot]@users.noreply.github.com"
+          python3 .github/zipguard.py || touch /tmp/zg_fail   # 🛡️ زپ کا چوکیدار: پرانی زپ main کا نیا کام نہ مٹائے + جانچ
           if git diff --cached --quiet; then
             echo "کوئی تبدیلی نہیں"
             exit 0
@@ -142,3 +145,9 @@ jobs:
           gh api -X POST "repos/${{ github.repository }}/pages/builds" >/dev/null \
             && echo "✅ Pages پبلش شروع — 1-2 منٹ میں نیا ورژن لائیو" \
             || echo "ℹ️ Pages کا حکم نہیں گیا (شاید Pages کسی اور طریقے سے چلتا ہے) — فائلیں پھر بھی ریپو میں لگ گئی ہیں"
+
+      - name: 🛡️ زپ کا چوکیدار — نتیجہ
+        if: always()
+        run: |
+          if [ -f /tmp/zg_fail ]; then echo "::error::❌ زپ کی جانچ ناکام — کوئی فائل نہیں لگی؛ درست زپ دوبارہ اپلوڈ کریں (تفصیل اوپر)"; exit 1; fi
+          echo "✅ زپ کا چوکیدار: سب ٹھیک"
