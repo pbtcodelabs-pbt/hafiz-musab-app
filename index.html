@@ -2019,7 +2019,7 @@ body #welcomeOverlay #wlcVerTag2{display:inline-block;margin:3px 0 0!important;f
 </style>
 </head>
 <body>
-<!-- HFZ0312TH049 (ہیلپ ڈیسک #534): ایک ہی نیا اسلامی اسپلیش — کھلتے ہی، پرانا سفید لوگو / الگ بسم اللہ صفحہ ختم -->
+<!-- HFZ0312TH050 (ہیلپ ڈیسک #534): ایک ہی نیا اسلامی اسپلیش — کھلتے ہی، پرانا سفید لوگو / الگ بسم اللہ صفحہ ختم -->
 <style id="hfz534css">
 #hz534{position:fixed;inset:0;z-index:2147480000;background:#012a1b;display:flex;align-items:center;justify-content:center;overflow:hidden;transition:opacity .45s}
 #hz534.out{opacity:0;pointer-events:none}
@@ -2040,13 +2040,53 @@ body #welcomeOverlay #wlcVerTag2{display:inline-block;margin:3px 0 0!important;f
 #hz534 .st b{display:block;font-size:clamp(13px,4vw,18px);line-height:1.8}#hz534 .st b em{font-style:normal;direction:ltr;unicode-bidi:isolate;display:inline-block;color:#fde047;font-family:Arial,sans-serif;font-weight:800}
 #hz534 .pb{height:10px;border-radius:9px;background:rgba(255,255,255,.22);overflow:hidden;margin-top:.35em}
 #hz534 .pb i{display:block;height:100%;width:3%;border-radius:9px;background:linear-gradient(90deg,#16a34a,#4ade80);transition:width .3s}
+#hz534 .on[hidden],#hz534 .st[hidden]{display:none!important}
+#hz534 .mid{justify-content:center!important}
+#hz534 .rm050{width:100%;box-sizing:border-box;background:linear-gradient(rgba(0,40,24,.82),rgba(0,25,15,.88));border:2px solid #d4af37;border-radius:18px;padding:.55em .7em;text-align:center;direction:rtl;color:#fff;box-shadow:0 0 18px rgba(212,175,55,.35);font-family:'Jameel-Noori.N','JN',serif}
+.rm050 .t{color:#fde68a;font-size:clamp(15px,4.6vw,21px);line-height:1.7;font-weight:700}
+.rm050 .d{font:700 clamp(12px,3.6vw,15px)/1.5 Arial,sans-serif;color:#d1fae5}
+.rm050 .cd{margin:.2em 0;font-size:clamp(12px,3.7vw,17px);line-height:1.8;color:#fff;white-space:nowrap}
+.rm050 .cd b{font:800 1.05em Arial,sans-serif;color:#fde047;padding:0 .12em}
+.rm050 .du{font-size:clamp(12px,3.7vw,16px);line-height:1.8;color:#bbf7d0}
+#hz534 .vsm{position:absolute;left:0;right:0;bottom:1.2%;text-align:center;font:700 clamp(9px,2.6vw,11px) Arial,sans-serif;letter-spacing:.08em;color:rgba(255,243,196,.75);direction:ltr}
+.hh-rm050{margin:10px 14px 0;padding:8px 10px;border:2px solid #d4af37;border-radius:16px;background:linear-gradient(135deg,#0e6b43,#0b3d2e);color:#fff;text-align:center;direction:rtl}
+.hh-rm050 .t{color:#fde68a;font-size:15px;line-height:1.7}.hh-rm050 .t small{font:700 11px Arial,sans-serif;color:#d1fae5;margin-right:6px}
+.hh-rm050 .cd{font-size:15px;line-height:1.8}.hh-rm050 .cd b{font:800 16px Arial,sans-serif;color:#fde047;padding:0 2px}
+.hh-rm050 .du{font-size:12px;line-height:1.7;color:#bbf7d0}
 </style>
 <div id="hz534" aria-hidden="true"><div class="bx"><div class="veil"></div><div class="glow"></div><div class="lp l"></div><div class="lp r"></div>
-<div class="mid"><span class="on" id="hz534on"><i></i><span>Online</span></span><span class="vc" id="hz534vc">HFZ0312TH049</span>
-<div class="st"><b id="hz534tx">📖 ایپ تیار ہو رہی ہے: <em id="hz534pc">3%</em></b><div class="pb"><i id="hz534pb"></i></div></div></div></div></div>
+<div class="mid"><div class="rm050"><div class="t">🌙 یکم رمضان المبارک 1448ھ</div><div class="d" dir="ltr">Mon, 8 Feb 2027</div><div class="cd" data-rmcd="1">—</div><div class="du">اللہ پاک ہمیں رمضان کی رحمتیں، برکتیں اور سعادتیں نصیب فرمائے</div></div>
+<span class="on" id="hz534on" hidden><i></i><span>Online</span></span><div class="st" hidden><b id="hz534tx"><em id="hz534pc"></em></b><div class="pb"><i id="hz534pb"></i></div></div></div>
+<div class="vsm" id="hz534vc">HFZ0312TH050</div></div></div>
+<script id="hfz050rm">
+/* HFZ0312TH050 (مالک کا حکم): یکم رمضان 1448ھ (ام القریٰ: پیر 8 فروری 2027) تک الٹی گنتی — اسپلیش اور ہوم پر */
+(function(){
+  var TGT = Date.parse('2027-02-08T00:00:00+05:00');
+  function txt(){
+    var ms = TGT - Date.now();
+    if(ms <= 0) return ms > -30*864e5 ? '🌙 رمضان مبارک!' : '';
+    var now = new Date(), t = new Date(TGT), m = (t.getFullYear()-now.getFullYear())*12 + t.getMonth()-now.getMonth(), a = new Date(now);
+    a.setMonth(a.getMonth()+m); if(a > t){ m--; a = new Date(now); a.setMonth(a.getMonth()+m); }
+    var r = t - a, d = Math.floor(r/864e5); r -= d*864e5; var h = Math.floor(r/36e5); r -= h*36e5; var mi = Math.floor(r/6e4), se = Math.floor((r - mi*6e4)/1e3);
+    var out = (m ? '<b>'+m+'</b> ماہ ' : '') + '<b>'+d+'</b> دن <b>'+h+'</b> گھنٹے <b>'+mi+'</b> منٹ <b>'+se+'</b> سیکنڈ باقی';
+    return out;
+  }
+  function home(){
+    var b = document.querySelector('.hh-home .hh-banner'); if(!b || document.getElementById('hhRm050')) return;
+    if(TGT - Date.now() < -30*864e5) return;
+    var d = document.createElement('div'); d.className = 'hh-rm050'; d.id = 'hhRm050';
+    d.innerHTML = '<div class="t">🌙 یکم رمضان المبارک 1448ھ <small dir="ltr">8 Feb 2027</small></div><div class="cd" data-rmcd="1">—</div><div class="du">اللہ پاک ہمیں رمضان کی رحمتیں، برکتیں اور سعادتیں نصیب فرمائے</div>';
+    b.parentNode.insertBefore(d, b.nextSibling);
+  }
+  function tick(){ var t = txt(); document.querySelectorAll('[data-rmcd]').forEach(function(e){ if(e.innerHTML !== t) e.innerHTML = t; }); }
+  function go(){ home(); tick(); }
+  if(document.readyState === 'loading') document.addEventListener('DOMContentLoaded', go); else go();
+  tick(); setInterval(tick, 1000);
+})();
+</script>
 <script id="hfz534js">
 (function(){
-  var T0 = Date.now(), p = 3, done = false, au = null, MIN = 2600;
+  var T0 = Date.now(), p = 3, done = false, au = null, MIN = 4500;
   function $(i){ return document.getElementById(i); }
   function set(v){ p = Math.max(p, Math.min(100, v)); var b = $('hz534pb'), c = $('hz534pc'); if(b) b.style.width = p + '%'; if(c) c.textContent = Math.round(p) + '%'; }
   function net(){ var o = $('hz534on'); if(!o) return; var on = navigator.onLine !== false; o.classList.toggle('off', !on); o.lastChild.textContent = on ? 'Online' : 'Offline'; }
@@ -2324,7 +2364,7 @@ body #welcomeOverlay #wlcVerTag2{display:inline-block;margin:3px 0 0!important;f
   <div style="display:none" id="splashNetStatus"><span class="net-dot online" id="splashNetDot"></span><span id="splashNetLabel">آن لائن</span></div>
   <div class="status-block" style="margin-top:10px;">
     <span class="ver-pill" id="splashVerPill">Online</span>
-    <span class="ver-code" id="splashVerCode">HFZ0312TH049</span>
+    <span class="ver-code" id="splashVerCode">HFZ0312TH050</span>
   </div>
 </div>
 
@@ -5576,7 +5616,7 @@ function startApp(){
   if(typeof cancelWlcAutoStart==='function')cancelWlcAutoStart();
   const wl=document.getElementById('welcomeOverlay');
   wl.style.transition='opacity .5s';wl.style.opacity='0';
-  setTimeout(()=>{wl.style.display='none';initApp();},500);   /* HFZ0312TH049 (#534): «شروع کریں» → سیدھا تلاوت کا صفحہ — پرانا الگ بسم اللہ صفحہ (runSplash) نہیں */
+  setTimeout(()=>{wl.style.display='none';initApp();},500);   /* HFZ0312TH050 (#534): «شروع کریں» → سیدھا تلاوت کا صفحہ — پرانا الگ بسم اللہ صفحہ (runSplash) نہیں */
 }
 function runSplash(){
   document.getElementById('splash').style.display='flex';
@@ -6054,9 +6094,9 @@ function plOnEnded(){
 // ── ورژن کوڈ کا قاعدہ (مالک کی ہدایت): HFZ + تاریخ + مہینہ + دن کے دو حروف + تین ہندسوں کا سیریل ──
 //    مثال: HFZ610TU018 = 6 اکتوبر، منگل (TU)، سیریل 012 — اگلا ورژن 013، پھر 014، 015… (سیریل کبھی دوبارہ شروع نہیں ہوتا)
 //    دن: MO پیر، TU منگل، WE بدھ، TH جمعرات، FR جمعہ، SA ہفتہ، SU اتوار — زِپ کا نام بھی یہی: HFZ610TU018.zip
-const APP_VERSION='HFZ0312TH049';
-const UPDATE_NOTE='🌙 نیا اسلامی اسپلیش (بسم اللہ کی آواز کے ساتھ)، نیا ہوم (چار بٹن ایک قطار، شیڈول کی پٹی اور اصل گنتی)، تلاوت کا صفحہ ہلکے سفید / سبز انداز میں';
-const APP_VERSION_DISPLAY='HFZ0312TH049';
+const APP_VERSION='HFZ0312TH050';
+const UPDATE_NOTE='🌙 اسپلیش اور ہوم پر یکم رمضان المبارک 1448ھ (8 فروری 2027) کی الٹی گنتی — ماہ، دن، گھنٹے، منٹ؛ ورژن نیچے چھوٹا';
+const APP_VERSION_DISPLAY='HFZ0312TH050';
 
 // ══ ONLINE / OFFLINE INDICATOR + VERSION BADGE ══
 function updateNetStatus(){
@@ -6087,7 +6127,7 @@ updateNetStatus();
 // تو یہ خودکار ٹائمر رک جائے گا، تاکہ درمیان میں اچانک ہوم پیج پر نہ اچھل جائے ══
 let _wlcAutoTimer=null;
 function scheduleWlcAutoStart(){
-  clearTimeout(_wlcAutoTimer); return;   /* HFZ0312TH049 (#534 / #528): ہوم اب پورا ڈیش بورڈ ہے — خود سے تلاوت پر نہیں جاتا؛ صرف «شروع کریں» سے */
+  clearTimeout(_wlcAutoTimer); return;   /* HFZ0312TH050 (#534 / #528): ہوم اب پورا ڈیش بورڈ ہے — خود سے تلاوت پر نہیں جاتا؛ صرف «شروع کریں» سے */
   _wlcAutoTimer=setTimeout(()=>{ if(typeof startApp==='function') startApp(); },6500);
 }
 function cancelWlcAutoStart(){
@@ -6965,7 +7005,7 @@ var VT=(function(){
     AppUpd.waiting('براہِ کرم انتظار کریں، کام روک دیں — ورژن: \u2066'+(V||'—')+' → '+(nv||'…')+'\u2069');
   }
   function showDone(oldV){AppUpd.done(oldV,V,(typeof UPDATE_NOTE!=='undefined')?UPDATE_NOTE:'');}
-  window.hfzUpdateDemo=function(step){if(step==='done')showDone('HFZ1910MO032');else showBar('HFZ0312TH049');}; // جانچ کے لیے
+  window.hfzUpdateDemo=function(step){if(step==='done')showDone('HFZ1910MO032');else showBar('HFZ0312TH050');}; // جانچ کے لیے
   function checkSeen(){
     let old='';try{old=localStorage.getItem(KEY)||'';localStorage.setItem(KEY,V);}catch(e){}
     if(old&&V&&old!==V)showDone(old);
@@ -7387,8 +7427,8 @@ if('serviceWorker' in navigator){
 })();
 </script>
 
-<script src="https://pbtcodelabs-pbt.github.io/help/widget.js" data-app="hafiz-musab-app" data-ver="HFZ0312TH049" defer></script> <!-- 🆘 HFZ0511TH042: PBT Help Desk -->
-<!-- HFZ0312TH049 (#528): ہوم کا نیا ڈیزائن — چار بٹن ایک قطار، خوش آمدید، شیڈول کی پٹی، اصل گنتی -->
+<script src="https://pbtcodelabs-pbt.github.io/help/widget.js" data-app="hafiz-musab-app" data-ver="HFZ0312TH050" defer></script> <!-- 🆘 HFZ0511TH042: PBT Help Desk -->
+<!-- HFZ0312TH050 (#528): ہوم کا نیا ڈیزائن — چار بٹن ایک قطار، خوش آمدید، شیڈول کی پٹی، اصل گنتی -->
 <style id="hfz528css">
 .hh-home .hh-head{padding-bottom:10px!important}
 .hh-home .hh-banner{height:118px}
@@ -7449,7 +7489,7 @@ if('serviceWorker' in navigator){
   document.addEventListener('visibilitychange',function(){if(!document.hidden)draw();});
 })();
 </script>
-<!-- HFZ0312TH049 (#533): تلاوت کا صفحہ — ہلکا سفید / سبز انداز، اردو عنوان (سب بٹن اور کام ویسے) -->
+<!-- HFZ0312TH050 (#533): تلاوت کا صفحہ — ہلکا سفید / سبز انداز، اردو عنوان (سب بٹن اور کام ویسے) -->
 <style id="hfz533css">
 body #app{background:linear-gradient(#f3f8f4,#e9f2ec)!important}
 body #app #topBar{background:linear-gradient(135deg,#0e6b43,#0b3d2e)!important;border-bottom:2px solid #d4af37!important}
