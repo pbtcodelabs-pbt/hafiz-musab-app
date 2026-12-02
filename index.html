@@ -2019,7 +2019,7 @@ body #welcomeOverlay #wlcVerTag2{display:inline-block;margin:3px 0 0!important;f
 </style>
 </head>
 <body>
-<!-- HFZ0312TH051 (ہیلپ ڈیسک #534): ایک ہی نیا اسلامی اسپلیش — کھلتے ہی، پرانا سفید لوگو / الگ بسم اللہ صفحہ ختم -->
+<!-- HFZ0312TH052 (ہیلپ ڈیسک #534): ایک ہی نیا اسلامی اسپلیش — کھلتے ہی، پرانا سفید لوگو / الگ بسم اللہ صفحہ ختم -->
 <style id="hfz534css">
 #hz534{position:fixed;inset:0;z-index:2147480000;background:#012a1b;display:flex;align-items:center;justify-content:center;overflow:hidden;transition:opacity .45s}
 #hz534.out{opacity:0;pointer-events:none}
@@ -2063,14 +2063,34 @@ body #welcomeOverlay #wlcVerTag2{display:inline-block;margin:3px 0 0!important;f
 .hh-rm050 .du{font-size:12px;line-height:1.7;color:#bbf7d0}
 </style>
 <div id="hz534" aria-hidden="true"><div class="bx"><div class="veil"></div><div class="glow"></div><div class="lp l"></div><div class="lp r"></div>
-<div class="mid"><div class="rm050"><div class="t">🌙 یکم رمضان المبارک 1448ھ</div><div class="d" dir="ltr">Mon, 8 Feb 2027</div><div class="cd" data-rmcd="1">—</div><div class="du">اللہ پاک ہمیں رمضان کی رحمتیں، برکتیں اور سعادتیں نصیب فرمائے</div></div>
+<div class="mid"><div class="rm050"><div class="t" data-rmt="1">🌙 یکم رمضان المبارک 1448ھ</div><div class="d" dir="ltr" data-rmg="1">Mon, 8 Feb 2027</div><div class="cd" data-rmcd="1">—</div><div class="du">اللہ پاک ہمیں رمضان کی رحمتیں، برکتیں اور سعادتیں نصیب فرمائے</div></div>
 <span class="on" id="hz534on" hidden><i></i><span>Online</span></span><div class="st" hidden><b id="hz534tx"><em id="hz534pc"></em></b><div class="pb"><i id="hz534pb"></i></div></div></div>
-<div class="vsm" id="hz534vc">HFZ0312TH051</div></div></div>
+<div class="vsm" id="hz534vc">HFZ0312TH052</div></div></div>
 <script id="hfz050rm">
-/* HFZ0312TH051 (مالک کا حکم): یکم رمضان 1448ھ (ام القریٰ: پیر 8 فروری 2027) تک الٹی گنتی — اسپلیش اور ہوم پر */
+/* HFZ0312TH052 (مالک کا حکم): یکم رمضان 1448ھ (ام القریٰ: پیر 8 فروری 2027) تک الٹی گنتی — اسپلیش اور ہوم پر */
 (function(){
-  var TGT = Date.parse('2027-02-08T00:00:00+05:00');
+  var TGT = Date.parse('2027-02-08T00:00:00+05:00'), HY = 1448, CK = '';
+  /* HFZ0312TH052 (مالک کا حکم — «مثال نہیں، اصل حساب»): یکم رمضان ہر بار خود حساب سے — وہی ہجری تقویم (ام القریٰ) اور وہی
+     دن آگے / پیچھے کی سیٹنگ (hfzHijriAdj، ڈیفالٹ 0) جو ہوم کی ہجری تاریخ میں ہے؛ ہوم کی تاریخ اور گنتی ہمیشہ ایک۔ ہر سال اگلا رمضان خود۔ */
+  function adj(){ var v = NaN; try{ v = parseInt(localStorage.getItem('hfzHijriAdj'), 10); }catch(e){} return (v >= -2 && v <= 1) ? v : 0; }
+  function hj(dt){ try{ var o = {}; new Intl.DateTimeFormat('en-u-ca-islamic-umalqura-nu-latn', { day:'numeric', month:'numeric', year:'numeric' }).formatToParts(dt).forEach(function(x){ if(x.type !== 'literal') o[x.type] = parseInt(x.value, 10); }); return (o.year > 1300 && o.year < 1700) ? o : null; }catch(e){ return null; } }
+  function calc(){
+    var a = adj(), n = new Date(), key = a + '|' + n.getFullYear() + '-' + n.getMonth() + '-' + n.getDate(); if(key === CK) return; CK = key;
+    for(var i = 0; i < 420; i++){
+      var g = new Date(n.getFullYear(), n.getMonth(), n.getDate() + i, 12), h = hj(new Date(g.getFullYear(), g.getMonth(), g.getDate() + a, 12));
+      if(!h) return;
+      if(h.month === 9 && h.day === 1){
+        TGT = new Date(g.getFullYear(), g.getMonth(), g.getDate(), 0, 0, 0).getTime(); HY = h.year;
+        var gs = g.toLocaleDateString('en-GB', { weekday:'short', day:'numeric', month:'short', year:'numeric' }).replace(/^(\w+)/, '$1,').replace(',,', ',');
+        document.querySelectorAll('[data-rmt]').forEach(function(e){ e.textContent = '🌙 یکم رمضان المبارک ' + HY + 'ھ'; });
+        document.querySelectorAll('[data-rmg]').forEach(function(e){ e.textContent = gs; });
+        return;
+      }
+    }
+  }
   function txt(){
+    calc(); var a0 = adj(), n0 = new Date(), h0 = hj(new Date(n0.getFullYear(), n0.getMonth(), n0.getDate() + a0, 12));
+    if(h0 && h0.month === 9) return '🌙 رمضان المبارک — ' + h0.day + ' واں روزہ — رمضان مبارک!';
     var ms = TGT - Date.now();
     if(ms <= 0) return ms > -30*864e5 ? '🌙 رمضان مبارک!' : '';
     var now = new Date(), t = new Date(TGT), m = (t.getFullYear()-now.getFullYear())*12 + t.getMonth()-now.getMonth(), a = new Date(now);
@@ -2083,8 +2103,8 @@ body #welcomeOverlay #wlcVerTag2{display:inline-block;margin:3px 0 0!important;f
     var b = document.querySelector('.hh-home .hh-banner'); if(!b || document.getElementById('hhRm050')) return;
     if(TGT - Date.now() < -30*864e5) return;
     var d = document.createElement('div'); d.className = 'hh-rm050'; d.id = 'hhRm050';
-    d.innerHTML = '<div class="t">🌙 یکم رمضان المبارک 1448ھ <small dir="ltr">8 Feb 2027</small></div><div class="cd" data-rmcd="1">—</div><div class="du">اللہ پاک ہمیں رمضان کی رحمتیں، برکتیں اور سعادتیں نصیب فرمائے</div>';
-    b.parentNode.insertBefore(d, b.nextSibling);
+    d.innerHTML = '<div class="t"><span data-rmt="1">🌙 یکم رمضان المبارک 1448ھ</span> <small dir="ltr" data-rmg="1">8 Feb 2027</small></div><div class="cd" data-rmcd="1">—</div><div class="du">اللہ پاک ہمیں رمضان کی رحمتیں، برکتیں اور سعادتیں نصیب فرمائے</div>';
+    b.parentNode.insertBefore(d, b.nextSibling); CK = '';
   }
   function tick(){ var t = txt(); document.querySelectorAll('[data-rmcd]').forEach(function(e){ if(e.innerHTML !== t) e.innerHTML = t; }); }
   function go(){ home(); tick(); }
@@ -2372,7 +2392,7 @@ body #welcomeOverlay #wlcVerTag2{display:inline-block;margin:3px 0 0!important;f
   <div style="display:none" id="splashNetStatus"><span class="net-dot online" id="splashNetDot"></span><span id="splashNetLabel">آن لائن</span></div>
   <div class="status-block" style="margin-top:10px;">
     <span class="ver-pill" id="splashVerPill">Online</span>
-    <span class="ver-code" id="splashVerCode">HFZ0312TH051</span>
+    <span class="ver-code" id="splashVerCode">HFZ0312TH052</span>
   </div>
 </div>
 
@@ -5624,7 +5644,7 @@ function startApp(){
   if(typeof cancelWlcAutoStart==='function')cancelWlcAutoStart();
   const wl=document.getElementById('welcomeOverlay');
   wl.style.transition='opacity .5s';wl.style.opacity='0';
-  setTimeout(()=>{wl.style.display='none';initApp();},500);   /* HFZ0312TH051 (#534): «شروع کریں» → سیدھا تلاوت کا صفحہ — پرانا الگ بسم اللہ صفحہ (runSplash) نہیں */
+  setTimeout(()=>{wl.style.display='none';initApp();},500);   /* HFZ0312TH052 (#534): «شروع کریں» → سیدھا تلاوت کا صفحہ — پرانا الگ بسم اللہ صفحہ (runSplash) نہیں */
 }
 function runSplash(){
   document.getElementById('splash').style.display='flex';
@@ -6102,9 +6122,9 @@ function plOnEnded(){
 // ── ورژن کوڈ کا قاعدہ (مالک کی ہدایت): HFZ + تاریخ + مہینہ + دن کے دو حروف + تین ہندسوں کا سیریل ──
 //    مثال: HFZ610TU018 = 6 اکتوبر، منگل (TU)، سیریل 012 — اگلا ورژن 013، پھر 014، 015… (سیریل کبھی دوبارہ شروع نہیں ہوتا)
 //    دن: MO پیر، TU منگل، WE بدھ، TH جمعرات، FR جمعہ، SA ہفتہ، SU اتوار — زِپ کا نام بھی یہی: HFZ610TU018.zip
-const APP_VERSION='HFZ0312TH051';
-const UPDATE_NOTE='🌙 رمضان کی الٹی گنتی اب نوری نستعلیق کشیدہ میں، گنتی سنہری پٹی میں — دعا: رحمتیں، برکتیں اور سعادتیں';
-const APP_VERSION_DISPLAY='HFZ0312TH051';
+const APP_VERSION='HFZ0312TH052';
+const UPDATE_NOTE='🌙 یکم رمضان اب ہجری کیلنڈر سے خود حساب (ہر سال اگلا رمضان خود)؛ ہجری تاریخ آج 23 جمادی الثانی کے مطابق درست';
+const APP_VERSION_DISPLAY='HFZ0312TH052';
 
 // ══ ONLINE / OFFLINE INDICATOR + VERSION BADGE ══
 function updateNetStatus(){
@@ -6135,7 +6155,7 @@ updateNetStatus();
 // تو یہ خودکار ٹائمر رک جائے گا، تاکہ درمیان میں اچانک ہوم پیج پر نہ اچھل جائے ══
 let _wlcAutoTimer=null;
 function scheduleWlcAutoStart(){
-  clearTimeout(_wlcAutoTimer); return;   /* HFZ0312TH051 (#534 / #528): ہوم اب پورا ڈیش بورڈ ہے — خود سے تلاوت پر نہیں جاتا؛ صرف «شروع کریں» سے */
+  clearTimeout(_wlcAutoTimer); return;   /* HFZ0312TH052 (#534 / #528): ہوم اب پورا ڈیش بورڈ ہے — خود سے تلاوت پر نہیں جاتا؛ صرف «شروع کریں» سے */
   _wlcAutoTimer=setTimeout(()=>{ if(typeof startApp==='function') startApp(); },6500);
 }
 function cancelWlcAutoStart(){
@@ -7013,7 +7033,7 @@ var VT=(function(){
     AppUpd.waiting('براہِ کرم انتظار کریں، کام روک دیں — ورژن: \u2066'+(V||'—')+' → '+(nv||'…')+'\u2069');
   }
   function showDone(oldV){AppUpd.done(oldV,V,(typeof UPDATE_NOTE!=='undefined')?UPDATE_NOTE:'');}
-  window.hfzUpdateDemo=function(step){if(step==='done')showDone('HFZ1910MO032');else showBar('HFZ0312TH051');}; // جانچ کے لیے
+  window.hfzUpdateDemo=function(step){if(step==='done')showDone('HFZ1910MO032');else showBar('HFZ0312TH052');}; // جانچ کے لیے
   function checkSeen(){
     let old='';try{old=localStorage.getItem(KEY)||'';localStorage.setItem(KEY,V);}catch(e){}
     if(old&&V&&old!==V)showDone(old);
@@ -7079,7 +7099,7 @@ if('serviceWorker' in navigator){
   function toast(m){try{showToast(m);}catch(e){}}
 
   /* ── ہجری تاریخ: پاکستان میں چاند عموماً سعودیہ سے ایک دن بعد؛ ڈیفالٹ −1، ہجری خانے کو 2 سیکنڈ دبا کر −2…+1 بدل سکتے ہیں ── */
-  function hijriAdj(){var v=parseInt(ls('hfzHijriAdj'),10);return (v>=-2&&v<=1)?v:-1;}
+  function hijriAdj(){var v=parseInt(ls('hfzHijriAdj'),10);return (v>=-2&&v<=1)?v:0;} /* HFZ0312TH052: مالک کا حکم «آج (3 دسمبر) 23 جمادی الثانی» — ڈیفالٹ 0 (ام القریٰ)؛ ہاتھ سے بدلی سیٹنگ ویسی */
   function civilHijri(y,m,d){
     var a=Math.floor((14-m)/12),yy=y+4800-a,mm=m+12*a-3;
     var jd=d+Math.floor((153*mm+2)/5)+365*yy+Math.floor(yy/4)-Math.floor(yy/100)+Math.floor(yy/400)-32045;
@@ -7435,8 +7455,8 @@ if('serviceWorker' in navigator){
 })();
 </script>
 
-<script src="https://pbtcodelabs-pbt.github.io/help/widget.js" data-app="hafiz-musab-app" data-ver="HFZ0312TH051" defer></script> <!-- 🆘 HFZ0511TH042: PBT Help Desk -->
-<!-- HFZ0312TH051 (#528): ہوم کا نیا ڈیزائن — چار بٹن ایک قطار، خوش آمدید، شیڈول کی پٹی، اصل گنتی -->
+<script src="https://pbtcodelabs-pbt.github.io/help/widget.js" data-app="hafiz-musab-app" data-ver="HFZ0312TH052" defer></script> <!-- 🆘 HFZ0511TH042: PBT Help Desk -->
+<!-- HFZ0312TH052 (#528): ہوم کا نیا ڈیزائن — چار بٹن ایک قطار، خوش آمدید، شیڈول کی پٹی، اصل گنتی -->
 <style id="hfz528css">
 .hh-home .hh-head{padding-bottom:10px!important}
 .hh-home .hh-banner{height:118px}
@@ -7497,7 +7517,7 @@ if('serviceWorker' in navigator){
   document.addEventListener('visibilitychange',function(){if(!document.hidden)draw();});
 })();
 </script>
-<!-- HFZ0312TH051 (#533): تلاوت کا صفحہ — ہلکا سفید / سبز انداز، اردو عنوان (سب بٹن اور کام ویسے) -->
+<!-- HFZ0312TH052 (#533): تلاوت کا صفحہ — ہلکا سفید / سبز انداز، اردو عنوان (سب بٹن اور کام ویسے) -->
 <style id="hfz533css">
 body #app{background:linear-gradient(#f3f8f4,#e9f2ec)!important}
 body #app #topBar{background:linear-gradient(135deg,#0e6b43,#0b3d2e)!important;border-bottom:2px solid #d4af37!important}
