@@ -1945,6 +1945,10 @@ body #welcomeOverlay #wlcVerTag2{display:inline-block;margin:3px 0 0!important;f
 .hh-share svg{width:17px;height:17px}
 .hh-ar{margin:8px 4px 4px;font-family:'Amiri Quran','Noto Naskh Arabic','Traditional Arabic',serif;font-size:clamp(22px,6.6vw,31px);line-height:2.15;color:#0b3d2e;direction:rtl}
 .hh-ar .no{display:inline-flex;align-items:center;justify-content:center;min-width:34px;height:34px;margin-inline-end:6px;border:2px solid #b8902a;border-radius:50%;font:700 14px/1 Arial,sans-serif;color:#0b5d3b;background:#fffdf3;vertical-align:middle}
+.hh-sharebig{display:flex;align-items:center;justify-content:center;gap:10px;width:calc(100% - 12px);margin:12px 6px 4px;min-height:52px;padding:4px 18px;border:2px solid #d4af37;border-radius:999px;background:linear-gradient(135deg,#0e6b43,#0b3d2e);color:#fff3c4;font-family:inherit;font-size:18px;font-weight:700;line-height:1.7;cursor:pointer;box-shadow:0 4px 12px rgba(6,78,59,.28)}
+.hh-sharebig svg{width:22px;height:22px;color:#f3d77b;flex:none}
+.hh-sharebig:active{transform:scale(.98)}
+.hh-sharebig:disabled{opacity:.75}
 .hh-sep{height:2px;margin:2px auto 6px;width:60%;background:linear-gradient(90deg,transparent,#d4af37,transparent)}
 .hh-ur{margin:4px 2px;padding:5px 12px;border-radius:14px;background:#e1f2e5;font-size:clamp(16px,4.6vw,19px);line-height:2.05;color:#14532d;direction:rtl}
 .hh-ref{display:inline-block;margin-top:6px;padding:0 16px;border:1px solid #d4af37;border-radius:999px;background:#fffdf3;color:#6b5311;font-size:15px;line-height:1.9}
@@ -2125,15 +2129,16 @@ body #welcomeOverlay #wlcVerTag2{display:inline-block;margin:3px 0 0!important;f
     <!-- آج کی آیت (متن ایپ کے اپنے قرآنی ڈیٹا سے — عربی اور جالندھری ترجمہ) -->
     <section class="hh-ayah" id="hhAyah" aria-label="آج کی آیت">
       <div class="hh-ayah-h"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linejoin="round"><path d="M12 6.5C9.5 4.8 6.2 4.5 3 5.3v12.4c3.200-.8 6.500-.5 9 1.200 2.500-1.700 5.800-2 9-1.200V5.300c-3.200-.8-6.500-.5-9 1.200zM12 6.500v12.400"/></svg>آج کی آیت</div>
-      <button type="button" class="hh-share" id="hhAyahShare" onclick="hfzShareAyah()" aria-label="آج کی آیت شیئر کریں" title="شیئر کریں">
-        <svg viewBox="0 0 24 24" fill="currentColor"><path d="M18 16.08c-.76 0-1.44.3-1.96.77L8.91 12.7c.05-.23.09-.46.09-.7s-.04-.47-.09-.7l7.05-4.11c.54.5 1.25.81 2.04.81 1.66 0 3-1.34 3-3s-1.34-3-3-3-3 1.34-3 3c0 .24.04.47.09.7L8.04 9.81C7.5 9.31 6.79 9 6 9c-1.66 0-3 1.34-3 3s1.34 3 3 3c.79 0 1.5-.31 2.04-.81l7.12 4.16c-.05.21-.08.43-.08.65 0 1.61 1.31 2.92 2.92 2.92s2.92-1.31 2.92-2.92-1.31-2.92-2.92-2.92z"/></svg>
-      </button>
       <div class="hh-ar" id="hhAyahAr" lang="ar" dir="rtl">…</div>
       <div class="hh-sep"></div>
       <div class="hh-ur" id="hhAyahUr" lang="ur" dir="rtl"></div>
       <div class="hh-trcap" id="hhTrCap"></div>
       <label class="hh-trsel"><span>✍️ ترجمہ منتخب کریں</span><select id="hhTrSel" aria-label="آج کی آیت کا ترجمہ منتخب کریں" onchange="hfzPickTr(this.value)"></select></label>
       <div class="hh-ref" id="hhAyahRef"></div>
+      <button type="button" class="hh-sharebig" id="hhAyahShare" onclick="hfzShareAyah()" aria-label="آج کی آیت کا پوسٹر شیئر کریں">
+        <svg viewBox="0 0 24 24" fill="currentColor"><path d="M18 16.08c-.76 0-1.44.3-1.96.77L8.91 12.7c.05-.23.09-.46.09-.7s-.04-.47-.09-.7l7.05-4.11c.54.5 1.25.81 2.04.81 1.66 0 3-1.34 3-3s-1.34-3-3-3-3 1.34-3 3c0 .24.04.47.09.7L8.04 9.81C7.5 9.31 6.79 9 6 9c-1.66 0-3 1.34-3 3s1.34 3 3 3c.79 0 1.5-.31 2.04-.81l7.12 4.16c-.05.21-.08.43-.08.65 0 1.61 1.31 2.92 2.92 2.92s2.92-1.31 2.92-2.92-1.31-2.92-2.92-2.92z"/></svg>
+        <span>شیئر کریں</span>
+      </button>
     </section>
 
     <!-- آج کا شیڈول -->
@@ -2269,7 +2274,7 @@ body #welcomeOverlay #wlcVerTag2{display:inline-block;margin:3px 0 0!important;f
   <div style="display:none" id="splashNetStatus"><span class="net-dot online" id="splashNetDot"></span><span id="splashNetLabel">آن لائن</span></div>
   <div class="status-block" style="margin-top:10px;">
     <span class="ver-pill" id="splashVerPill">Online</span>
-    <span class="ver-code" id="splashVerCode">HFZ0112TU047</span>
+    <span class="ver-code" id="splashVerCode">HFZ0212WE048</span>
   </div>
 </div>
 
@@ -5999,9 +6004,9 @@ function plOnEnded(){
 // ── ورژن کوڈ کا قاعدہ (مالک کی ہدایت): HFZ + تاریخ + مہینہ + دن کے دو حروف + تین ہندسوں کا سیریل ──
 //    مثال: HFZ610TU018 = 6 اکتوبر، منگل (TU)، سیریل 012 — اگلا ورژن 013، پھر 014، 015… (سیریل کبھی دوبارہ شروع نہیں ہوتا)
 //    دن: MO پیر، TU منگل، WE بدھ، TH جمعرات، FR جمعہ، SA ہفتہ، SU اتوار — زِپ کا نام بھی یہی: HFZ610TU018.zip
-const APP_VERSION='HFZ0112TU047';
-const UPDATE_NOTE='🏠 نیا ہوم پیج: تاریخیں، آج کی آیت (اپنی پسند کا ترجمہ منتخب کریں)، آج کا شیڈول، میرا اکاؤنٹ اور نچلی بار';
-const APP_VERSION_DISPLAY='HFZ0112TU047';
+const APP_VERSION='HFZ0212WE048';
+const UPDATE_NOTE='📤 آج کی آیت: «شیئر کریں» بٹن دبائیں — پوری آیت کا خوبصورت پوسٹر (تصویر) بنے گا، واٹس ایپ وغیرہ پر بھیجیں';
+const APP_VERSION_DISPLAY='HFZ0212WE048';
 
 // ══ ONLINE / OFFLINE INDICATOR + VERSION BADGE ══
 function updateNetStatus(){
@@ -6910,7 +6915,7 @@ var VT=(function(){
     AppUpd.waiting('براہِ کرم انتظار کریں، کام روک دیں — ورژن: \u2066'+(V||'—')+' → '+(nv||'…')+'\u2069');
   }
   function showDone(oldV){AppUpd.done(oldV,V,(typeof UPDATE_NOTE!=='undefined')?UPDATE_NOTE:'');}
-  window.hfzUpdateDemo=function(step){if(step==='done')showDone('HFZ1910MO032');else showBar('HFZ0112TU047');}; // جانچ کے لیے
+  window.hfzUpdateDemo=function(step){if(step==='done')showDone('HFZ1910MO032');else showBar('HFZ0212WE048');}; // جانچ کے لیے
   function checkSeen(){
     let old='';try{old=localStorage.getItem(KEY)||'';localStorage.setItem(KEY,V);}catch(e){}
     if(old&&V&&old!==V)showDone(old);
@@ -7027,7 +7032,7 @@ if('serviceWorker' in navigator){
       ar.innerHTML='';ar.appendChild(document.createTextNode(A+' '));
       var no=document.createElement('span');no.className='no';no.textContent=toAr(a);ar.appendChild(no);
       rf.textContent='سورۃ '+curAyah.name+' • آیت '+a;
-      renderTr();
+      renderTr();try{warmFonts();}catch(e2){}
     }catch(e){var c=$('hhAyah');if(c)c.style.display='none';}
   }
   /* ── ترجمہ منتخب کرنے کا اختیار: ایپ کے تمام اردو مترجمین؛ انتخاب فون میں یاد رہتا ہے ── */
@@ -7048,11 +7053,11 @@ if('serviceWorker' in navigator){
     fillTrSel();
     var id=trId(),tr=urTrs().filter(function(t){return t.id===id;})[0],k=curAyah.s+'_'+curAyah.a,tok=++trTok;
     if(sel)sel.value=id;
-    if(!tr){ur.textContent=curAyah.ur;cap.textContent='';return;}
+    if(!tr){ur.textContent=curAyah.ur;cap.textContent='';curAyah.pUr=curAyah.ur;curAyah.pTr='مولانا فتح محمد جالندھری';return;}
     function show(txt,fallback){
       if(tok!==trTok)return;
       ur.textContent=txt;ur.style.display=txt?'':'none';
-      curAyah.ur=fallback?'':txt;curAyah.trName=fallback?'':tr.name;
+      curAyah.ur=fallback?'':txt;curAyah.trName=fallback?'':tr.name;curAyah.pUr=txt;curAyah.pTr=fallback?'مولانا فتح محمد جالندھری':tr.name;
       cap.innerHTML='';
       var b=document.createElement('b');b.textContent=fallback?'یہ مولانا فتح محمد جالندھری صاحب کا ترجمہ ہے':'یہ '+tr.name+' کا ترجمہ ہے';
       cap.appendChild(b);
@@ -7071,11 +7076,168 @@ if('serviceWorker' in navigator){
     },function(){show((QUR&&QUR[k])||'',true);});
   }
   window.hfzPickTr=function(id){ls('hfzHomeTr',id);renderTr();};
+  /* ══ HFZ0212WE048 (شکایت #529): آج کی آیت — پوسٹر تصویر بنا کر شیئر (واٹس ایپ وغیرہ) ══ */
+  var AY_UR="'Noto Nastaliq Urdu','JN','Jameel Noori Nastaleeq',serif";
+  var AY_AR="'Amiri Quran','Noto Naskh Arabic','Traditional Arabic',serif";
+  var AY_EN="'Playfair Display',Georgia,serif";
+  var AY_JAL='مولانا فتح محمد جالندھری';
+  var aySharing=false,ayCache={key:'',file:null};
+  function toUr(n){return String(n).replace(/\d/g,function(d){return '۰۱۲۳۴۵۶۷۸۹'[d];});}
+  function warmFonts(){
+    try{
+      if(!document.fonts||!document.fonts.load)return Promise.resolve();
+      return Promise.all([
+        document.fonts.load('40px "Amiri Quran"','الْحَمْدُ'),
+        document.fonts.load('400 40px "Noto Nastaliq Urdu"','ترجمہ'),
+        document.fonts.load('700 40px "Noto Nastaliq Urdu"','آج کی آیت'),
+        document.fonts.load('900 40px "Playfair Display"','Hifz Pro')
+      ]).catch(function(){});
+    }catch(e){return Promise.resolve();}
+  }
+  function ayRR(c,x,y,w,h,r){c.beginPath();c.moveTo(x+r,y);c.lineTo(x+w-r,y);c.quadraticCurveTo(x+w,y,x+w,y+r);c.lineTo(x+w,y+h-r);c.quadraticCurveTo(x+w,y+h,x+w-r,y+h);c.lineTo(x+r,y+h);c.quadraticCurveTo(x,y+h,x,y+h-r);c.lineTo(x,y+r);c.quadraticCurveTo(x,y,x+r,y);c.closePath();}
+  function ayStar(c,cx,cy,R,r,n){c.beginPath();for(var i=0;i<n*2;i++){var rad=i%2?r:R,ang=Math.PI*i/n-Math.PI/2;var px=cx+rad*Math.cos(ang),py=cy+rad*Math.sin(ang);if(i)c.lineTo(px,py);else c.moveTo(px,py);}c.closePath();}
+  function ayWrap(c,text,maxW){
+    var words=String(text).replace(/\s+/g,' ').trim().split(' '),lines=[],cur='';
+    words.forEach(function(w){var t=cur?cur+' '+w:w;if(cur&&c.measureText(t).width>maxW){lines.push(cur);cur=w;}else cur=t;});
+    if(cur)lines.push(cur);return lines;
+  }
+  function ayFit(c,text,font,maxW,maxH,maxS,minS,lh){
+    var s=maxS,lines=[];
+    for(;s>=minS;s-=2){c.font=font(s);lines=ayWrap(c,text,maxW);if(lines.length*s*lh<=maxH)break;}
+    if(s<minS){s=minS;c.font=font(s);lines=ayWrap(c,text,maxW);}
+    return {s:s,lines:lines,lh:lh,h:lines.length*s*lh};
+  }
+  function ayLogo(){
+    return new Promise(function(res){
+      try{
+        var el=document.querySelector('.hh-logo');if(!el||!el.src){res(null);return;}
+        if(el.complete&&el.naturalWidth){res(el);return;}
+        var im=new Image();im.onload=function(){res(im);};im.onerror=function(){res(null);};im.src=el.src;
+      }catch(e){res(null);}
+    });
+  }
+  async function makeAyahPoster(d){
+    var W=1920,S=1.5,GOLD='#d4af37',DG='#0b3d2e',G='#0b5d3b';
+    var para=1;try{para=getJuz(d.s,d.a);}catch(e){}
+    var urTxt=d.pUr||'',trName=d.pTr||AY_JAL;
+    var sc=document.createElement('canvas').getContext('2d');
+    sc.direction='rtl';
+    var ar=ayFit(sc,d.ar,function(s){return s+'px '+AY_AR;},1560,340,88,44,1.95);
+    var ur=urTxt?ayFit(sc,urTxt,function(s){return '400 '+s+'px '+AY_UR;},1440,260,50,30,2.1):{s:0,lines:[],h:0,lh:2.1};
+    var y1=300,y2=y1+ar.h+30,panelH=ur.lines.length?ur.h+36:0,y3=y2+panelH+(panelH?20:0),y4=y3+64,bottom=y4+70+30,FOOT=140;
+    var H=Math.max(1080,Math.min(1700,Math.round(bottom+FOOT))),e=Math.max(0,H-(bottom+FOOT));
+    y1+=e*.25;y2+=e*.5;y3+=e*.7;y4+=e*.85;
+    var cv=document.createElement('canvas');cv.width=Math.round(W*S);cv.height=Math.round(H*S);
+    var c=cv.getContext('2d');c.scale(S,S);c.direction='rtl';c.textAlign='center';c.textBaseline='middle';
+    var cx=W/2,i,j,g;
+    // پس منظر
+    g=c.createLinearGradient(0,0,0,H);g.addColorStop(0,'#f8fcf4');g.addColorStop(1,'#e3f1df');c.fillStyle=g;c.fillRect(0,0,W,H);
+    // اسلامی ستاروں کی جالی (ہلکی)
+    c.save();c.globalAlpha=.07;c.strokeStyle=G;c.lineWidth=2;
+    for(i=0;i<W/120+1;i++)for(j=0;j<H/120+1;j++){ayStar(c,i*120+60,j*120+60,46,30,8);c.stroke();}
+    c.restore();
+    g=c.createRadialGradient(cx,H*.5,200,cx,H*.5,W*.62);g.addColorStop(0,'rgba(255,255,255,.92)');g.addColorStop(1,'rgba(255,255,255,0)');c.fillStyle=g;c.fillRect(0,0,W,H);
+    // اوپر کے کونے: گہرا سبز سجاوٹ
+    [[0,0,1],[W,0,-1]].forEach(function(k){
+      c.save();c.translate(k[0],k[1]);c.scale(k[2],1);
+      g=c.createRadialGradient(0,0,0,0,0,330);g.addColorStop(0,'#0b3d2e');g.addColorStop(1,'#0e6b43');
+      c.fillStyle=g;c.beginPath();c.moveTo(0,0);c.arc(0,0,330,0,Math.PI/2);c.closePath();c.fill();
+      c.strokeStyle=GOLD;c.lineWidth=5;c.beginPath();c.arc(0,0,330,0,Math.PI/2);c.stroke();
+      c.globalAlpha=.35;c.strokeStyle=GOLD;c.lineWidth=2;
+      for(i=0;i<3;i++)for(j=0;j<3;j++){ayStar(c,50+i*95,50+j*95,38,24,8);c.stroke();}
+      c.restore();
+    });
+    // سنہری چوکھٹا
+    c.strokeStyle=GOLD;c.lineWidth=6;ayRR(c,22,22,W-44,H-44,34);c.stroke();
+    c.strokeStyle='rgba(11,93,59,.55)';c.lineWidth=2;ayRR(c,40,40,W-80,H-80,24);c.stroke();
+    // عنوان
+    g=c.createLinearGradient(0,60,0,170);g.addColorStop(0,'#0e6b43');g.addColorStop(1,'#0b3d2e');
+    c.fillStyle=g;ayRR(c,cx-430,60,860,110,55);c.fill();c.strokeStyle=GOLD;c.lineWidth=5;c.stroke();
+    c.fillStyle='#fff3c4';c.font='700 74px '+AY_UR;c.fillText('آج کی آیت',cx,118);
+    c.fillStyle=GOLD;ayStar(c,cx-370,115,24,14,8);c.fill();ayStar(c,cx+370,115,24,14,8);c.fill();
+    // پارہ اور آیت نمبر
+    c.fillStyle='#fffdf3';ayRR(c,cx-560,196,1120,72,36);c.fill();c.strokeStyle=GOLD;c.lineWidth=3;c.stroke();
+    c.fillStyle=G;c.font='700 40px '+AY_UR;
+    c.fillText('پارہ نمبر: '+toUr(para)+'   •   آیت نمبر: '+toUr(d.a),cx,234);
+    // عربی آیت
+    c.fillStyle=DG;c.font=ar.s+'px '+AY_AR;
+    var lh=ar.s*ar.lh;
+    ar.lines.forEach(function(t,k){c.fillText(t,cx,y1+lh*k+lh/2);});
+    c.fillStyle=GOLD;ayStar(c,118,y1+ar.h/2,34,20,8);c.fill();ayStar(c,W-118,y1+ar.h/2,34,20,8);c.fill();
+    // آیت کے آخر کا گول نشان
+    try{
+      var lastY=y1+lh*(ar.lines.length-1)+lh/2,lw=c.measureText(ar.lines[ar.lines.length-1]).width,bx=cx-lw/2-ar.s*.55,br=ar.s*.42;
+      if(bx-br<70)bx=70+br;
+      c.fillStyle='#fffdf3';c.beginPath();c.arc(bx,lastY,br,0,Math.PI*2);c.fill();c.strokeStyle='#b8902a';c.lineWidth=4;c.stroke();
+      c.fillStyle=G;c.font='700 '+Math.round(br*1.0)+'px '+AY_AR;c.fillText(toAr(d.a),bx,lastY+2);
+    }catch(x){}
+    // اردو ترجمہ
+    if(ur.lines.length){
+      c.fillStyle='#e1f2e5';ayRR(c,210,y2,W-420,panelH,40);c.fill();c.strokeStyle='#b9dcc3';c.lineWidth=3;c.stroke();
+      c.fillStyle='#14532d';c.font='400 '+ur.s+'px '+AY_UR;var ulh=ur.s*ur.lh;
+      ur.lines.forEach(function(t,k){c.fillText(t,cx,y2+18+ulh*k+ulh/2);});
+    }
+    // مترجم کا نام
+    var cap='یہ '+trName+' کا ترجمہ ہے',cs=36;c.font='400 '+cs+'px '+AY_UR;
+    while(c.measureText(cap).width>1400&&cs>22){cs-=2;c.font='400 '+cs+'px '+AY_UR;}
+    var cw=c.measureText(cap).width+90;
+    c.fillStyle='#fffdf3';ayRR(c,cx-cw/2,y3,cw,56,28);c.fill();c.strokeStyle=GOLD;c.lineWidth=2.5;c.stroke();
+    c.fillStyle='#6b5311';c.fillText(cap,cx,y3+30);
+    // سورت اور آیت
+    g=c.createLinearGradient(0,y4,0,y4+70);g.addColorStop(0,'#0e6b43');g.addColorStop(1,'#0b3d2e');
+    c.fillStyle=g;ayRR(c,cx-330,y4,660,70,35);c.fill();c.strokeStyle=GOLD;c.lineWidth=4;c.stroke();
+    c.fillStyle='#fff3c4';c.font='700 40px '+AY_UR;c.fillText('سورۃ '+d.name+'  •  آیت '+toUr(d.a),cx,y4+37);
+    c.fillStyle=GOLD;ayStar(c,cx-370,y4+35,20,12,8);c.fill();ayStar(c,cx+370,y4+35,20,12,8);c.fill();
+    // نچلی پٹی: لوگو اور برانڈ
+    var fy=H-FOOT;
+    g=c.createLinearGradient(0,fy,0,H);g.addColorStop(0,'#0e6b43');g.addColorStop(1,'#0b3d2e');
+    c.fillStyle=g;c.beginPath();c.moveTo(0,fy+22);c.quadraticCurveTo(cx,fy-36,W,fy+14);c.lineTo(W,H);c.lineTo(0,H);c.closePath();c.fill();
+    c.strokeStyle=GOLD;c.lineWidth=6;c.beginPath();c.moveTo(0,fy+22);c.quadraticCurveTo(cx,fy-36,W,fy+14);c.stroke();
+    var im=await ayLogo();
+    if(im){c.save();ayRR(c,70,fy+26,96,96,22);c.clip();c.drawImage(im,70,fy+26,96,96);c.restore();c.strokeStyle=GOLD;c.lineWidth=3;ayRR(c,70,fy+26,96,96,22);c.stroke();}
+    c.textAlign='left';c.direction='ltr';
+    c.fillStyle='#fff3c4';c.font='900 62px '+AY_EN;c.fillText('Hifz Pro',190,fy+62);
+    c.fillStyle=GOLD;c.font='italic 700 26px '+AY_EN;c.fillText('Memorize  •  Review  •  Achieve',192,fy+106);
+    c.textAlign='right';c.direction='rtl';
+    c.fillStyle='#fff3c4';c.font='700 38px '+AY_UR;c.fillText('قرآنِ پاک کا ساتھی — ہمیشہ مفت',W-80,fy+62);
+    c.fillStyle=GOLD;c.font='400 28px '+AY_UR;c.fillText('Google Play پر «Hifz Pro» تلاش کریں',W-80,fy+108);
+    return new Promise(function(res){cv.toBlob(function(b){res(b);},'image/png');});
+  }
+  function ayDownload(file){
+    var u=URL.createObjectURL(file),a=document.createElement('a');
+    a.href=u;a.download=file.name;document.body.appendChild(a);a.click();a.remove();
+    setTimeout(function(){URL.revokeObjectURL(u);},4000);
+  }
   window.hfzShareAyah=async function(){
-    if(!curAyah)return;
-    var t=curAyah.ar+'\n\n'+curAyah.ur+(curAyah.trName?'\n('+curAyah.trName+' کا ترجمہ)':'')+'\n\n(سورۃ '+curAyah.name+' • آیت '+curAyah.a+')\n— Hifz Pro';
-    try{if(navigator.share){await navigator.share({title:'آج کی آیت',text:t});return;}}catch(e){if(e&&e.name==='AbortError')return;}
-    try{await navigator.clipboard.writeText(t);toast('📋 آیت کاپی ہو گئی');}catch(e){toast('شیئر اس فون میں دستیاب نہیں');}
+    if(!curAyah||aySharing)return;
+    var d=curAyah;
+    if(d.pUr===undefined||/^⏳/.test(d.pUr||'')){toast('⏳ ترجمہ لوڈ ہو رہا ہے — چند لمحے بعد دوبارہ دبائیں');return;}
+    var btn=$('hhAyahShare'),lab=btn&&btn.querySelector('span'),old=lab?lab.textContent:'';
+    function reset(){aySharing=false;if(btn)btn.disabled=false;if(lab)lab.textContent=old;}
+    aySharing=true;if(btn)btn.disabled=true;
+    var key=d.s+':'+d.a+':'+(d.pTr||'')+':'+(d.pUr||''),file=(ayCache.key===key)?ayCache.file:null;
+    if(!file){
+      if(lab)lab.textContent='⏳ پوسٹر بن رہا ہے…';
+      try{
+        await Promise.race([warmFonts(),new Promise(function(r){setTimeout(r,2500);})]);
+        var blob=await makeAyahPoster(d);
+        if(!blob)throw new Error('empty');
+        file=new File([blob],'Hifz-Pro-Aaj-ki-Ayat-'+d.s+'-'+d.a+'.png',{type:'image/png'});
+        ayCache={key:key,file:file};
+      }catch(err){reset();toast('❌ پوسٹر نہیں بن سکا — دوبارہ کوشش کریں');return;}
+    }
+    try{
+      if(navigator.canShare&&navigator.canShare({files:[file]})){
+        await navigator.share({files:[file],title:'آج کی آیت — Hifz Pro',text:'📖 آج کی آیت — Hifz Pro\n'+HFZ_PLAY_URL});
+      }else{
+        ayDownload(file);toast('⬇️ پوسٹر فون میں محفوظ ہو گیا — گیلری سے واٹس ایپ پر بھیجیں');
+      }
+    }catch(err){
+      if(err&&err.name==='AbortError'){/* صارف نے خود بند کیا */}
+      else if(err&&err.name==='NotAllowedError'){toast('👆 پوسٹر تیار ہے — شیئر بٹن ایک بار پھر دبائیں');}
+      else{try{ayDownload(file);toast('❌ شیئر نہیں ہو سکا — پوسٹر فون میں محفوظ کر دیا');}catch(e2){toast('❌ شیئر نہیں ہو سکا');}}
+    }
+    reset();
   };
 
   /* ── شیڈول (صرف اسی فون میں محفوظ) ── */
@@ -7175,6 +7337,6 @@ if('serviceWorker' in navigator){
 })();
 </script>
 
-<script src="https://pbtcodelabs-pbt.github.io/help/widget.js" data-app="hafiz-musab-app" data-ver="HFZ0112TU047" defer></script> <!-- 🆘 HFZ0511TH042: PBT Help Desk -->
+<script src="https://pbtcodelabs-pbt.github.io/help/widget.js" data-app="hafiz-musab-app" data-ver="HFZ0212WE048" defer></script> <!-- 🆘 HFZ0511TH042: PBT Help Desk -->
 </body>
 </html>
