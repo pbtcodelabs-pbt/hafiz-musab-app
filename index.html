@@ -2019,6 +2019,56 @@ body #welcomeOverlay #wlcVerTag2{display:inline-block;margin:3px 0 0!important;f
 </style>
 </head>
 <body>
+<!-- HFZ0312TH049 (ہیلپ ڈیسک #534): ایک ہی نیا اسلامی اسپلیش — کھلتے ہی، پرانا سفید لوگو / الگ بسم اللہ صفحہ ختم -->
+<style id="hfz534css">
+#hz534{position:fixed;inset:0;z-index:2147480000;background:#012a1b;display:flex;align-items:center;justify-content:center;overflow:hidden;transition:opacity .45s}
+#hz534.out{opacity:0;pointer-events:none}
+#hz534::before{content:'';position:absolute;inset:-30px;background:url(splash534.jpg) center/cover;filter:blur(22px) brightness(.7)}
+#hz534 .bx{position:relative;width:min(100vw,calc(100vh * 788 / 1400));aspect-ratio:788/1400;background:url(splash534.jpg) center/100% 100% no-repeat;box-shadow:0 0 60px rgba(0,0,0,.5)}
+#hz534 .veil{position:absolute;left:28%;right:28%;top:6.5%;height:7%;background:#0b4a2b;border-radius:40%;filter:blur(6px);animation:hz534b 1.6s .2s ease-out forwards}
+@keyframes hz534b{to{opacity:0}}
+#hz534 .glow{position:absolute;left:30%;right:30%;top:13%;height:22%;border-radius:50%;background:radial-gradient(circle,rgba(253,224,71,.35),rgba(253,224,71,0) 65%);animation:hz534g 2.4s ease-in-out infinite alternate;pointer-events:none}
+#hz534 .lp{position:absolute;top:16%;width:16%;height:14%;border-radius:50%;background:radial-gradient(circle,rgba(255,214,102,.55),rgba(255,214,102,0) 65%);animation:hz534g 1.9s ease-in-out infinite alternate}
+#hz534 .lp.l{left:7%}#hz534 .lp.r{right:7%;animation-delay:.6s}
+@keyframes hz534g{from{opacity:.25}to{opacity:1}}
+#hz534 .mid{position:absolute;left:14%;right:14%;top:53%;height:23.5%;display:flex;flex-direction:column;align-items:center;justify-content:space-between;padding:1.2% 0}
+#hz534 .on{display:inline-flex;align-items:center;gap:.45em;background:linear-gradient(#22c55e,#15803d);color:#fff;border:2px solid #86efac;border-radius:999px;padding:.25em 1.2em;font:700 clamp(13px,4.2vw,19px) Arial,sans-serif}
+#hz534 .on i{width:.65em;height:.65em;border-radius:50%;background:#bbf7d0;box-shadow:0 0 8px #bbf7d0}
+#hz534 .on.off{background:linear-gradient(#ef4444,#991b1b);border-color:#fca5a5}#hz534 .on.off i{background:#fecaca;box-shadow:none}
+#hz534 .vc{background:#000;color:#fde047;border:3px solid #fde047;border-radius:14px;padding:.18em .9em;font:700 clamp(16px,5.4vw,26px) 'Courier New',monospace;letter-spacing:.12em;box-shadow:0 0 16px rgba(253,224,71,.45);direction:ltr}
+#hz534 .st{width:100%;box-sizing:border-box;background:rgba(0,30,18,.72);border:1.5px solid rgba(255,255,255,.28);border-radius:16px;padding:.7em .9em;color:#fff;direction:rtl;font-family:'Jameel-Noori.N','JN',serif}
+#hz534 .st b{display:block;font-size:clamp(13px,4vw,18px);line-height:1.8}#hz534 .st b em{font-style:normal;direction:ltr;unicode-bidi:isolate;display:inline-block;color:#fde047;font-family:Arial,sans-serif;font-weight:800}
+#hz534 .pb{height:10px;border-radius:9px;background:rgba(255,255,255,.22);overflow:hidden;margin-top:.35em}
+#hz534 .pb i{display:block;height:100%;width:3%;border-radius:9px;background:linear-gradient(90deg,#16a34a,#4ade80);transition:width .3s}
+</style>
+<div id="hz534" aria-hidden="true"><div class="bx"><div class="veil"></div><div class="glow"></div><div class="lp l"></div><div class="lp r"></div>
+<div class="mid"><span class="on" id="hz534on"><i></i><span>Online</span></span><span class="vc" id="hz534vc">HFZ0312TH049</span>
+<div class="st"><b id="hz534tx">📖 ایپ تیار ہو رہی ہے: <em id="hz534pc">3%</em></b><div class="pb"><i id="hz534pb"></i></div></div></div></div></div>
+<script id="hfz534js">
+(function(){
+  var T0 = Date.now(), p = 3, done = false, au = null, MIN = 2600;
+  function $(i){ return document.getElementById(i); }
+  function set(v){ p = Math.max(p, Math.min(100, v)); var b = $('hz534pb'), c = $('hz534pc'); if(b) b.style.width = p + '%'; if(c) c.textContent = Math.round(p) + '%'; }
+  function net(){ var o = $('hz534on'); if(!o) return; var on = navigator.onLine !== false; o.classList.toggle('off', !on); o.lastChild.textContent = on ? 'Online' : 'Offline'; }
+  net(); window.addEventListener('online', net); window.addEventListener('offline', net);
+  /* بسم اللہ کی آواز — دھیرے سے؛ فون خود بجنے نہ دے تو خاموش (کوئی خرابی نہیں) */
+  try{ au = new Audio('https://everyayah.com/data/Alafasy_128kbps/001001.mp3'); au.volume = 0; var pr = au.play(); if(pr && pr.catch) pr.catch(function(){ au = null; });
+    var fv = setInterval(function(){ if(!au){ clearInterval(fv); return; } au.volume = Math.min(1, au.volume + .1); if(au.volume >= 1) clearInterval(fv); }, 120); }catch(e){ au = null; }
+  var tk = setInterval(function(){ if(done) return clearInterval(tk); set(p + (p < 60 ? 6 : p < 90 ? 2 : .3)); }, 120);
+  function finish(){
+    if(done) return; done = true; clearInterval(tk); set(100); var t = $('hz534tx'); if(t) t.firstChild.textContent = '✅ تیار: ';
+    var w = Math.max(250, MIN - (Date.now() - T0));
+    setTimeout(function(){ var s = $('hz534'); if(!s) return; s.classList.add('out');
+      try{ if(au){ var fo = setInterval(function(){ try{ au.volume = Math.max(0, au.volume - .15); if(au.volume <= 0){ clearInterval(fo); au.pause(); au = null; } }catch(e){ clearInterval(fo); } }, 60); } }catch(e){}
+      setTimeout(function(){ try{ s.remove(); }catch(e){} }, 500); }, w);
+  }
+  window.hfz534Done = finish;
+  if(document.readyState === 'complete') setTimeout(finish, 50); else window.addEventListener('load', function(){ setTimeout(finish, 50); });
+  setTimeout(finish, 9000);   /* سست نیٹ پر بھی 9 سیکنڈ سے زیادہ نہیں */
+  /* کوئی اور آواز (تلاوت) شروع ہو تو بسم اللہ فوراً بند */
+  document.addEventListener('play', function(e){ if(au && e.target !== au){ try{ au.pause(); }catch(x){} au = null; } }, true);
+})();
+</script>
 
 <div id="welcomeOverlay" class="hh-home">
   <div class="hh-wrap">
@@ -2274,7 +2324,7 @@ body #welcomeOverlay #wlcVerTag2{display:inline-block;margin:3px 0 0!important;f
   <div style="display:none" id="splashNetStatus"><span class="net-dot online" id="splashNetDot"></span><span id="splashNetLabel">آن لائن</span></div>
   <div class="status-block" style="margin-top:10px;">
     <span class="ver-pill" id="splashVerPill">Online</span>
-    <span class="ver-code" id="splashVerCode">HFZ0212WE048</span>
+    <span class="ver-code" id="splashVerCode">HFZ0312TH049</span>
   </div>
 </div>
 
@@ -5526,7 +5576,7 @@ function startApp(){
   if(typeof cancelWlcAutoStart==='function')cancelWlcAutoStart();
   const wl=document.getElementById('welcomeOverlay');
   wl.style.transition='opacity .5s';wl.style.opacity='0';
-  setTimeout(()=>{wl.style.display='none';runSplash();},500);
+  setTimeout(()=>{wl.style.display='none';initApp();},500);   /* HFZ0312TH049 (#534): «شروع کریں» → سیدھا تلاوت کا صفحہ — پرانا الگ بسم اللہ صفحہ (runSplash) نہیں */
 }
 function runSplash(){
   document.getElementById('splash').style.display='flex';
@@ -6004,9 +6054,9 @@ function plOnEnded(){
 // ── ورژن کوڈ کا قاعدہ (مالک کی ہدایت): HFZ + تاریخ + مہینہ + دن کے دو حروف + تین ہندسوں کا سیریل ──
 //    مثال: HFZ610TU018 = 6 اکتوبر، منگل (TU)، سیریل 012 — اگلا ورژن 013، پھر 014، 015… (سیریل کبھی دوبارہ شروع نہیں ہوتا)
 //    دن: MO پیر، TU منگل، WE بدھ، TH جمعرات، FR جمعہ، SA ہفتہ، SU اتوار — زِپ کا نام بھی یہی: HFZ610TU018.zip
-const APP_VERSION='HFZ0212WE048';
-const UPDATE_NOTE='📤 آج کی آیت: «شیئر کریں» بٹن دبائیں — پوری آیت کا خوبصورت پوسٹر (تصویر) بنے گا، واٹس ایپ وغیرہ پر بھیجیں';
-const APP_VERSION_DISPLAY='HFZ0212WE048';
+const APP_VERSION='HFZ0312TH049';
+const UPDATE_NOTE='🌙 نیا اسلامی اسپلیش (بسم اللہ کی آواز کے ساتھ)، نیا ہوم (چار بٹن ایک قطار، شیڈول کی پٹی اور اصل گنتی)، تلاوت کا صفحہ ہلکے سفید / سبز انداز میں';
+const APP_VERSION_DISPLAY='HFZ0312TH049';
 
 // ══ ONLINE / OFFLINE INDICATOR + VERSION BADGE ══
 function updateNetStatus(){
@@ -6019,7 +6069,7 @@ function updateNetStatus(){
   if(slbl){slbl.textContent=on?'آن لائن':'آف لائن';}
 
   const pills=[document.getElementById('splashVerPill'),document.getElementById('tbVerPill')];
-  const codes=[document.getElementById('splashVerCode'),document.getElementById('tbVerCode'),document.getElementById('wlcVerTag2')];
+  const codes=[document.getElementById('splashVerCode'),document.getElementById('tbVerCode'),document.getElementById('wlcVerTag2'),document.getElementById('hz534vc')];
   pills.forEach(p=>{
     if(!p)return;
     p.textContent=on?'Online':'Offline';
@@ -6037,7 +6087,7 @@ updateNetStatus();
 // تو یہ خودکار ٹائمر رک جائے گا، تاکہ درمیان میں اچانک ہوم پیج پر نہ اچھل جائے ══
 let _wlcAutoTimer=null;
 function scheduleWlcAutoStart(){
-  clearTimeout(_wlcAutoTimer);
+  clearTimeout(_wlcAutoTimer); return;   /* HFZ0312TH049 (#534 / #528): ہوم اب پورا ڈیش بورڈ ہے — خود سے تلاوت پر نہیں جاتا؛ صرف «شروع کریں» سے */
   _wlcAutoTimer=setTimeout(()=>{ if(typeof startApp==='function') startApp(); },6500);
 }
 function cancelWlcAutoStart(){
@@ -6915,7 +6965,7 @@ var VT=(function(){
     AppUpd.waiting('براہِ کرم انتظار کریں، کام روک دیں — ورژن: \u2066'+(V||'—')+' → '+(nv||'…')+'\u2069');
   }
   function showDone(oldV){AppUpd.done(oldV,V,(typeof UPDATE_NOTE!=='undefined')?UPDATE_NOTE:'');}
-  window.hfzUpdateDemo=function(step){if(step==='done')showDone('HFZ1910MO032');else showBar('HFZ0212WE048');}; // جانچ کے لیے
+  window.hfzUpdateDemo=function(step){if(step==='done')showDone('HFZ1910MO032');else showBar('HFZ0312TH049');}; // جانچ کے لیے
   function checkSeen(){
     let old='';try{old=localStorage.getItem(KEY)||'';localStorage.setItem(KEY,V);}catch(e){}
     if(old&&V&&old!==V)showDone(old);
@@ -7337,6 +7387,89 @@ if('serviceWorker' in navigator){
 })();
 </script>
 
-<script src="https://pbtcodelabs-pbt.github.io/help/widget.js" data-app="hafiz-musab-app" data-ver="HFZ0212WE048" defer></script> <!-- 🆘 HFZ0511TH042: PBT Help Desk -->
+<script src="https://pbtcodelabs-pbt.github.io/help/widget.js" data-app="hafiz-musab-app" data-ver="HFZ0312TH049" defer></script> <!-- 🆘 HFZ0511TH042: PBT Help Desk -->
+<!-- HFZ0312TH049 (#528): ہوم کا نیا ڈیزائن — چار بٹن ایک قطار، خوش آمدید، شیڈول کی پٹی، اصل گنتی -->
+<style id="hfz528css">
+.hh-home .hh-head{padding-bottom:10px!important}
+.hh-home .hh-banner{height:118px}
+.hh-home .hh-wel{position:absolute;left:64px;top:17px;width:44%;max-width:240px;z-index:3;text-align:center;direction:rtl;pointer-events:none}
+.hh-home .hh-wel b{display:inline-block;padding:0 14px;border:2px solid #d4af37;border-radius:999px;background:linear-gradient(#fffdf3,#fff3c4);color:#0b3d2e;font-size:18px;line-height:1.7;box-shadow:0 2px 6px rgba(0,0,0,.12)}
+.hh-home .hh-wel span{display:block;margin-top:2px;font-size:10.5px;line-height:1.65;color:#0b3d2e;text-shadow:0 0 4px #fff,0 0 6px #fff}
+.hh-home .hh-free{z-index:4}
+.hh-home .hh-video{margin-top:8px!important;padding-top:6px!important;padding-bottom:6px!important}
+.hh-home .hh-grid{grid-template-columns:repeat(4,1fr)!important;gap:6px!important;margin:10px 8px 0!important}
+.hh-home .hh-btn{flex-direction:column-reverse!important;justify-content:center;gap:3px!important;min-height:86px!important;padding:7px 3px 6px!important;border-radius:15px!important;text-align:center}
+.hh-home .hh-btn.p{order:1}.hh-home .hh-btn.b{order:2}.hh-home .hh-btn.g{order:3}.hh-home .hh-btn.y{order:4}
+.hh-home .hh-bi{width:34px!important;height:30px!important;padding:0!important;border:0!important}
+.hh-home .hh-bi svg{width:30px;height:30px}
+.hh-home .hh-bt{align-items:center;flex:none!important}
+.hh-home .hh-bt b{font-size:clamp(12px,3.4vw,15px)!important;line-height:1.45!important}
+.hh-home .hh-bt small{font-size:9.5px!important;line-height:1.45!important}
+.hh-home .hh-chev{display:none!important}
+.hh-home .hh-sched{flex-wrap:wrap;margin-top:12px!important}
+.hh-home .hh-sched .b528{flex:1 0 100%;display:flex;align-items:center;gap:8px;direction:rtl;order:9}
+.hh-home .hh-sched .b528 i{flex:1;height:10px;border-radius:9px;background:#e3efe6;overflow:hidden;position:relative}
+.hh-home .hh-sched .b528 i em{position:absolute;inset:0 0 0 auto;width:0;border-radius:9px;background:linear-gradient(90deg,#43b86e,#0e6b43);transition:width .5s}
+.hh-home .hh-sched .b528 u{text-decoration:none;font:700 14px Arial,sans-serif;color:#0b3d2e;min-width:40px;text-align:left}
+.hh-home .s528{display:grid;grid-template-columns:repeat(3,1fr);gap:6px;margin:10px 14px 0;direction:rtl}
+.hh-home .s528 div{background:linear-gradient(#f4fbf6,#e7f4ec);border:1px solid #cfe6d7;border-radius:14px;padding:6px 4px;text-align:center;color:#0b3d2e}
+.hh-home .s528 small{display:block;font-size:11px;line-height:1.6;color:#4b5f55}
+.hh-home .s528 b{font:700 17px/1.4 Arial,sans-serif}
+@media (min-width:700px){.hh-home .hh-wel span{font-size:13px}.hh-home .hh-bt small{font-size:11px!important}}
+</style>
+<script id="hfz528js">
+(function(){
+  function $(i){return document.getElementById(i);}
+  function dk(d){return d.getFullYear()+'-'+('0'+(d.getMonth()+1)).slice(-2)+'-'+('0'+d.getDate()).slice(-2);}
+  function S(){try{var s=JSON.parse(localStorage.getItem('hfzSched1')||'null');if(s&&Array.isArray(s.items)&&s.done)return s;}catch(e){}return null;}
+  function build(){
+    var ban=document.querySelector('.hh-home .hh-banner');
+    if(ban&&!ban.querySelector('.hh-wel')){var w=document.createElement('div');w.className='hh-wel';w.innerHTML='<b>خوش آمدید</b><span>قرآن کریم کی تلاوت، حفظ اور مطالعہ کے لیے آپ کا بہترین ساتھی</span>';ban.appendChild(w);}
+    var sc=document.querySelector('.hh-home .hh-sched');
+    if(sc&&!sc.querySelector('.b528')){var b=document.createElement('span');b.className='b528';b.innerHTML='<i><em id="hh528bar"></em></i><u id="hh528pc">0%</u>';sc.appendChild(b);}
+    if(sc&&!$('hh528st')){var st=document.createElement('div');st.className='s528';st.id='hh528st';sc.parentNode.insertBefore(st,sc.nextSibling);}
+    draw();
+  }
+  function draw(){
+    var s=S(),items=s?s.items:[{},{},{},{}],ids=items.map(function(i){return i.id;});
+    function cnt(d){if(!s)return 0;return (s.done[dk(d)]||[]).filter(function(x){return ids.indexOf(x)>=0;}).length;}
+    var n=items.length,t=cnt(new Date()),p=n?Math.round(t*100/n):0;
+    if($('hh528bar'))$('hh528bar').style.width=p+'%';
+    if($('hh528pc'))$('hh528pc').textContent=p+'%';
+    // مسلسل دن: آج سے پیچھے جن دنوں میں کم از کم ایک کام مکمل (آج خالی ہو تو کل سے)
+    var k=0,d=new Date();if(!cnt(d))d.setDate(d.getDate()-1);
+    while(k<400&&cnt(d)>0){k++;d.setDate(d.getDate()-1);}
+    var w=0;for(var j=0;j<7;j++){var e=new Date();e.setDate(e.getDate()-j);w+=cnt(e);}
+    var st=$('hh528st');
+    if(st)st.innerHTML='<div><small>آج مکمل</small><b>'+t+' / '+n+'</b></div><div><small>مسلسل دن</small><b>'+k+'</b></div><div><small>اس ہفتے کے کام</small><b>'+w+'</b></div>';
+  }
+  window.hfz528Draw=draw;
+  if(document.readyState==='loading')document.addEventListener('DOMContentLoaded',build);else build();
+  document.addEventListener('click',function(){setTimeout(draw,60);},true);
+  document.addEventListener('visibilitychange',function(){if(!document.hidden)draw();});
+})();
+</script>
+<!-- HFZ0312TH049 (#533): تلاوت کا صفحہ — ہلکا سفید / سبز انداز، اردو عنوان (سب بٹن اور کام ویسے) -->
+<style id="hfz533css">
+body #app{background:linear-gradient(#f3f8f4,#e9f2ec)!important}
+body #app #topBar{background:linear-gradient(135deg,#0e6b43,#0b3d2e)!important;border-bottom:2px solid #d4af37!important}
+body #app #ayatInfoBar{background:#fff!important;border:1px solid #d7e8dd!important;box-shadow:0 2px 8px rgba(11,61,46,.08)!important}
+body #app #ayatInfoBar .aib-item{background:linear-gradient(#ffffff,#f1f8f3)!important;border:1px solid #cfe6d7!important;box-shadow:0 1px 3px rgba(11,61,46,.08)!important}
+body #app #ayatInfoBar .aib-lbl{color:#0e6b43!important;font-family:'Jameel Noori Nastaleeq','Noto Nastaliq Urdu',serif!important;font-size:13px!important;opacity:1!important;font-weight:700}
+body #app #ayatInfoBar .aib-val{color:#0b3d2e!important;text-shadow:none!important}
+body #app #pageZoomBar{background:#fff!important;border:1px solid #d7e8dd!important;box-shadow:0 2px 8px rgba(11,61,46,.08)!important}
+body #app #pageZoomPct,body #app #pzBarIcon{color:#0e6b43!important}
+body #app #plBtn{background:linear-gradient(135deg,#0e6b43,#0b3d2e)!important;color:#fff3c4!important;border:2px solid #d4af37!important}
+body #app #arabicPanel{background:#fff!important;border:1px solid #e7dcb2!important;box-shadow:0 2px 10px rgba(11,61,46,.08)!important}
+body #app .front-wheel-row,body #app .urdu-bottom-row,body #app #trSelectRow{background:#f4faf6!important;border-color:#d7e8dd!important}
+body #app #urduPanel{background:#eef7f1!important;border:1px solid #d7e8dd!important}
+body #app #trSelectRow [id$="_wrap"],body #app #trSelectRow [id$="_wrap"] *,body #app #trSelectRow select{color:#0b3d2e!important;background-color:#fff!important}
+</style>
+<script id="hfz533js">
+(function(){var M={'Para No':'پارہ نمبر','Ruku No':'رکوع نمبر','Sura No':'سورۃ نمبر','Aayat No':'آیت نمبر'};
+function go(){var b=document.getElementById('ayatInfoBar');if(!b)return;b.querySelectorAll('.aib-lbl').forEach(function(l){var t=(l.textContent||'').replace(/[.\s]+$/,'').replace(/^[.\s]+/,'').trim();if(M[t]){l.textContent=M[t];l.dir='rtl';}});
+var pl=document.getElementById('plBtnTxt');if(pl&&pl.textContent.trim()==='مسلسل / پلے لسٹ')pl.textContent='مسلسل پڑھیں';}
+if(document.readyState==='loading')document.addEventListener('DOMContentLoaded',go);else go();setInterval(go,2000);})();
+</script>
 </body>
 </html>

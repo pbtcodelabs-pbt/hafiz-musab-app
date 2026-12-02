@@ -5,12 +5,12 @@
 // 3) پاروں کا رکوع ڈیٹا (alquran.cloud/juz): نیٹ پہلے (6 سیکنڈ حد)، ناکامی پر کیش
 // 4) ڈاؤن لوڈ شدہ تلاوت (quran-audio-v2): کیش پہلے — نیٹ کا ایک بائٹ بھی خرچ نہیں، Range (آگے پیچھے) سپورٹ
 // 5) welcome.txt وغیرہ: ?t= کے بغیر ایک ہی کاپی محفوظ (کیش پھولتی نہیں)
-const VERSION = 'HFZ0212WE048';
+const VERSION = 'HFZ0312TH049';
 const CACHE_NAME = 'hafiz-musab-shell-' + VERSION;
 const FONT_CACHE = 'hfz-fonts-v1';
 const API_CACHE = 'hfz-api-v1';
 const AUDIO_CACHE = 'quran-audio-v2';
-const SHELL_FILES = ['./', './index.html', './manifest.json', './icon-32.png', './icon-180.png', './icon-192.png', './icon-512.png', './hifz-pro-poster.png'];
+const SHELL_FILES = ['./', './index.html', './manifest.json', './icon-32.png', './icon-180.png', './icon-192.png', './icon-512.png', './hifz-pro-poster.png', './splash534.jpg'];
 const FONT_HOSTS = ['fonts.googleapis.com', 'fonts.gstatic.com', 'cdn.jsdelivr.net'];
 
 // ری ڈائریکٹ شدہ جواب کو صاف کاپی میں بدلنا — ورنہ صفحہ کھولتے وقت براؤزر غلطی دیتا ہے
