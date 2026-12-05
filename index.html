@@ -1629,6 +1629,45 @@ html,body{height:100vh;height:100svh;height:calc(100svh / var(--pz,1));overflow:
 .hfz-rs-btns button{flex:1;padding:12px 0;border-radius:14px;font-size:18px;font-weight:700;font-family:inherit;cursor:pointer;border:none}
 .hfz-rs-yes{background:linear-gradient(135deg,var(--gd),var(--gdi));color:#fff}
 .hfz-rs-no{background:transparent;color:var(--txt);border:1.5px solid var(--apbr)!important}
+/* ══ HFZ0312TH060 (#559): تلاوت سلیکشن پینل — اوپر سے کھلتا ہے، قاری/مترجم کھلے بٹن، ہوم اور ریپیٹ ══ */
+#hfzPanel{position:fixed;inset:0;z-index:100000;pointer-events:none;font-family:inherit}
+#hfzPanel .bk{position:absolute;inset:0;background:rgba(0,0,0,.55);opacity:0;transition:opacity .3s}
+#hfzPanel .pn{position:absolute;top:0;left:0;width:min(94vw,430px);max-height:100%;overflow-y:auto;-webkit-overflow-scrolling:touch;box-sizing:border-box;transform:translateY(-105%);transition:transform .32s;direction:rtl;text-align:right;padding:14px 14px 18px;border-radius:0 0 22px 0;background:linear-gradient(160deg,var(--b1,#0b3d2e),var(--b3,#06281e));border:1.5px solid var(--gd,#d4af37);box-shadow:0 12px 40px rgba(0,0,0,.6);color:var(--txt,#fff)}
+#hfzPanel.show{pointer-events:auto}
+#hfzPanel.show .bk{opacity:1}
+#hfzPanel.show .pn{transform:none}
+.hfz-pn-h{display:flex;align-items:center;justify-content:space-between;font-size:21px;font-weight:700;color:var(--ghi,#facc15)}
+.hfz-pn-x{width:34px;height:34px;border-radius:50%;border:1.5px solid var(--apbr,rgba(212,175,55,.5));background:transparent;color:var(--txt,#fff);font-size:18px;cursor:pointer}
+.hfz-pn-t{margin:14px 2px 6px;font-size:15px;font-weight:700;color:var(--ghi,#facc15)}
+.hfz-pn-resume{width:100%;margin-top:10px;padding:12px;border-radius:14px;border:none;font-family:inherit;font-size:16px;font-weight:700;line-height:1.8;color:#fff;cursor:pointer;background:linear-gradient(135deg,#d97706,#b45309)}
+.hfz-pn-resume small{display:block;font-weight:400;font-size:13px;opacity:.92}
+.hfz-chips{display:grid;grid-template-columns:1fr 1fr;gap:8px}
+.hfz-chips.one{grid-template-columns:1fr}
+.hfz-chip{padding:10px 6px;border-radius:13px;font-family:inherit;font-size:15px;font-weight:700;line-height:1.5;cursor:pointer;color:var(--txt,#fff);background:rgba(255,255,255,.07);border:1.5px solid var(--apbr,rgba(212,175,55,.5));transition:all .15s}
+.hfz-chip .dm{font-size:13px;margin-left:4px}
+.hfz-chip.sel{color:#fff;background:linear-gradient(135deg,#16a34a,#0f7a4f);border-color:#facc15;box-shadow:0 0 0 2px rgba(250,204,21,.45),0 3px 10px rgba(0,0,0,.35)}
+.hfz-chip.sel::before{content:'✔ '}
+.hfz-pn-sub{margin:8px 2px 2px;font-size:13px;color:var(--txt2,#cfe8dc)}
+.hfz-pn-in{width:100%;box-sizing:border-box;padding:10px 8px;border-radius:12px;font-family:inherit;font-size:16px;direction:rtl;color:var(--txt,#fff);background:rgba(255,255,255,.08);border:1.5px solid var(--apbr,rgba(212,175,55,.5));outline:none}
+.hfz-pn-in option{color:#0b3d2e;background:#fff}
+.hfz-pn-in:disabled{opacity:.45}
+.hfz-pn-row{display:flex;gap:8px}
+.hfz-pn-row>div{flex:1;min-width:0}
+.hfz-pn-note{font-size:12.5px;line-height:1.7;color:var(--txt2,#cfe8dc);margin-top:3px}
+.hfz-pn-dl{margin-top:12px;padding:9px 10px;border-radius:12px;background:rgba(255,255,255,.07);border:1px solid var(--apbr,rgba(212,175,55,.5));font-size:14px;line-height:1.8}
+.hfz-pn-dl label{display:flex;align-items:center;gap:8px;margin-top:4px;cursor:pointer}
+.hfz-pn-dl input{width:18px;height:18px;accent-color:#16a34a}
+.hfz-pn-go{display:flex;gap:10px;margin-top:16px}
+.hfz-pn-go button{flex:1;padding:13px 0;border-radius:14px;font-family:inherit;font-size:18px;font-weight:700;cursor:pointer;border:none}
+.hfz-pn-ok{color:#fff;background:linear-gradient(135deg,#16a34a,#0f7a4f)}
+.hfz-pn-no{color:var(--txt,#fff);background:transparent;border:1.5px solid var(--apbr,rgba(212,175,55,.5))!important}
+.hfz-home-sel{display:flex;align-items:center;justify-content:center;gap:10px;width:calc(100% - 16px);margin:12px 8px 0;padding:15px 10px;border:none;border-radius:18px;font-family:inherit;font-size:21px;font-weight:700;color:#fff;cursor:pointer;background:linear-gradient(135deg,#16a34a,#0f7a4f);box-shadow:0 4px 14px rgba(0,0,0,.3);direction:rtl}
+.hfz-home-sel small{font-size:13px;font-weight:400;opacity:.92}
+.hfz-tb-btn{flex:0 0 auto;width:30px;height:30px;padding:0;border-radius:50%;border:1.5px solid #d4af37;background:#0b3d2e;color:#fff;font-size:15px;line-height:1;cursor:pointer}
+/* مالک کی ہدایت (#559): تلاوت والے صفحے سے یہ بٹن ہٹا دیے — اب یہ سب سلیکشن پینل میں ہیں (عناصر موجود رہتے ہیں، صرف چھپے ہیں تاکہ باقی کوڈ نہ ٹوٹے) */
+#app .front-wheel-row .fw-block,#app .front-wheel-row .fw-surah-wrap{display:none!important}
+#app #trSelectRow .tr-sel-col:not(.tr-aud-col){display:none!important}
+#app .urdu-bottom-row .wcol-ruku,#app .urdu-bottom-row .wcol-para{display:none!important}
 
 /* ══ ورژن کوڈ — ہر پیج پر صاف، پکا نظر آئے (HFZ610TU018) ══ */
 .ver-code,.wlc-ver-tag{font-family:'Courier New',monospace!important;direction:ltr;unicode-bidi:isolate;white-space:nowrap;letter-spacing:.3px}
@@ -2065,7 +2104,7 @@ body #welcomeOverlay #wlcVerTag2{display:inline-block;margin:3px 0 0!important;f
 <div id="hz534" aria-hidden="true"><div class="bx"><div class="veil"></div><div class="glow"></div><div class="lp l"></div><div class="lp r"></div>
 <div class="mid"><div class="rm050"><div class="t" data-rmt="1">🌙 یکم رمضان المبارک 1448ھ</div><div class="d" dir="ltr" data-rmg="1">Mon, 8 Feb 2027</div><div class="cd" data-rmcd="1">—</div><div class="du">اللہ پاک ہمیں رمضان کی رحمتیں، برکتیں اور سعادتیں نصیب فرمائے</div></div>
 <span class="on" id="hz534on" hidden><i></i><span>Online</span></span><div class="st" hidden><b id="hz534tx"><em id="hz534pc"></em></b><div class="pb"><i id="hz534pb"></i></div></div></div>
-<div class="vsm" id="hz534vc">HFZ0312TH058</div></div></div>
+<div class="vsm" id="hz534vc">HFZ0312TH060</div></div></div>
 <script id="hfz050rm">
 /* HFZ0312TH052 (مالک کا حکم): یکم رمضان 1448ھ (ام القریٰ: پیر 8 فروری 2027) تک الٹی گنتی — اسپلیش اور ہوم پر */
 (function(){
@@ -2248,6 +2287,7 @@ body #welcomeOverlay #wlcVerTag2{display:inline-block;margin:3px 0 0!important;f
         <span class="hh-chev">‹</span>
       </button>
     </div>
+    <button type="button" class="hfz-home-sel" onclick="hfzOpenSelPanel()"><span>🎧</span><span>تلاوت سلیکٹ کریں<br><small>قاری، ترجمہ، سورت، پارہ، آیت سے-تک، ریپیٹ</small></span></button>
 
     <!-- آج کی آیت (متن ایپ کے اپنے قرآنی ڈیٹا سے — عربی اور جالندھری ترجمہ) -->
     <section class="hh-ayah" id="hhAyah" aria-label="آج کی آیت">
@@ -2397,7 +2437,7 @@ body #welcomeOverlay #wlcVerTag2{display:inline-block;margin:3px 0 0!important;f
   <div style="display:none" id="splashNetStatus"><span class="net-dot online" id="splashNetDot"></span><span id="splashNetLabel">آن لائن</span></div>
   <div class="status-block" style="margin-top:10px;">
     <span class="ver-pill" id="splashVerPill">Online</span>
-    <span class="ver-code" id="splashVerCode">HFZ0312TH058</span>
+    <span class="ver-code" id="splashVerCode">HFZ0312TH060</span>
   </div>
 </div>
 
@@ -2406,6 +2446,8 @@ body #welcomeOverlay #wlcVerTag2{display:inline-block;margin:3px 0 0!important;f
   <!-- TOP BAR — سب کچھ ایک ہی باریک لائن میں، اوپر جگہ بچانے کے لیے -->
   <div id="topBar">
     <button class="hfz-exit-btn" onclick="hfzExitApp()" title="ایپ بند کریں">✖ بند</button>
+    <button class="hfz-tb-btn" onclick="hfzGoHome()" title="ہوم">🏠</button>
+    <button class="hfz-tb-btn" onclick="hfzOpenSelPanel()" title="تلاوت کی سلیکشن">🎧</button>
     <div class="status-block-mini">
       <span class="ver-pill" id="tbVerPill">Online</span>
     </div>
@@ -5649,7 +5691,7 @@ function startApp(){
   if(typeof cancelWlcAutoStart==='function')cancelWlcAutoStart();
   const wl=document.getElementById('welcomeOverlay');
   wl.style.transition='opacity .5s';wl.style.opacity='0';
-  setTimeout(()=>{wl.style.display='none';initApp();},500);   /* HFZ0312TH052 (#534): «شروع کریں» → سیدھا تلاوت کا صفحہ — پرانا الگ بسم اللہ صفحہ (runSplash) نہیں */
+  setTimeout(()=>{wl.style.display='none';if(!window._hfzInited)initApp();},500);   /* HFZ0312TH052 (#534): «شروع کریں» → سیدھا تلاوت کا صفحہ — پرانا الگ بسم اللہ صفحہ (runSplash) نہیں */
 }
 function runSplash(){
   document.getElementById('splash').style.display='flex';
@@ -5704,6 +5746,7 @@ function initApp(){
   try{const fs=parseInt(localStorage.getItem('qfontsize_'+APP_VERSION));if(fs&&fs>=18&&fs<=350){curFontSize=fs;document.getElementById('arabicText').style.fontSize=fs+'px';const s=document.getElementById('arZoomSlider');if(s)s.value=fs;}}catch{}
   try{const fs=parseInt(localStorage.getItem('qfontsize_ur_'+APP_VERSION));if(fs&&fs>=18&&fs<=350){urFontSize=fs;document.getElementById('urduText').style.fontSize=fs+'px';const s=document.getElementById('urZoomSlider');if(s)s.value=fs;}}catch{}
   try{applyUrFont(parseInt(localStorage.getItem('ur_font_idx'))||0);}catch{applyUrFont(0);}
+  window._hfzInited=true;
   setTimeout(hfzCheckResume,700);
 }
 
@@ -5891,6 +5934,7 @@ function hfzCloseResume(){
   setTimeout(()=>b.remove(),300);
 }
 function hfzCheckResume(){
+  if(window._hfzSkipResume){window._hfzSkipResume=false;return;}
   const o=hfzReadLast();
   if(!o||document.getElementById('hfzResumeBox'))return;
   const sh=SH[o.s-1];
@@ -5905,6 +5949,129 @@ function hfzCheckResume(){
     +'<button class="hfz-rs-no" onclick="hfzCloseResume()">جی نہیں</button></div></div>';
   document.body.appendChild(box);
   requestAnimationFrame(()=>box.classList.add('show'));
+}
+
+// ══ 🎧 تلاوت سلیکشن پینل (HFZ0312TH060, #559) — ہوم اور تلاوت دونوں صفحوں سے، اوپر سے کھلتا ہے ══
+const HFZ_PN={q:null,lang:'ur',tr:null,rr:false};
+function hfzPnEl(id){return document.getElementById(id);}
+function hfzPnSurah(){
+  const sv=+(hfzPnEl('hfzPnSurah')||{}).value||0;if(sv)return sv;
+  const pv=+(hfzPnEl('hfzPnPara')||{}).value||0;if(pv&&JUZ_START[pv-1])return JUZ_START[pv-1][0];
+  return St.s||1;
+}
+function hfzPnClose(){
+  const b=hfzPnEl('hfzPanel');if(!b)return;
+  b.classList.remove('show');setTimeout(()=>{const x=hfzPnEl('hfzPanel');if(x&&!x.classList.contains('show'))x.remove();},350);
+}
+function hfzPnQ(k){HFZ_PN.q=k;document.querySelectorAll('#hfzPanel .hfz-chip[data-q]').forEach(c=>c.classList.toggle('sel',c.dataset.q===k));hfzPnRefresh();}
+function hfzPnT(l,id){HFZ_PN.lang=l;HFZ_PN.tr=id;document.querySelectorAll('#hfzPanel .hfz-chip[data-t]').forEach(c=>c.classList.toggle('sel',c.dataset.t===id&&c.dataset.l===l));}
+function hfzPnRR(){HFZ_PN.rr=!HFZ_PN.rr;hfzPnEl('hfzPnRR').classList.toggle('sel',HFZ_PN.rr);hfzPnEl('hfzPnRR').firstChild.nodeValue=HFZ_PN.rr?'🔁 ریپیٹ چالو':'🔁 ریپیٹ بند';}
+function hfzPnOnSurah(){if(hfzPnEl('hfzPnSurah').value)hfzPnEl('hfzPnPara').value='';hfzPnRefresh();}
+function hfzPnOnPara(){if(hfzPnEl('hfzPnPara').value)hfzPnEl('hfzPnSurah').value='';hfzPnRefresh();}
+function hfzPnRefresh(){
+  const s=hfzPnSurah(),k=HFZ_PN.q,dl=isSurahDL(k,s),surahMode=QARIS[k].mode==='surah';
+  document.querySelectorAll('#hfzPanel .hfz-chip[data-q] .dm').forEach(m=>{m.textContent=isSurahDL(m.parentNode.dataset.q,s)?'✓':'☁️';});
+  const sv=+hfzPnEl('hfzPnSurah').value||0,fe=hfzPnEl('hfzPnFrom'),te=hfzPnEl('hfzPnTo'),off=!sv||surahMode;
+  fe.disabled=te.disabled=off;
+  if(sv){fe.max=te.max=SH[sv-1].a;fe.placeholder='1';te.placeholder=String(SH[sv-1].a);}else{fe.placeholder='سے';te.placeholder='تک';}
+  if(off){fe.value='';te.value='';}
+  hfzPnEl('hfzPnAyNote').textContent=surahMode?'اس قاری کی پوری سورت چلتی ہے، آیت سے-تک لاگو نہیں':(!sv?'آیت سے-تک کے لیے پہلے سورت چنیں':'');
+  hfzPnEl('hfzPnDlStat').textContent=(dl?'✓ ':'☁️ ')+SH[s-1].ar+(dl?' — اس قاری کی ڈاؤن لوڈ ہے':' — اس قاری کی ڈاؤن لوڈ نہیں ہے');
+  hfzPnEl('hfzPnDlAsk').style.display=dl?'none':'';
+}
+function hfzOpenSelPanel(){
+  if(hfzPnEl('hfzPanel'))return;
+  try{if(typeof CQ==='undefined'||!QARIS[CQ])return;}catch(e){return;}
+  HFZ_PN.q=(typeof CQ!=='undefined'&&QARIS[CQ])?CQ:'afasy';
+  HFZ_PN.lang=curLang;HFZ_PN.tr=curTranslatorId;HFZ_PN.rr=!!St.rr;
+  const o=hfzReadLast();
+  let h='<div class="bk" onclick="hfzPnClose()"></div><div class="pn" role="dialog" aria-modal="true">';
+  h+='<div class="hfz-pn-h"><span>🎧 تلاوت کی سلیکشن</span><button class="hfz-pn-x" onclick="hfzPnClose()">✕</button></div>';
+  if(o){
+    h+='<button class="hfz-pn-resume" onclick="hfzPnResume()">🕌 جہاں تلاوت روکی تھی وہیں سے شروع کریں'
+      +'<small>'+SH[o.s-1].ar+(SHAKIR_OF(o.q)?'':' • آیت '+toUN(o.a))+' — '+QARIS[o.q].name+' — '+hfzAgo(o.ts)+'</small></button>';
+  }
+  h+='<div class="hfz-pn-t">🎙️ قاری</div><div class="hfz-chips">'
+    +Object.keys(QARIS).map(k=>'<button class="hfz-chip'+(k===HFZ_PN.q?' sel':'')+'" data-q="'+k+'" onclick="hfzPnQ(\''+k+'\')"><span class="dm"></span>'+QARIS[k].name+'</button>').join('')+'</div>';
+  h+='<div class="hfz-pn-t">✍️ ترجمہ</div>';
+  LANGUAGES.forEach(l=>{
+    const list=translatorsForLang(l.code).slice().sort((x,y)=>(y.id==='taqiusmani')-(x.id==='taqiusmani'));
+    if(!list.length)return;
+    h+='<div class="hfz-pn-sub">'+l.name+'</div><div class="hfz-chips one">'
+      +list.map(t=>'<button class="hfz-chip'+(t.id===HFZ_PN.tr&&l.code===HFZ_PN.lang?' sel':'')+'" data-t="'+t.id+'" data-l="'+l.code+'" onclick="hfzPnT(\''+l.code+'\',\''+t.id+'\')">'+t.name+'</button>').join('')+'</div>';
+  });
+  h+='<div class="hfz-pn-t">📖 کہاں سے سننا ہے (اختیاری)</div>'
+    +'<select id="hfzPnSurah" class="hfz-pn-in" onchange="hfzPnOnSurah()"><option value="">سورت — منتخب نہیں</option>'+SH.map((x,i)=>'<option value="'+(i+1)+'">'+(i+1)+'. '+x.ar+'</option>').join('')+'</select>'
+    +'<div style="height:8px"></div><select id="hfzPnPara" class="hfz-pn-in" onchange="hfzPnOnPara()"><option value="">پارہ — منتخب نہیں</option>'+PARA_NAMES.map((x,i)=>'<option value="'+(i+1)+'">'+(i+1)+'. '+x+'</option>').join('')+'</select>'
+    +'<div class="hfz-pn-row" style="margin-top:8px"><div><div class="hfz-pn-sub">آیت سے</div><input id="hfzPnFrom" class="hfz-pn-in" type="number" inputmode="numeric" min="1" disabled></div>'
+    +'<div><div class="hfz-pn-sub">آیت تک</div><input id="hfzPnTo" class="hfz-pn-in" type="number" inputmode="numeric" min="1" disabled></div></div>'
+    +'<div class="hfz-pn-note" id="hfzPnAyNote"></div>';
+  h+='<div class="hfz-pn-t">🔁 دہرائی</div><div class="hfz-chips one"><button id="hfzPnRR" class="hfz-chip'+(HFZ_PN.rr?' sel':'')+'" onclick="hfzPnRR()">'+(HFZ_PN.rr?'🔁 ریپیٹ چالو':'🔁 ریپیٹ بند')+'</button></div>';
+  h+='<div class="hfz-pn-dl"><div id="hfzPnDlStat"></div><div id="hfzPnDlAsk"><label><input type="radio" name="hfzPnDlM" id="hfzPnDlNo" checked> صرف چلائیں</label>'
+    +'<label><input type="radio" name="hfzPnDlM" id="hfzPnDlYes"> چلائیں اور ساتھ ساتھ ڈاؤن لوڈ بھی کریں</label></div></div>';
+  h+='<div class="hfz-pn-go"><button class="hfz-pn-ok" onclick="hfzPnApply()">▶ شروع کریں</button><button class="hfz-pn-no" onclick="hfzPnClose()">بند کریں</button></div></div>';
+  const box=document.createElement('div');box.id='hfzPanel';box.innerHTML=h;document.body.appendChild(box);
+  hfzPnRefresh();
+  requestAnimationFrame(()=>requestAnimationFrame(()=>box.classList.add('show')));
+}
+async function hfzPnEnsureApp(){
+  if(window._hfzInited)return;
+  window._hfzSkipResume=true;
+  startApp();
+  for(let i=0;i<60&&!window._hfzInited;i++)await new Promise(r=>setTimeout(r,100));
+  await new Promise(r=>setTimeout(r,300));
+}
+async function hfzPnResume(){
+  hfzPnClose();
+  await hfzPnEnsureApp();
+  hfzResumeYes();
+}
+async function hfzPnApply(){
+  const k=HFZ_PN.q,lang=HFZ_PN.lang,tid=HFZ_PN.tr,sv=+hfzPnEl('hfzPnSurah').value||0,pv=+hfzPnEl('hfzPnPara').value||0;
+  const surahMode=QARIS[k].mode==='surah';
+  let fr=parseInt(hfzPnEl('hfzPnFrom').value),to=parseInt(hfzPnEl('hfzPnTo').value);
+  const dlSn=hfzPnSurah(),wantDl=!!hfzPnEl('hfzPnDlYes').checked&&!isSurahDL(k,dlSn),wantRR=HFZ_PN.rr;
+  hfzPnClose();
+  try{
+    await hfzPnEnsureApp();
+    try{if(St.pl){St.pl=false;aud.pause();}}catch(e){}
+    if(tid&&(tid!==curTranslatorId||lang!==curLang)){
+      if(curLang!==lang)onZabanChange(lang);
+      onMutarjimChange(tid);
+      const zs=hfzPnEl('zabanSelect');if(zs)zs.value=curLang;
+      const ms=hfzPnEl('mutarjimSelect');if(ms)ms.value=curTranslatorId;
+    }
+    if(!!St.rr!==wantRR)togRR();
+    if(CQ!==k)setQari(k);
+    if(sv){
+      selSurah(sv);
+      if(!surahMode){
+        const mx=SH[sv-1].a;
+        let f=isNaN(fr)?1:Math.max(1,Math.min(mx,fr));
+        let t=isNaN(to)?mx:Math.max(1,Math.min(mx,to));
+        if(t<f)t=f;
+        St.fr=f;St.to=t;
+        [['fromManualInput',f],['toManualInput',t]].forEach(([id,v])=>{const e=document.getElementById(id);if(e)e.value=v;});
+        try{scrollAyahWheel('fromWheel',f,true);scrollAyahWheel('toWheel',t,true);}catch(e){}
+        await loadA(sv,f,false);
+      }
+      applySel();
+    }else if(pv){
+      selPara(pv);applySel();
+    }else{
+      await loadA(St.s,SHAKIR?1:St.a,true);
+    }
+    showToast('▶ '+QARIS[k].name+(sv?' — '+SH[sv-1].ar:(pv?' — پارہ '+pv:'')));
+    if(wantDl){
+      dlStop=false;
+      await enqueue([dlSn],k,'⏳ ڈاؤن لوڈ ہو رہا ہے...','✅ '+SH[dlSn-1].ar);
+      runQueue();
+    }
+  }catch(e){}
+}
+function hfzGoHome(){
+  const wl=document.getElementById('welcomeOverlay');if(!wl)return;
+  wl.style.display='';wl.style.opacity='1';wl.scrollTop=0;
 }
 function SHAKIR_OF(k){return QARIS[k]&&QARIS[k].mode==='surah';}
 async function hfzResumeYes(){
@@ -6127,9 +6294,9 @@ function plOnEnded(){
 // ── ورژن کوڈ کا قاعدہ (مالک کی ہدایت): HFZ + تاریخ + مہینہ + دن کے دو حروف + تین ہندسوں کا سیریل ──
 //    مثال: HFZ610TU018 = 6 اکتوبر، منگل (TU)، سیریل 012 — اگلا ورژن 013، پھر 014، 015… (سیریل کبھی دوبارہ شروع نہیں ہوتا)
 //    دن: MO پیر، TU منگل، WE بدھ، TH جمعرات، FR جمعہ، SA ہفتہ، SU اتوار — زِپ کا نام بھی یہی: HFZ610TU018.zip
-const APP_VERSION='HFZ0312TH058';
-const UPDATE_NOTE='⭐ تاثرات کا بڑا ڈبہ اب ایک لائن کی چھوٹی پٹی (آئیکن + بٹن)؛ ✕ دبائیں تو چھوٹا بٹن رہ جاتا ہے';
-const APP_VERSION_DISPLAY='HFZ0312TH058';
+const APP_VERSION='HFZ0312TH060';
+const UPDATE_NOTE='🎧 ہوم اور تلاوت دونوں صفحوں پر «تلاوت سلیکٹ کریں» پینل: قاری/ترجمہ کھلے بٹن، سورت، پارہ، آیت سے-تک، ریپیٹ، ڈاؤن لوڈ؛ 🏠 ہوم بٹن';
+const APP_VERSION_DISPLAY='HFZ0312TH060';
 
 // ══ ONLINE / OFFLINE INDICATOR + VERSION BADGE ══
 function updateNetStatus(){
@@ -7460,7 +7627,7 @@ if('serviceWorker' in navigator){
 })();
 </script>
 
-<script src="https://pbtcodelabs-pbt.github.io/help/widget.js" data-app="hafiz-musab-app" data-ver="HFZ0312TH058" defer></script> <!-- 🆘 HFZ0511TH042: PBT Help Desk -->
+<script src="https://pbtcodelabs-pbt.github.io/help/widget.js" data-app="hafiz-musab-app" data-ver="HFZ0312TH060" defer></script> <!-- 🆘 HFZ0511TH042: PBT Help Desk -->
 <!-- HFZ0312TH052 (#528): ہوم کا نیا ڈیزائن — چار بٹن ایک قطار، خوش آمدید، شیڈول کی پٹی، اصل گنتی -->
 <style id="hfz528css">
 .hh-home .hh-head{padding-bottom:10px!important}
