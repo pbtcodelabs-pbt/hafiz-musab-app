@@ -2104,14 +2104,15 @@ body #welcomeOverlay #wlcVerTag2{display:inline-block;margin:3px 0 0!important;f
 <div id="hz534" aria-hidden="true"><div class="bx"><div class="veil"></div><div class="glow"></div><div class="lp l"></div><div class="lp r"></div>
 <div class="mid"><div class="rm050"><div class="t" data-rmt="1">🌙 یکم رمضان المبارک 1448ھ</div><div class="d" dir="ltr" data-rmg="1">Mon, 8 Feb 2027</div><div class="cd" data-rmcd="1">—</div><div class="du">اللہ پاک ہمیں رمضان کی رحمتیں، برکتیں اور سعادتیں نصیب فرمائے</div></div>
 <span class="on" id="hz534on" hidden><i></i><span>Online</span></span><div class="st" hidden><b id="hz534tx"><em id="hz534pc"></em></b><div class="pb"><i id="hz534pb"></i></div></div></div>
-<div class="vsm" id="hz534vc">HFZ#061</div></div></div>
+<div class="vsm" id="hz534vc">HFZ#062</div></div></div>
 <script id="hfz050rm">
 /* HFZ0312TH052 (مالک کا حکم): یکم رمضان 1448ھ (ام القریٰ: پیر 8 فروری 2027) تک الٹی گنتی — اسپلیش اور ہوم پر */
 (function(){
   var TGT = Date.parse('2027-02-08T00:00:00+05:00'), HY = 1448, CK = '';
   /* HFZ0312TH052 (مالک کا حکم — «مثال نہیں، اصل حساب»): یکم رمضان ہر بار خود حساب سے — وہی ہجری تقویم (ام القریٰ) اور وہی
      دن آگے / پیچھے کی سیٹنگ (hfzHijriAdj، ڈیفالٹ 0) جو ہوم کی ہجری تاریخ میں ہے؛ ہوم کی تاریخ اور گنتی ہمیشہ ایک۔ ہر سال اگلا رمضان خود۔ */
-  function adj(){ var v = NaN; try{ v = parseInt(localStorage.getItem('hfzHijriAdj'), 10); }catch(e){} return (v >= -2 && v <= 1) ? v : 0; }
+  function adj(){ var v = NaN; try{ v = parseInt(localStorage.getItem('hfzHijriAdj'), 10); }catch(e){} return ((v >= -2 && v <= 1) ? v : 0) - (window.hfzRcShiftV || 0); } /* HFZ#062: کیلنڈر کا «یکم رمضان ایک دن پہلے / بعد» */
+  window.addEventListener('hfzrc', function(){ CK = ''; });
   function hj(dt){ try{ var o = {}; new Intl.DateTimeFormat('en-u-ca-islamic-umalqura-nu-latn', { day:'numeric', month:'numeric', year:'numeric' }).formatToParts(dt).forEach(function(x){ if(x.type !== 'literal') o[x.type] = parseInt(x.value, 10); }); return (o.year > 1300 && o.year < 1700) ? o : null; }catch(e){ return null; } }
   function calc(){
     var a = adj(), n = new Date(), key = a + '|' + n.getFullYear() + '-' + n.getMonth() + '-' + n.getDate(); if(key === CK) return; CK = key;
@@ -2129,7 +2130,7 @@ body #welcomeOverlay #wlcVerTag2{display:inline-block;margin:3px 0 0!important;f
   }
   function txt(){
     calc(); var a0 = adj(), n0 = new Date(), h0 = hj(new Date(n0.getFullYear(), n0.getMonth(), n0.getDate() + a0, 12));
-    if(h0 && h0.month === 9) return '🌙 رمضان المبارک — ' + h0.day + ' واں روزہ — رمضان مبارک!';
+    if(h0 && h0.month === 9){ var lv = ''; try{ lv = window.hfzRcLive ? '<br>' + window.hfzRcLive() : ''; }catch(e){} return '🌙 ' + h0.day + ' واں روزہ — رمضان مبارک!' + lv; } /* HFZ#062: رمضان میں سحری / افطار کی الٹی گنتی (چنا ہوا شہر) */
     var ms = TGT - Date.now();
     if(ms <= 0) return ms > -30*864e5 ? '🌙 رمضان مبارک!' : '';
     var now = new Date(), t = new Date(TGT), m = (t.getFullYear()-now.getFullYear())*12 + t.getMonth()-now.getMonth(), a = new Date(now);
@@ -2151,6 +2152,313 @@ body #welcomeOverlay #wlcVerTag2{display:inline-block;margin:3px 0 0!important;f
   tick(); setInterval(tick, 1000);
 })();
 </script>
+<style id="hfz062css">
+/* HFZ#062 (مالک کا حکم): رمضان کیلنڈر — شہر کے حساب سے سحری / افطار، عشرے، آیت، تین ڈیزائن، تصویر شیئر */
+#hhRm050,#hz534 .rm050{cursor:pointer;-webkit-tap-highlight-color:transparent}
+.rc62hint{display:inline-block;margin-top:4px;padding:2px 12px;border-radius:999px;background:rgba(253,230,138,.16);border:1px solid rgba(253,230,138,.55);color:#fde68a;font-size:13px;line-height:1.9}
+#rc62{position:fixed;inset:0;z-index:2147482000;display:none;direction:rtl;font-family:'Jameel-Noori.N','JN',serif;background:var(--b2);color:var(--tx);
+ --b1:#0b3d2e;--b2:#04261b;--gd:#d4af37;--tx:#fff;--sb:#bbf7d0;--ra:rgba(255,255,255,.06);--ac:#fde68a;--cd:rgba(255,255,255,.07)}
+#rc62.th-n{--b1:#10224e;--b2:#070f2b;--gd:#e8c25a;--tx:#fff;--sb:#c7d2fe;--ra:rgba(255,255,255,.06);--ac:#fde68a;--cd:rgba(255,255,255,.07)}
+#rc62.th-m{--b1:#fff8ec;--b2:#f4e4c4;--gd:#9a3412;--tx:#3b0d0d;--sb:#7c2d12;--ra:rgba(154,52,18,.07);--ac:#7f1d1d;--cd:rgba(255,255,255,.65)}
+#rc62.on{display:flex;flex-direction:column}
+#rc62 .tb{display:flex;align-items:center;gap:8px;padding:calc(8px + env(safe-area-inset-top,0px)) 10px 8px;background:var(--b1);border-bottom:2px solid var(--gd)}
+#rc62 .tb b{flex:1;text-align:center;font-family:'JNK050','Jameel-Noori.N',serif;font-size:22px;color:var(--gd)}
+#rc62 .tb button{min-width:40px;height:36px;border-radius:10px;border:1.5px solid var(--gd);background:transparent;color:var(--gd);font:700 18px Arial,sans-serif}
+#rc62 .sc{flex:1;overflow-y:auto;overflow-x:hidden;padding:10px 10px 40px;background:linear-gradient(var(--b1),var(--b2) 420px)}
+#rc62 .hero{position:relative;text-align:center;border:2px solid var(--gd);border-radius:20px;padding:14px 10px 12px;background:var(--cd);box-shadow:0 0 20px rgba(212,175,55,.25);overflow:hidden}
+#rc62 .hero svg.orn{position:absolute;top:0;width:46px;height:96px;opacity:.9}
+#rc62 .hero svg.l{left:6px}#rc62 .hero svg.r{right:6px}
+#rc62 .ar{font-family:'Amiri Quran','Noto Naskh Arabic',serif;direction:rtl;font-size:21px;line-height:2;color:var(--ac);padding:0 40px}
+#rc62 .tr{font-size:15px;line-height:1.9;color:var(--sb);padding:0 8px}
+#rc62 .ref{font-size:12px;color:var(--sb);opacity:.85}
+#rc62 .tt{font-family:'JNK050','Jameel-Noori.N',serif;font-size:34px;line-height:1.6;color:var(--gd);margin-top:6px}
+#rc62 .yr{font:800 16px Arial,sans-serif;color:var(--tx);letter-spacing:.5px}
+#rc62 .kd{display:grid;grid-template-columns:1fr 1fr;gap:6px;margin-top:10px}
+#rc62 .kd div{border:1px solid var(--gd);border-radius:12px;padding:4px 6px;font-size:14px;line-height:1.7;background:var(--ra)}
+#rc62 .kd div b{display:block;color:var(--gd);font-size:13px}
+#rc62 .kd div i{font:700 13px Arial,sans-serif;font-style:normal}
+#rc62 .row1{display:flex;gap:8px;align-items:center;margin-top:10px}
+#rc62 .city{flex:1;display:flex;align-items:center;gap:6px;border:1.5px solid var(--gd);border-radius:14px;padding:6px 10px;background:var(--cd);font-size:17px;min-width:0}
+#rc62 .city span{flex:1;white-space:nowrap;overflow:hidden;text-overflow:ellipsis}
+#rc62 .btn{border:1.5px solid var(--gd);background:var(--gd);color:var(--b2);border-radius:12px;padding:4px 12px;font:inherit;font-size:16px;line-height:1.8;cursor:pointer;white-space:nowrap}
+#rc62.th-m .btn{color:#fff}
+#rc62 .btn.o{background:transparent;color:var(--gd)}
+#rc62 .live{margin-top:10px;border:2px solid var(--gd);border-radius:16px;padding:8px;text-align:center;background:var(--cd)}
+#rc62 .live .tm{display:flex;gap:8px}
+#rc62 .live .tm div{flex:1;border-radius:12px;padding:4px;background:var(--ra)}
+#rc62 .live .tm b{display:block;font-size:15px;color:var(--sb)}
+#rc62 .live .tm i{font:800 22px Arial,sans-serif;font-style:normal;color:var(--tx);direction:ltr;unicode-bidi:isolate;display:block}
+#rc62 .live .lh{font-size:15px;color:var(--gd);margin-bottom:4px}
+#rc62 .live .cdn{margin-top:6px;font-size:17px;line-height:1.9}
+#rc62 .live .cdn b{font:800 19px Arial,sans-serif;color:var(--gd);padding:0 2px}
+#rc62 .opt{margin-top:10px;border:1px solid var(--gd);border-radius:14px;padding:6px 8px;background:var(--cd);font-size:15px}
+#rc62 .opt .ln{display:flex;align-items:center;gap:6px;flex-wrap:wrap;margin:3px 0}
+#rc62 .opt .ln>span{min-width:62px;color:var(--sb)}
+#rc62 .sw{width:34px;height:34px;border-radius:50%;border:3px solid transparent;cursor:pointer}
+#rc62 .sw.on{border-color:var(--gd);box-shadow:0 0 0 2px var(--b2)}
+#rc62 .ch{border:1px solid var(--gd);border-radius:999px;padding:1px 10px;background:transparent;color:var(--tx);font:inherit;font-size:14px;line-height:1.9;cursor:pointer}
+#rc62 .ch.on{background:var(--gd);color:var(--b2)}
+#rc62.th-m .ch.on{color:#fff}
+#rc62 .acts{display:flex;gap:8px;margin-top:10px}
+#rc62 .acts .btn{flex:1;font-size:17px}
+#rc62 .ash{margin-top:14px;border:2px solid var(--gd);border-radius:18px;overflow:hidden;background:var(--cd)}
+#rc62 .ash .hd{padding:6px 8px;text-align:center;background:var(--b1);border-bottom:1.5px solid var(--gd)}
+#rc62 .ash .hd .n{font-family:'JNK050','Jameel-Noori.N',serif;font-size:24px;color:var(--gd);line-height:1.6}
+#rc62 .ash .hd .du{font-family:'Amiri Quran','Noto Naskh Arabic',serif;font-size:18px;color:var(--ac);line-height:1.9}
+#rc62 .ash .hd .ut{font-size:13px;color:var(--sb);line-height:1.7}
+#rc62 table{width:100%;border-collapse:collapse;table-layout:fixed}
+#rc62 th{font-weight:400;font-size:14px;color:var(--sb);padding:4px 2px;border-bottom:1px solid var(--gd)}
+#rc62 td{text-align:center;padding:4px 2px;border-bottom:1px solid rgba(212,175,55,.25);font-size:15px;line-height:1.5}
+#rc62 tr:nth-child(even) td{background:var(--ra)}
+#rc62 td .nb{display:inline-flex;align-items:center;justify-content:center;width:30px;height:30px;border-radius:50%;border:1.5px solid var(--gd);font:800 14px Arial,sans-serif;color:var(--gd)}
+#rc62 td .g{display:block;font:700 13px Arial,sans-serif;direction:ltr}
+#rc62 td .t{font:800 15px Arial,sans-serif;direction:ltr;display:inline-block}
+#rc62 tr.fr td .dy{color:var(--gd);font-weight:700}
+#rc62 tr.td td{background:rgba(253,224,71,.22)!important}
+#rc62 tr.td td:first-child{box-shadow:inset 4px 0 0 var(--gd)}
+#rc62 tr.nt td{padding:2px;font-size:13px;color:var(--gd);background:transparent!important}
+#rc62 .eid{margin-top:12px;text-align:center;border:2px dashed var(--gd);border-radius:16px;padding:8px;font-size:18px;background:var(--cd)}
+#rc62 .eid b{font-family:'JNK050','Jameel-Noori.N',serif;font-size:26px;color:var(--gd)}
+#rc62 .dua2{margin-top:12px;display:grid;gap:8px}
+#rc62 .dua2 div{border:1px solid var(--gd);border-radius:14px;padding:6px 8px;text-align:center;background:var(--cd)}
+#rc62 .dua2 b{color:var(--gd);font-size:16px}
+#rc62 .nt2{margin-top:10px;font-size:13px;line-height:1.9;color:var(--sb);text-align:center}
+#rc62s{position:fixed;inset:0;z-index:2147482100;display:none;background:rgba(0,0,0,.55);direction:rtl;font-family:'Jameel-Noori.N','JN',serif}
+#rc62s.on{display:block}
+#rc62s .bx{position:absolute;left:0;right:0;bottom:0;height:82vh;background:#fff;color:#111;border-radius:20px 20px 0 0;display:flex;flex-direction:column;overflow:hidden}
+#rc62s .hd{display:flex;gap:8px;align-items:center;padding:10px;border-bottom:1px solid #e5e7eb}
+#rc62s .hd b{flex:1;font-size:19px;color:#0b3d2e}
+#rc62s .hd button{border:0;background:#f3f4f6;border-radius:10px;width:38px;height:36px;font:700 18px Arial}
+#rc62s input{margin:8px 10px 4px;padding:8px 12px;border:1.5px solid #0e6b43;border-radius:12px;font:inherit;font-size:17px;direction:rtl}
+#rc62s .gps,#rc62s .web{margin:4px 10px;padding:6px 10px;border:1.5px solid #0e6b43;border-radius:12px;background:#ecfdf5;color:#065f46;font:inherit;font-size:16px;text-align:right;cursor:pointer}
+#rc62s .web{background:#eff6ff;border-color:#2563eb;color:#1e3a8a;display:none}
+#rc62s .ls{flex:1;overflow-y:auto;padding:0 10px 30px}
+#rc62s .gh{position:sticky;top:0;background:#f0fdf4;color:#065f46;font-size:15px;padding:3px 8px;border-radius:8px;margin-top:8px}
+#rc62s .it{display:flex;justify-content:space-between;align-items:center;gap:8px;padding:8px 6px;border-bottom:1px solid #f1f5f9;font-size:17px;cursor:pointer}
+#rc62s .it small{font:600 12px Arial,sans-serif;color:#64748b;direction:ltr}
+#rc62s .it.on{background:#fef9c3}
+#rc62s .msg{padding:10px;text-align:center;color:#64748b;font-size:15px}
+</style>
+<script id="hfz062rc">
+/* HFZ#062 (مالک کا حکم): رمضان کی الٹی گنتی دبائیں → پورا رمضان کیلنڈر (یکم سے آخری روزہ، اسلامی + انگریزی تاریخ، دن، عشرے)
+   سحری = صبح صادق (فجر کا زاویہ)، افطار = غروب آفتاب — فون میں حساب (انٹرنیٹ کے بغیر)، چنا ہوا شہر hfzRcCity؛ رمضان میں
+   اسپلیش / ہوم کی گنتی سحری / افطار کی الٹی گنتی بن جاتی ہے (window.hfzRcLive)۔ یکم رمضان: ام القریٰ + hfzHijriAdj + hfzRcShift */
+(function(){
+  var R = Math.PI/180;
+  function sn(d){return Math.sin(d*R);} function cs(d){return Math.cos(d*R);}
+  function fx(a,b){a=a-b*Math.floor(a/b);return a<0?a+b:a;}
+  function jul(y,m,d){if(m<=2){y-=1;m+=12;}var A=Math.floor(y/100),B=2-A+Math.floor(A/4);return Math.floor(365.25*(y+4716))+Math.floor(30.6001*(m+1))+d+B-1524.5;}
+  function sun(jd){var D=jd-2451545,g=fx(357.529+0.98560028*D,360),q=fx(280.459+0.98564736*D,360),L=fx(q+1.915*sn(g)+0.020*sn(2*g),360),e=23.439-0.00000036*D;
+    var RA=Math.atan2(cs(e)*sn(L),cs(L))/R/15;return{dc:Math.asin(sn(e)*sn(L))/R,eq:q/15-fx(RA,24)};}
+  /* ایک دن کے اوقات (شہر کے مقامی گھنٹے، اعشاریہ): f = صبح صادق، m = غروب */
+  function times(y,mo,d,c,tz){
+    var jd=jul(y,mo,d)-c.lo/(15*24), lat=c.la;
+    function at(ang,t,ccw){var p=sun(jd+t),noon=fx(12-p.eq,24),x=(-sn(ang)-sn(p.dc)*sn(lat))/(cs(p.dc)*cs(lat));x=Math.max(-1,Math.min(1,x));var T=Math.acos(x)/R/15;return noon+(ccw?-T:T);}
+    var f=5/24,m=18/24;for(var i=0;i<2;i++){f=at(c.fa||18,f,1)/24;m=at(0.833,m,0)/24;}
+    var adj=tz-c.lo/15;return{f:f*24+adj,m:m*24+adj};
+  }
+  function tzOff(tz,y,mo,d){try{var dt=new Date(Date.UTC(y,mo-1,d,12)),o={};new Intl.DateTimeFormat('en-US',{timeZone:tz,hourCycle:'h23',year:'numeric',month:'numeric',day:'numeric',hour:'numeric',minute:'numeric'}).formatToParts(dt).forEach(function(p){o[p.type]=+p.value;});
+    return (Date.UTC(o.year,o.month-1,o.day,o.hour%24,o.minute)-dt.getTime())/36e5;}catch(e){return 5;}}
+  function tzToday(tz){try{var o={};new Intl.DateTimeFormat('en-US',{timeZone:tz,year:'numeric',month:'numeric',day:'numeric'}).formatToParts(new Date()).forEach(function(p){o[p.type]=+p.value;});return[o.year,o.month,o.day];}catch(e){var n=new Date();return[n.getFullYear(),n.getMonth()+1,n.getDate()];}}
+  function hm(h){h=fx(h,24);var t=Math.round(h*60),H=Math.floor(t/60)%24,M=t%60,ap=H<12?'AM':'PM',h12=H%12||12;return h12+':'+(M<10?'0':'')+M+' '+ap;}
+  function inst(y,mo,d,h,tz){return Date.UTC(y,mo-1,d)+(h-tz)*36e5;}
+
+  /* ── شہر ── */
+  var PK='Asia/Karachi', G=[
+   ['پنجاب',PK,'لاہور|Lahore|31.55|74.34,ملتان|Multan|30.20|71.47,فیصل آباد|Faisalabad|31.42|73.08,راولپنڈی|Rawalpindi|33.60|73.05,گوجرانوالہ|Gujranwala|32.16|74.19,سیالکوٹ|Sialkot|32.49|74.53,بہاولپور|Bahawalpur|29.40|71.68,سرگودھا|Sargodha|32.08|72.67,شیخوپورہ|Sheikhupura|31.71|73.98,رحیم یار خان|Rahim Yar Khan|28.42|70.30,جھنگ|Jhang|31.27|72.32,ڈیرہ غازی خان|Dera Ghazi Khan|30.05|70.63,گجرات|Gujrat|32.57|74.08,ساہیوال|Sahiwal|30.67|73.11,اوکاڑہ|Okara|30.81|73.45,قصور|Kasur|31.12|74.45,وہاڑی|Vehari|30.04|72.35,خانیوال|Khanewal|30.30|71.93,مظفرگڑھ|Muzaffargarh|30.07|71.19,لیہ|Layyah|30.96|70.94,بھکر|Bhakkar|31.63|71.06,میانوالی|Mianwali|32.58|71.54,خوشاب|Khushab|32.30|72.35,چکوال|Chakwal|32.93|72.86,جہلم|Jhelum|32.94|73.73,اٹک|Attock|33.77|72.36,منڈی بہاؤالدین|Mandi Bahauddin|32.59|73.49,حافظ آباد|Hafizabad|32.07|73.69,نارووال|Narowal|32.10|74.87,ننکانہ صاحب|Nankana Sahib|31.45|73.71,چنیوٹ|Chiniot|31.72|72.98,ٹوبہ ٹیک سنگھ|Toba Tek Singh|30.97|72.48,پاکپتن|Pakpattan|30.34|73.39,لودھراں|Lodhran|29.54|71.63,بہاولنگر|Bahawalnagar|29.99|73.25,راجن پور|Rajanpur|29.10|70.33,تونسہ|Taunsa|30.70|70.65,کوٹ ادو|Kot Addu|30.47|70.97,مری|Murree|33.91|73.39,تلہ گنگ|Talagang|32.93|72.42,وزیرآباد|Wazirabad|32.44|74.12,عارف والا|Arifwala|30.29|73.06,بورے والا|Burewala|30.16|72.68,کمالیہ|Kamalia|30.73|72.65,گوجرہ|Gojra|31.15|72.69,جڑانوالہ|Jaranwala|31.33|73.42,شورکوٹ|Shorkot|30.83|72.07,کبیروالا|Kabirwala|30.40|71.87,میاں چنوں|Mian Channu|30.44|72.36,چیچہ وطنی|Chichawatni|30.53|72.69,دیپالپور|Depalpur|30.67|73.65,حاصل پور|Hasilpur|29.69|72.55,چشتیاں|Chishtian|29.80|72.86,ہارون آباد|Haroonabad|29.61|73.14,خانپور|Khanpur|28.65|70.66,صادق آباد|Sadiqabad|28.31|70.13,لیاقت پور|Liaquatpur|28.93|70.95,احمد پور شرقیہ|Ahmedpur East|29.14|71.26,علی پور|Alipur|29.38|70.91,جام پور|Jampur|29.64|70.60,شجاع آباد|Shujabad|29.88|71.30,جلال پور پیروالا|Jalalpur Pirwala|29.51|71.22,کروڑ لعل عیسن|Karor Lal Esan|31.22|70.95,چوک اعظم|Chowk Azam|30.97|71.21,فتح پور|Fatehpur (Layyah)|31.18|71.21,دریا خان|Darya Khan|31.79|71.10,کلورکوٹ|Kallur Kot|32.16|71.27,بھلوال|Bhalwal|32.27|72.90,کامونکی|Kamoke|31.97|74.22,ڈسکہ|Daska|32.32|74.35,ٹیکسلا|Taxila|33.75|72.80'],
+   ['اسلام آباد',PK,'اسلام آباد|Islamabad|33.69|73.05'],
+   ['سندھ',PK,'کراچی|Karachi|24.86|67.01,حیدرآباد|Hyderabad|25.40|68.37,سکھر|Sukkur|27.70|68.86,لاڑکانہ|Larkana|27.56|68.21,نواب شاہ|Nawabshah|26.25|68.41,میرپور خاص|Mirpur Khas|25.53|69.01,جیکب آباد|Jacobabad|28.28|68.44,شکارپور|Shikarpur|27.96|68.64,خیرپور|Khairpur|27.53|68.76,دادو|Dadu|26.73|67.78,ٹھٹھہ|Thatta|24.75|67.92,بدین|Badin|24.66|68.84,سانگھڑ|Sanghar|26.05|68.95,عمرکوٹ|Umerkot|25.36|69.74,مٹھی (تھرپارکر)|Mithi|24.74|69.80,گھوٹکی|Ghotki|28.01|69.32,کشمور|Kashmore|28.43|69.58,نوشہرو فیروز|Naushahro Feroze|26.84|68.12,جامشورو|Jamshoro|25.43|68.28,ٹنڈو الہ یار|Tando Allahyar|25.46|68.72,ٹنڈو محمد خان|Tando Muhammad Khan|25.12|68.54,مٹیاری|Matiari|25.60|68.45,قمبر|Qambar|27.59|68.00,سجاول|Sujawal|24.61|68.07'],
+   ['خیبر پختونخوا',PK,'پشاور|Peshawar|34.01|71.58,مردان|Mardan|34.20|72.05,ایبٹ آباد|Abbottabad|34.15|73.21,سوات (مینگورہ)|Swat Mingora|34.78|72.36,کوہاٹ|Kohat|33.59|71.44,بنوں|Bannu|32.99|70.60,ڈیرہ اسماعیل خان|Dera Ismail Khan|31.83|70.90,چارسدہ|Charsadda|34.15|71.73,نوشہرہ|Nowshera|34.02|71.98,صوابی|Swabi|34.12|72.47,مانسہرہ|Mansehra|34.33|73.20,ہری پور|Haripur|33.99|72.93,لکی مروت|Lakki Marwat|32.61|70.91,کرک|Karak|33.12|71.09,ٹانک|Tank|32.07|70.38,چترال|Chitral|35.85|71.79,دیر (تیمرگرہ)|Dir Timergara|34.83|71.84,بٹگرام|Battagram|34.68|73.02,ہنگو|Hangu|33.53|71.06,بونیر|Buner|34.50|72.48,شانگلہ|Shangla|34.92|72.63,ملاکنڈ (بٹ خیلہ)|Malakand|34.62|71.97,باجوڑ (خار)|Bajaur|34.73|71.52,خیبر (لنڈی کوتل)|Khyber|34.10|71.15,کرم (پاراچنار)|Parachinar|33.90|70.10,شمالی وزیرستان (میران شاہ)|Miranshah|33.00|70.07,جنوبی وزیرستان (وانا)|Wana|32.30|69.58'],
+   ['بلوچستان',PK,'کوئٹہ|Quetta|30.18|66.98,گوادر|Gwadar|25.12|62.32,تربت|Turbat|26.00|63.05,خضدار|Khuzdar|27.81|66.61,سبی|Sibi|29.54|67.88,ژوب|Zhob|31.34|69.45,لورالائی|Loralai|30.37|68.60,چمن|Chaman|30.92|66.45,نوشکی|Noshki|29.55|66.02,مستونگ|Mastung|29.80|66.85,قلات|Kalat|29.03|66.59,پنجگور|Panjgur|26.96|64.09,حب|Hub|25.05|66.91,ڈیرہ مراد جمالی|Dera Murad Jamali|28.55|68.22,ڈیرہ بگٹی|Dera Bugti|29.03|69.15,بارکھان|Barkhan|29.90|69.52,خاران|Kharan|28.58|65.42,پشین|Pishin|30.58|67.00'],
+   ['گلگت بلتستان و آزاد کشمیر',PK,'گلگت|Gilgit|35.92|74.31,سکردو|Skardu|35.30|75.63,ہنزہ|Hunza|36.32|74.67,مظفرآباد|Muzaffarabad|34.37|73.47,میرپور|Mirpur AJK|33.15|73.75,راولاکوٹ|Rawalakot|33.86|73.76,کوٹلی|Kotli|33.52|73.90,باغ|Bagh|33.98|73.78'],
+   ['سعودی عرب','Asia/Riyadh','مکہ مکرمہ|Makkah|21.42|39.83,مدینہ منورہ|Madinah|24.47|39.61,جدہ|Jeddah|21.49|39.19,ریاض|Riyadh|24.71|46.68,دمام|Dammam|26.42|50.09,طائف|Taif|21.27|40.42,تبوک|Tabuk|28.38|36.57,ابہا|Abha|18.22|42.50'],
+   ['متحدہ عرب امارات','Asia/Dubai','دبئی|Dubai|25.20|55.27,ابوظہبی|Abu Dhabi|24.45|54.38,شارجہ|Sharjah|25.35|55.42,العین|Al Ain|24.21|55.74'],
+   ['خلیجی ممالک','',"دوحہ (قطر)|Doha|25.29|51.53|Asia/Qatar,کویت|Kuwait City|29.38|47.99|Asia/Kuwait,مسقط (عمان)|Muscat|23.59|58.41|Asia/Muscat,منامہ (بحرین)|Manama|26.23|50.59|Asia/Bahrain"],
+   ['دنیا','',"لندن|London|51.51|-0.13|Europe/London,برمنگھم|Birmingham|52.49|-1.89|Europe/London,مانچسٹر|Manchester|53.48|-2.24|Europe/London,بریڈفورڈ|Bradford|53.80|-1.76|Europe/London,گلاسگو|Glasgow|55.86|-4.25|Europe/London,پیرس|Paris|48.86|2.35|Europe/Paris,میلان|Milan|45.46|9.19|Europe/Rome,بارسلونا|Barcelona|41.39|2.17|Europe/Madrid,استنبول|Istanbul|41.01|28.98|Europe/Istanbul,نیویارک|New York|40.71|-74.01|America/New_York,شکاگو|Chicago|41.88|-87.63|America/Chicago,ہیوسٹن|Houston|29.76|-95.37|America/Chicago,ٹورانٹو|Toronto|43.65|-79.38|America/Toronto,سڈنی|Sydney|-33.87|151.21|Australia/Sydney,کابل|Kabul|34.53|69.17|Asia/Kabul,دہلی|Delhi|28.61|77.21|Asia/Kolkata,ڈھاکہ|Dhaka|23.81|90.41|Asia/Dhaka,قاہرہ|Cairo|30.04|31.24|Africa/Cairo,کوالالمپور|Kuala Lumpur|3.14|101.69|Asia/Kuala_Lumpur,جوہانسبرگ|Johannesburg|-26.20|28.05|Africa/Johannesburg"]
+  ];
+  /* فجر کا زاویہ: پاکستان / اکثر جگہ 18°، سعودی ام القریٰ 18.5°، امارات 18.2°، امریکہ 15°، مصر 19.5°، ملائیشیا 20° */
+  function fajrA(tz){if(/Riyadh/.test(tz))return 18.5;if(/Dubai/.test(tz))return 18.2;if(/^America\//.test(tz))return 15;if(/Cairo/.test(tz))return 19.5;if(/Kuala/.test(tz))return 20;return 18;}
+  var ALL=[];G.forEach(function(g){g[2].split(',').forEach(function(s){var p=s.split('|'),tz=p[4]||g[1];ALL.push({n:p[0],e:p[1],la:+p[2],lo:+p[3],tz:tz,fa:fajrA(tz),gp:g[0]});});});
+  function ls(k,v){try{if(v===undefined)return localStorage.getItem(k);if(v===null)localStorage.removeItem(k);else localStorage.setItem(k,v);}catch(e){}return null;}
+  function city(){var c=null;try{c=JSON.parse(ls('hfzRcCity')||'null');}catch(e){}if(c&&isFinite(c.la)&&isFinite(c.lo)&&c.tz)return c;return ALL[1];}
+  function shift(){var v=parseInt(ls('hfzRcShift'),10);return(v>=-1&&v<=1)?v:0;}
+  window.hfzRcShiftV=shift();
+
+  /* ── رمضان کے دن ── */
+  function hadj(){var v=parseInt(ls('hfzHijriAdj'),10);return((v>=-2&&v<=1)?v:0)-shift();}
+  function hj(dt){try{var o={};new Intl.DateTimeFormat('en-u-ca-islamic-umalqura-nu-latn',{day:'numeric',month:'numeric',year:'numeric'}).formatToParts(dt).forEach(function(x){if(x.type!=='literal')o[x.type]=parseInt(x.value,10);});return(o.year>1300&&o.year<1700)?o:null;}catch(e){return null;}}
+  function ramadan(){
+    var a=hadj(),n=new Date(),t0=new Date(n.getFullYear(),n.getMonth(),n.getDate(),12);
+    for(var i=-31;i<420;i++){var g=new Date(t0.getFullYear(),t0.getMonth(),t0.getDate()+i,12),h=hj(new Date(g.getFullYear(),g.getMonth(),g.getDate()+a,12));
+      if(!h)return null;
+      if(h.month===9&&h.day===1){var len=0;for(var j=0;j<31;j++){var hh=hj(new Date(g.getFullYear(),g.getMonth(),g.getDate()+j+a,12));if(!hh||hh.month!==9)break;len++;}
+        if(i+len>0)return{s:g,len:len||30,hy:h.year};}}
+    return null;
+  }
+  var UD=['اتوار','پیر','منگل','بدھ','جمعرات','جمعہ','ہفتہ'],UM=['جنوری','فروری','مارچ','اپریل','مئی','جون','جولائی','اگست','ستمبر','اکتوبر','نومبر','دسمبر'];
+  function gstr(d){return d.toLocaleDateString('en-GB',{day:'numeric',month:'short',year:'numeric'});}
+  function ustr(d){return UD[d.getDay()]+'، '+d.getDate()+' '+UM[d.getMonth()]+' '+d.getFullYear();}
+  function rows(){
+    var r=ramadan();if(!r)return null;var c=city(),out=[],td=tzToday(c.tz),tk=td.join('-');
+    for(var i=0;i<r.len;i++){var d=new Date(r.s.getFullYear(),r.s.getMonth(),r.s.getDate()+i,12),y=d.getFullYear(),m=d.getMonth()+1,dd=d.getDate(),z=tzOff(c.tz,y,m,dd),t=times(y,m,dd,c,z);
+      out.push({n:i+1,d:d,f:t.f,m:t.m,fr:d.getDay()===5,td:(y+'-'+m+'-'+dd)===tk});}
+    var e=new Date(r.s.getFullYear(),r.s.getMonth(),r.s.getDate()+r.len,12);
+    return{r:r,c:c,L:out,eid:e};
+  }
+  /* ── رمضان میں سحری / افطار کی الٹی گنتی (اسپلیش + ہوم) ── */
+  function parts(ms){ms=Math.max(0,ms);var h=Math.floor(ms/36e5),m=Math.floor(ms%36e5/6e4),s=Math.floor(ms%6e4/1e3);return'<b>'+h+'</b> گھنٹے <b>'+m+'</b> منٹ <b>'+s+'</b> سیکنڈ';}
+  function live(){
+    var c=city(),td=tzToday(c.tz),y=td[0],m=td[1],d=td[2],z=tzOff(c.tz,y,m,d),t=times(y,m,d,c,z),now=Date.now(),F=inst(y,m,d,t.f,z),M=inst(y,m,d,t.m,z),lab,tg;
+    if(now<F){lab='سحری ختم ہونے میں';tg=F;}else if(now<M){lab='افطار میں';tg=M;}
+    else{var n2=new Date(Date.UTC(y,m-1,d+1)),y2=n2.getUTCFullYear(),m2=n2.getUTCMonth()+1,d2=n2.getUTCDate(),z2=tzOff(c.tz,y2,m2,d2),t2=times(y2,m2,d2,c,z2);lab='سحری ختم ہونے میں';tg=inst(y2,m2,d2,t2.f,z2);t=t2;}
+    return{lab:lab,ms:tg-now,f:hm(t.f),m:hm(t.m),c:c};
+  }
+  window.hfzRcLive=function(){var L=live();return L.lab+' '+parts(L.ms);};
+  window.hfzRcLiveSub=function(){var L=live();return L.c.n+' — سحری '+L.f+' · افطار '+L.m;};
+
+  /* ── کیلنڈر کا صفحہ ── */
+  var AY='يَا أَيُّهَا الَّذِينَ آمَنُوا كُتِبَ عَلَيْكُمُ الصِّيَامُ كَمَا كُتِبَ عَلَى الَّذِينَ مِن قَبْلِكُمْ لَعَلَّكُمْ تَتَّقُونَ',
+      AYU='اے ایمان والو! تم پر روزے فرض کیے گئے جیسے تم سے پہلے لوگوں پر فرض کیے گئے تھے، تاکہ تم پرہیزگار بن جاؤ',
+      ASH=[['پہلا عشرہ — رحمت','رَبِّ اغْفِرْ وَارْحَمْ وَأَنْتَ خَيْرُ الرّٰحِمِينَ','اے میرے رب! بخش دے اور رحم فرما، تو سب سے بہتر رحم کرنے والا ہے'],
+           ['دوسرا عشرہ — مغفرت','أَسْتَغْفِرُ اللّٰهَ رَبِّي مِنْ كُلِّ ذَنْبٍ وَأَتُوبُ إِلَيْهِ','میں اپنے رب اللہ سے ہر گناہ کی معافی مانگتا ہوں اور اسی کی طرف رجوع کرتا ہوں'],
+           ['تیسرا عشرہ — جہنم سے نجات','اَللّٰهُمَّ أَجِرْنِي مِنَ النَّارِ','اے اللہ! مجھے جہنم کی آگ سے بچا لے']],
+      DS='وَبِصَوْمِ غَدٍ نَّوَيْتُ مِنْ شَهْرِ رَمَضَانَ',
+      DI='اَللّٰهُمَّ إِنِّي لَكَ صُمْتُ وَبِكَ آمَنْتُ وَعَلَيْكَ تَوَكَّلْتُ وَعَلٰى رِزْقِكَ أَفْطَرْتُ',
+      DQ='اَللّٰهُمَّ إِنَّكَ عَفُوٌّ تُحِبُّ الْعَفْوَ فَاعْفُ عَنِّي';
+  var THS={g:{b1:'#0b3d2e',b2:'#04261b',gd:'#d4af37',tx:'#ffffff',sb:'#bbf7d0',ac:'#fde68a',ra:'rgba(255,255,255,.07)'},
+           n:{b1:'#10224e',b2:'#070f2b',gd:'#e8c25a',tx:'#ffffff',sb:'#c7d2fe',ac:'#fde68a',ra:'rgba(255,255,255,.07)'},
+           m:{b1:'#fff8ec',b2:'#f4e4c4',gd:'#9a3412',tx:'#3b0d0d',sb:'#7c2d12',ac:'#7f1d1d',ra:'rgba(154,52,18,.08)'}};
+  function th(){var v=ls('hfzRcTheme');return THS[v]?v:'g';}
+  function esc(s){return String(s).replace(/[&<>"]/g,function(c){return{'&':'&amp;','<':'&lt;','>':'&gt;','"':'&quot;'}[c];});}
+  var ORN='<svg viewBox="0 0 46 96"><line x1="23" y1="0" x2="23" y2="30" stroke="currentColor" stroke-width="1.5"/><path d="M23 30 l12 10 v26 l-12 10 l-12-10 v-26z" fill="none" stroke="currentColor" stroke-width="2"/><path d="M23 40 l6 5 v16 l-6 5 l-6-5 v-16z" fill="currentColor" opacity=".35"/><circle cx="23" cy="82" r="3" fill="currentColor"/></svg>';
+  function el(){var o=document.getElementById('rc62');if(o)return o;
+    o=document.createElement('div');o.id='rc62';o.innerHTML='<div class="tb"><button data-a="x" aria-label="بند">✕</button><b>🌙 رمضان کیلنڈر</b><button data-a="sh" aria-label="شیئر">📤</button></div><div class="sc"></div>';
+    document.body.appendChild(o);
+    o.addEventListener('click',function(e){var b=e.target.closest('[data-a]');if(!b)return;var a=b.getAttribute('data-a');
+      if(a==='x')close(0);else if(a==='city')pick();else if(a==='sh')share(0);else if(a==='dl')share(1);
+      else if(a==='th'){ls('hfzRcTheme',b.getAttribute('data-v'));draw();}
+      else if(a==='sf'){ls('hfzRcShift',b.getAttribute('data-v'));window.hfzRcShiftV=shift();draw();try{window.dispatchEvent(new Event('hfzrc'));}catch(x){}}});
+    return o;}
+  function draw(){
+    var o=el(),D=rows(),sc=o.querySelector('.sc');o.className='on th-'+th();
+    if(!D){sc.innerHTML='<div class="nt2">اس فون میں اسلامی تقویم دستیاب نہیں — براہ کرم کروم اپڈیٹ کریں۔</div>';return;}
+    var r=D.r,L=D.L,c=D.c,last=L[L.length-1].d,sh=shift(),h='';
+    h+='<div class="hero"><span style="color:var(--gd)"><svg class="orn r" '+ORN.slice(5)+'<svg class="orn l" '+ORN.slice(5)+'</span>'
+      +'<div class="ar">'+AY+'</div><div class="tr">«'+AYU+'»</div><div class="ref">(سورۃ البقرہ: 183)</div>'
+      +'<div class="tt">رمضان المبارک '+r.hy+'ھ</div><div class="yr">RAMADAN CALENDAR '+r.s.getFullYear()+'</div>'
+      +'<div class="kd"><div><b>🌙 پہلا روزہ</b>'+ustr(r.s)+'</div><div><b>🌙 آخری ('+r.len+' واں) روزہ</b>'+ustr(last)+'</div>'
+      +'<div><b>✨ 27ویں شب (لیلۃ القدر)</b>'+ustr(L[25]?L[25].d:last)+' — بعد از مغرب</div><div><b>🎉 عید الفطر (متوقع)</b>'+ustr(D.eid)+'</div></div></div>';
+    h+='<div class="row1"><div class="city">📍 <span>'+esc(c.n)+(c.e?' <small style="font:600 12px Arial">('+esc(c.e)+')</small>':'')+'</span></div><button class="btn" data-a="city">شہر بدلیں</button></div>';
+    h+='<div class="live" id="rc62lv"></div>';
+    h+='<div class="opt"><div class="ln"><span>🎨 ڈیزائن:</span>'+['g','n','m'].map(function(k){var t=THS[k];return'<i class="sw'+(th()===k?' on':'')+'" data-a="th" data-v="'+k+'" style="background:linear-gradient(135deg,'+t.b1+' 50%,'+t.gd+' 50%)"></i>';}).join('')+'</div>'
+      +'<div class="ln"><span>📅 یکم رمضان:</span><button class="ch'+(sh===-1?' on':'')+'" data-a="sf" data-v="-1">ایک دن پہلے</button><button class="ch'+(sh===0?' on':'')+'" data-a="sf" data-v="0">ام القریٰ</button><button class="ch'+(sh===1?' on':'')+'" data-a="sf" data-v="1">ایک دن بعد</button></div></div>';
+    h+='<div class="acts"><button class="btn" data-a="sh">📤 شیئر کریں</button><button class="btn o" data-a="dl">🖼️ تصویر محفوظ کریں</button></div>';
+    for(var a=0;a<3;a++){var seg=L.slice(a*10,a*10+10);if(!seg.length)continue;
+      h+='<div class="ash"><div class="hd"><div class="n">'+ASH[a][0]+' <small style="font:700 13px Arial">('+(a*10+1)+'–'+(a*10+seg.length)+')</small></div><div class="du">'+ASH[a][1]+'</div><div class="ut">'+ASH[a][2]+'</div></div>'
+        +'<table><colgroup><col style="width:17%"><col style="width:35%"><col style="width:24%"><col style="width:24%"></colgroup><thead><tr><th>رمضان</th><th>تاریخ / دن</th><th>سحری</th><th>افطار</th></tr></thead><tbody>';
+      seg.forEach(function(x){h+='<tr class="'+(x.fr?'fr ':'')+(x.td?'td':'')+'"><td><span class="nb">'+x.n+'</span></td><td><span class="g">'+gstr(x.d)+'</span><span class="dy">'+UD[x.d.getDay()]+'</span></td><td><span class="t">'+hm(x.f)+'</span></td><td><span class="t">'+hm(x.m)+'</span></td></tr>';
+        if(x.n>=20&&x.n<=28&&x.n%2===0)h+='<tr class="nt"><td colspan="4">🌙 آج رات '+(x.n+1)+'ویں شب — طاق رات'+(x.n===26?' (لیلۃ القدر کی امید)':'')+'</td></tr>';});
+      h+='</tbody></table></div>';}
+    h+='<div class="eid">🎉 <b>عید الفطر مبارک</b><br>'+ustr(D.eid)+' <small>(چاند نظر آنے پر)</small></div>';
+    h+='<div class="dua2"><div><b>🌅 سحری کی نیت</b><div class="ar" style="padding:0">'+DS+'</div></div><div><b>🌇 افطار کی دعا</b><div class="ar" style="padding:0">'+DI+'</div></div><div><b>✨ شبِ قدر کی دعا</b><div class="ar" style="padding:0">'+DQ+'</div></div></div>';
+    h+='<div class="nt2">سحری = صبح صادق (فجر '+c.fa+'°)، افطار = غروبِ آفتاب — '+esc(c.n)+' کے حساب سے۔ احتیاطاً سحری 2–3 منٹ پہلے ختم کریں۔ رمضان کا آغاز اور عید چاند نظر آنے پر۔</div>';
+    sc.innerHTML=h;tickLive();
+  }
+  function tickLive(){var b=document.getElementById('rc62lv');if(!b||!document.getElementById('rc62').classList.contains('on'))return;var L=live();
+    var h='<div class="lh">📍 آج کے اوقات — '+esc(L.c.n)+'</div><div class="tm"><div><b>🌅 سحری ختم</b><i>'+L.f+'</i></div><div><b>🌇 افطار</b><i>'+L.m+'</i></div></div><div class="cdn">'+L.lab+' '+parts(L.ms)+'</div>';
+    if(b.innerHTML!==h)b.innerHTML=h;}
+  setInterval(tickLive,1000);
+  function open(){draw();var o=el();o.classList.add('on');try{history.pushState({rc62:1},'');}catch(e){}}
+  function close(pop){var o=document.getElementById('rc62');if(!o||!o.classList.contains('on'))return;o.classList.remove('on');var s=document.getElementById('rc62s');if(s)s.classList.remove('on');
+    if(!pop){try{if(history.state&&history.state.rc62)history.back();}catch(e){}}}
+  window.addEventListener('popstate',function(){var s=document.getElementById('rc62s');if(s&&s.classList.contains('on')){s.classList.remove('on');try{history.pushState({rc62:1},'');}catch(e){}return;}close(1);});
+  window.hfzRcOpen=open;
+
+  /* ── شہر چنیں ── */
+  function pick(){
+    var s=document.getElementById('rc62s');
+    if(!s){s=document.createElement('div');s.id='rc62s';s.innerHTML='<div class="bx"><div class="hd"><b>📍 اپنا شہر / ضلع چنیں</b><button data-k="x">✕</button></div><input type="search" placeholder="🔍 شہر کا نام لکھیں (اردو یا English)"><button class="gps" data-k="gps">📍 میرا موجودہ مقام (GPS)</button><button class="web" data-k="web"></button><div class="ls"></div></div>';
+      document.body.appendChild(s);
+      s.addEventListener('click',function(e){if(e.target===s){s.classList.remove('on');return;}var b=e.target.closest('[data-k]');if(!b)return;var k=b.getAttribute('data-k');
+        if(k==='x')s.classList.remove('on');else if(k==='gps')gps(s);else if(k==='web')web(s);
+        else if(k==='c'){var i=+b.getAttribute('data-i'),c=(s._w||ALL)[i];if(c)set(c);}});
+      s.querySelector('input').addEventListener('input',function(){list(s);});}
+    s.querySelector('input').value='';s._w=null;list(s);s.classList.add('on');
+  }
+  function set(c){ls('hfzRcCity',JSON.stringify({n:c.n,e:c.e||'',la:+c.la,lo:+c.lo,tz:c.tz,fa:c.fa||fajrA(c.tz)}));var s=document.getElementById('rc62s');if(s)s.classList.remove('on');draw();}
+  function list(s){var q=s.querySelector('input').value.trim().toLowerCase(),cur=city(),h='',gp='';s._w=null;
+    ALL.forEach(function(c,i){if(q&&c.n.toLowerCase().indexOf(q)<0&&c.e.toLowerCase().indexOf(q)<0)return;if(c.gp!==gp){gp=c.gp;h+='<div class="gh">'+gp+'</div>';}
+      h+='<div class="it'+(cur.n===c.n&&cur.la===c.la?' on':'')+'" data-k="c" data-i="'+i+'"><span>'+c.n+'</span><small>'+c.e+'</small></div>';});
+    if(!h)h='<div class="msg">فہرست میں نہیں ملا — نیچے «دنیا بھر میں تلاش» دبائیں</div>';
+    s.querySelector('.ls').innerHTML=h;var w=s.querySelector('.web');
+    if(q.length>=2){w.style.display='block';w.textContent='🌐 دنیا بھر میں تلاش کریں: «'+q+'» (انٹرنیٹ)';}else w.style.display='none';}
+  function web(s){var q=s.querySelector('input').value.trim(),box=s.querySelector('.ls');if(q.length<2)return;box.innerHTML='<div class="msg">⏳ تلاش ہو رہی ہے…</div>';
+    fetch('https://geocoding-api.open-meteo.com/v1/search?count=15&language=en&format=json&name='+encodeURIComponent(q)).then(function(r){return r.json();}).then(function(j){
+      var R2=(j&&j.results||[]).filter(function(x){return x.timezone&&isFinite(x.latitude);}).map(function(x){return{n:x.name+(x.admin1?'، '+x.admin1:''),e:x.country||'',la:x.latitude,lo:x.longitude,tz:x.timezone,fa:fajrA(x.timezone)};});
+      s._w=R2;box.innerHTML=R2.length?'<div class="gh">🌐 تلاش کے نتائج</div>'+R2.map(function(c,i){return'<div class="it" data-k="c" data-i="'+i+'"><span>'+esc(c.n)+'</span><small>'+esc(c.e)+'</small></div>';}).join(''):'<div class="msg">کچھ نہیں ملا — انگریزی میں نام لکھ کر دیکھیں (مثلاً Multan)</div>';
+    }).catch(function(){box.innerHTML='<div class="msg">انٹرنیٹ نہیں — فہرست میں سے چنیں یا GPS دبائیں</div>';});}
+  function gps(s){var box=s.querySelector('.ls');if(!navigator.geolocation){box.innerHTML='<div class="msg">اس فون میں مقام (GPS) دستیاب نہیں</div>';return;}
+    box.innerHTML='<div class="msg">⏳ مقام معلوم ہو رہا ہے… (اجازت دیں)</div>';
+    navigator.geolocation.getCurrentPosition(function(p){var la=p.coords.latitude,lo=p.coords.longitude,best=null,bd=1e9;
+      ALL.forEach(function(c){var d=Math.pow(c.la-la,2)+Math.pow((c.lo-lo)*Math.cos(la*R),2);if(d<bd){bd=d;best=c;}});
+      var tz='Asia/Karachi';try{tz=Intl.DateTimeFormat().resolvedOptions().timeZone||tz;}catch(e){}
+      var near=best&&Math.sqrt(bd)*111<60;set({n:near?best.n+' (میرا مقام)':'میرا مقام',e:la.toFixed(3)+', '+lo.toFixed(3),la:la,lo:lo,tz:tz,fa:fajrA(tz)});
+    },function(){box.innerHTML='<div class="msg">مقام نہیں ملا — فون کی Location آن کریں یا فہرست میں سے چنیں</div>';},{enableHighAccuracy:false,timeout:15000,maximumAge:6e5});}
+
+  /* ── خوبصورت تصویر (فون کے سائز کی، 1080 چوڑی) ── */
+  function wrap(x,t,w){var ws=t.split(' '),L=[],c='';ws.forEach(function(v){var n=c?c+' '+v:v;if(x.measureText(n).width>w&&c){L.push(c);c=v;}else c=n;});if(c)L.push(c);return L;}
+  var UF='"Jameel-Noori.N","JN",serif',KF='"JNK050","Jameel-Noori.N","JN",serif',AF='"Amiri Quran","Noto Naskh Arabic",serif';
+  function img(){
+    var D=rows();if(!D)return Promise.reject();var T=THS[th()],W=1080,P=50,RH=58,H=0,r=D.r,L=D.L,c=D.c;
+    var cv=document.createElement('canvas'),x=cv.getContext('2d');
+    function go(drawIt){var y=0;
+      function t(s,px,f,col,yy,al,xx){x.font=f.replace('PX',px+'px');x.fillStyle=col;x.textAlign=al||'center';x.direction=/[\u0600-\u06FF]/.test(s)?'rtl':'ltr';x.fillText(s,xx===undefined?W/2:xx,yy);}
+      if(drawIt){var g=x.createLinearGradient(0,0,0,H);g.addColorStop(0,T.b1);g.addColorStop(1,T.b2);x.fillStyle=g;x.fillRect(0,0,W,H);
+        x.strokeStyle=T.gd;x.lineWidth=6;x.strokeRect(18,18,W-36,H-36);x.lineWidth=2;x.strokeRect(32,32,W-64,H-64);}
+      y=120;x.font='46px '+AF;var al=wrap(x,AY,W-180);al.forEach(function(s){if(drawIt)t(s,46,'PX '+AF,T.ac,y);y+=70;});
+      x.font='30px '+UF;wrap(x,'«'+AYU+'»',W-160).forEach(function(s){if(drawIt)t(s,30,'PX '+UF,T.sb,y);y+=52;});
+      if(drawIt)t('(سورۃ البقرہ: 183)',24,'PX '+UF,T.sb,y);y+=110;
+      if(drawIt)t('رمضان المبارک '+r.hy+'ھ',84,'PX '+KF,T.gd,y);y+=70;
+      if(drawIt)t('RAMADAN CALENDAR '+r.s.getFullYear(),34,'bold PX Arial',T.tx,y,'center');y+=66;
+      if(drawIt){x.fillStyle=T.ra;x.fillRect(P,y-42,W-2*P,62);x.strokeStyle=T.gd;x.lineWidth=2;x.strokeRect(P,y-42,W-2*P,62);t('📍 '+c.n+(c.e?' — '+c.e:''),36,'PX '+UF,T.tx,y);}y+=70;
+      if(drawIt)t('پہلا روزہ: '+ustr(r.s)+'   •   عید الفطر (متوقع): '+ustr(D.eid),28,'PX '+UF,T.sb,y);y+=40;
+      var cx=[W-P-70,W-P-330,330,130];
+      for(var a=0;a<3;a++){var seg=L.slice(a*10,a*10+10);if(!seg.length)continue;y+=34;
+        if(drawIt){x.fillStyle=T.gd;x.globalAlpha=.16;x.fillRect(P,y,W-2*P,150);x.globalAlpha=1;x.strokeStyle=T.gd;x.lineWidth=2;x.strokeRect(P,y,W-2*P,150);
+          t(ASH[a][0]+'  ('+(a*10+1)+'–'+(a*10+seg.length)+')',50,'PX '+KF,T.gd,y+60);t(ASH[a][1],34,'PX '+AF,T.ac,y+118);}
+        y+=150;
+        if(drawIt){t('رمضان',26,'PX '+UF,T.sb,y+40,'center',cx[0]);t('تاریخ / دن',26,'PX '+UF,T.sb,y+40,'center',cx[1]);t('سحری',26,'PX '+UF,T.sb,y+40,'center',cx[2]);t('افطار',26,'PX '+UF,T.sb,y+40,'center',cx[3]);}
+        y+=54;
+        seg.forEach(function(q,i){if(drawIt){if(i%2===0){x.fillStyle=T.ra;x.fillRect(P,y,W-2*P,RH);}if(q.td){x.fillStyle='rgba(253,224,71,.28)';x.fillRect(P,y,W-2*P,RH);}
+            x.strokeStyle=T.gd;x.lineWidth=2;x.beginPath();x.arc(cx[0],y+RH/2,22,0,7);x.stroke();t(String(q.n),24,'bold PX Arial',T.gd,y+RH/2+9,'center',cx[0]);
+            t(gstr(q.d),26,'bold PX Arial',T.tx,y+RH/2+9,'center',cx[1]+70);t(UD[q.d.getDay()],28,(q.fr?'bold ':'')+'PX '+UF,q.fr?T.gd:T.sb,y+RH/2+10,'center',cx[1]-110);
+            t(hm(q.f),30,'bold PX Arial',T.tx,y+RH/2+10,'center',cx[2]);t(hm(q.m),30,'bold PX Arial',T.tx,y+RH/2+10,'center',cx[3]);}
+          y+=RH;});}
+      y+=60;if(drawIt)t('🎉 عید الفطر مبارک — '+ustr(D.eid),40,'PX '+KF,T.gd,y);y+=64;
+      if(drawIt)t('سحری کی نیت: '+DS,30,'PX '+AF,T.ac,y);y+=56;
+      x.font='30px '+AF;wrap(x,'افطار کی دعا: '+DI,W-140).forEach(function(s){if(drawIt)t(s,30,'PX '+AF,T.ac,y);y+=52;});
+      y+=10;if(drawIt)t('سحری = صبح صادق، افطار = غروبِ آفتاب ('+c.n+') — احتیاطاً 2–3 منٹ پہلے سحری ختم کریں',24,'PX '+UF,T.sb,y);y+=46;
+      if(drawIt)t('Hifz Pro — Google Play',24,'bold PX Arial',T.gd,y,'center');y+=70;
+      return y;}
+    cv.width=W;cv.height=10;H=go(false);cv.height=H;go(true);
+    return new Promise(function(res){cv.toBlob(function(b){res(b);},'image/png');});
+  }
+  function fontsReady(){try{return Promise.all(['40px "Jameel-Noori.N"','40px "JNK050"','40px "Amiri Quran"'].map(function(f){return document.fonts.load(f).catch(function(){});})).then(function(){return document.fonts.ready;});}catch(e){return Promise.resolve();}}
+  function toast(m){var t=document.createElement('div');t.textContent=m;t.style.cssText='position:fixed;left:50%;bottom:90px;transform:translateX(-50%);z-index:2147482200;background:#0b3d2e;color:#fde68a;border:1.5px solid #d4af37;border-radius:14px;padding:6px 16px;font:17px "Jameel-Noori.N",serif;direction:rtl';document.body.appendChild(t);setTimeout(function(){t.remove();},2600);}
+  function share(dl){toast('⏳ کیلنڈر کی تصویر بن رہی ہے…');
+    fontsReady().then(img).then(function(b){var D=rows(),nm='Ramadan-'+D.r.s.getFullYear()+'-'+(D.c.e||'city').replace(/[^A-Za-z0-9]+/g,'-')+'.png',f=null;
+      try{f=new File([b],nm,{type:'image/png'});}catch(e){}
+      if(!dl&&f&&navigator.canShare&&navigator.canShare({files:[f]})){navigator.share({files:[f],title:'رمضان کیلنڈر',text:'🌙 رمضان المبارک '+D.r.hy+'ھ — '+D.c.n+' کا سحری و افطار کیلنڈر'}).catch(function(){});return;}
+      var u=URL.createObjectURL(b),a=document.createElement('a');a.href=u;a.download=nm;document.body.appendChild(a);a.click();a.remove();setTimeout(function(){URL.revokeObjectURL(u);},4000);toast('✅ تصویر محفوظ ہو گئی');
+    }).catch(function(){toast('تصویر نہیں بن سکی — دوبارہ کوشش کریں');});}
+
+  /* ── گنتی والے ڈبے دبائیں = کیلنڈر ── */
+  document.addEventListener('click',function(e){var b=e.target.closest&&e.target.closest('#hhRm050,#hz534 .rm050');if(!b)return;e.preventDefault();e.stopPropagation();open();},true);
+  function hint(){var b=document.getElementById('hhRm050');if(b&&!b.querySelector('.rc62hint')){var d=document.createElement('div');d.className='rc62hint';d.textContent='👆 پورا رمضان کیلنڈر — سحری و افطار';b.appendChild(d);}}
+  setInterval(hint,1500);if(document.readyState!=='loading')hint();else document.addEventListener('DOMContentLoaded',hint);
+})();
+</script>
+
 <script id="hfz534js">
 (function(){
   var T0 = Date.now(), p = 3, done = false, au = null, MIN = 4500;
@@ -2437,7 +2745,7 @@ body #welcomeOverlay #wlcVerTag2{display:inline-block;margin:3px 0 0!important;f
   <div style="display:none" id="splashNetStatus"><span class="net-dot online" id="splashNetDot"></span><span id="splashNetLabel">آن لائن</span></div>
   <div class="status-block" style="margin-top:10px;">
     <span class="ver-pill" id="splashVerPill">Online</span>
-    <span class="ver-code" id="splashVerCode">HFZ#061</span>
+    <span class="ver-code" id="splashVerCode">HFZ#062</span>
   </div>
 </div>
 
@@ -6294,9 +6602,9 @@ function plOnEnded(){
 // ── ورژن کوڈ کا قاعدہ (مالک کی ہدایت): HFZ + تاریخ + مہینہ + دن کے دو حروف + تین ہندسوں کا سیریل ──
 //    مثال: HFZ610TU018 = 6 اکتوبر، منگل (TU)، سیریل 012 — اگلا ورژن 013، پھر 014، 015… (سیریل کبھی دوبارہ شروع نہیں ہوتا)
 //    دن: MO پیر، TU منگل، WE بدھ، TH جمعرات، FR جمعہ، SA ہفتہ، SU اتوار — زِپ کا نام بھی یہی: HFZ610TU018.zip
-const APP_VERSION='HFZ#061';
-const UPDATE_NOTE='🔢 ورژن کا نیا انداز: HFZ#061 (تاریخ / دن والا پرانا انداز ختم)';
-const APP_VERSION_DISPLAY='HFZ#061';
+const APP_VERSION='HFZ#062';
+const UPDATE_NOTE='🌙 رمضان کیلنڈر 2027: گنتی دبائیں — اپنے شہر کی سحری و افطار، عشرے، شیئر تصویر';
+const APP_VERSION_DISPLAY='HFZ#062';
 
 // ══ ONLINE / OFFLINE INDICATOR + VERSION BADGE ══
 function updateNetStatus(){
@@ -7627,7 +7935,7 @@ if('serviceWorker' in navigator){
 })();
 </script>
 
-<script src="https://pbtcodelabs-pbt.github.io/help/widget.js" data-app="hafiz-musab-app" data-ver="HFZ#061" defer></script> <!-- 🆘 HFZ0511TH042: PBT Help Desk -->
+<script src="https://pbtcodelabs-pbt.github.io/help/widget.js" data-app="hafiz-musab-app" data-ver="HFZ#062" defer></script> <!-- 🆘 HFZ0511TH042: PBT Help Desk -->
 <!-- HFZ0312TH052 (#528): ہوم کا نیا ڈیزائن — چار بٹن ایک قطار، خوش آمدید، شیڈول کی پٹی، اصل گنتی -->
 <style id="hfz528css">
 .hh-home .hh-head{padding-bottom:10px!important}
