@@ -2203,7 +2203,7 @@ body #welcomeOverlay #wlcVerTag2{display:inline-block;margin:3px 0 0!important;f
 #rc62 .acts{display:flex;gap:8px;margin-top:10px}
 #rc62 .pst{margin-top:12px;border:2px solid var(--gd);border-radius:18px;padding:8px;background:var(--cd)}
 #rc62 .pst .ph{text-align:center;font-size:18px;color:var(--gd)}#rc62 .pst .ph b{font:800 18px Arial,sans-serif}
-#rc62 #rc62pv{display:block;width:100%;max-width:420px;aspect-ratio:1080/2080;margin:6px auto;border-radius:12px;background:rgba(0,0,0,.2);box-shadow:0 4px 14px rgba(0,0,0,.35)}
+#rc62 #rc62pv{display:block;width:100%;max-width:420px;aspect-ratio:1080/2140;margin:6px auto;border-radius:12px;background:rgba(0,0,0,.2);box-shadow:0 4px 14px rgba(0,0,0,.35)}
 #rc62 .pst .nv{display:flex;gap:6px}#rc62 .pst .nv .btn{flex:1;font-size:16px;padding:4px 6px}
 #rc62 .acts .btn{flex:1;font-size:17px}
 #rc62 .ash{margin-top:14px;border:2px solid var(--gd);border-radius:18px;overflow:hidden;background:var(--cd)}
@@ -2439,7 +2439,7 @@ body #welcomeOverlay #wlcVerTag2{display:inline-block;margin:3px 0 0!important;f
   function pfont(){var v=ls('hfzRcFont');return(v==='k'||v==='n')?v:'m';}
   function poster(D,d,IM){
     var p=PAL[d%PAL.length],fr=Math.floor(d/PAL.length)%5,pt=Math.floor(d/(PAL.length*5))%4,
-        b1=p[0],b2=p[1],gd=p[2],tx=p[3],sb=p[4],lt=p[5],ra=lt?'rgba(0,0,0,.05)':'rgba(255,255,255,.07)',W=1080,H=2080,r=D.r,L=D.L,c=D.c;
+        b1=p[0],b2=p[1],gd=p[2],tx=p[3],sb=p[4],lt=p[5],ra=lt?'rgba(0,0,0,.05)':'rgba(255,255,255,.07)',W=1080,H=2140,r=D.r,L=D.L,c=D.c;
     var cv=document.createElement('canvas');cv.width=W;cv.height=H;var x=cv.getContext('2d');
     function t(s,px,f,col,yy,al,xx){x.font=f.replace('PX',px+'px');x.fillStyle=col;x.textAlign=al||'center';x.direction=/[؀-ۿ]/.test(s)?'rtl':'ltr';x.fillText(s,xx===undefined?W/2:xx,yy);}
     function fit(s,px,f,maxw){x.font=f.replace('PX',px+'px');while(px>14&&x.measureText(s).width>maxw){px-=1;x.font=f.replace('PX',px+'px');}return px;}
@@ -2502,11 +2502,15 @@ body #welcomeOverlay #wlcVerTag2{display:inline-block;margin:3px 0 0!important;f
     var QL='🎙️ قراء کرام: شیخ عبدالرحمٰن السدیس، مشاری راشد العفاسی، عبدالباسط عبدالصمد، محمود خلیل الحصری، محمد صدیق المنشاوی، ماہر المعیقلی، سعود الشریم اور دیگر',
         TL='📖 اردو ترجمہ: مفتی محمد تقی عثمانی، اعلیٰ حضرت احمد رضا خاں، مولانا محمد جوناگڑھی، سید ابوالاعلیٰ مودودی، مولانا فتح محمد جالندھری، شیخ الہند مولانا محمود الحسن';
     var NF='bold PX '+UF2,NP=FN==='k'?23:26,NW=W-2*M-56;x.font=NF.replace('PX',NP+'px');var ql=wrap(x,QL,NW),tl=wrap(x,TL,NW),NL=NP+16,
-        BHn=30+(ql.length+tl.length)*NL+24+250;
+        BHn=30+(ql.length+tl.length)*NL+24+250+70;
     var BY=Math.max(y+34,H-46-BHn),BH=H-46-BY;if(BY-y>110)t('🎉 عید الفطر مبارک — '+ustr(D.eid),40,'PX '+KF2,gd,y+(BY-y)/2+18);
     x.save();rr(x,M,BY,W-2*M,BH,26);x.fillStyle=lt?'rgba(255,255,255,.78)':'rgba(0,0,0,.32)';x.fill();x.lineWidth=2.5;x.strokeStyle=gd;x.stroke();x.restore();
     var yy=BY+18;ql.forEach(function(s){yy+=NL;t(s,NP,NF,tx,yy,'center');});yy+=8;tl.forEach(function(s){yy+=NL;t(s,NP,NF,tx,yy,'center');});
     yy+=24;x.save();x.strokeStyle=gd;x.globalAlpha=.55;x.lineWidth=1.5;x.beginPath();x.moveTo(M+30,yy);x.lineTo(W-M-30,yy);x.stroke();x.restore();
+    /* HFZ#063 (مالک کا حکم): لائیو الٹی گنتی کی دعوت — نمایاں پٹی */
+    var CT='⏱️ رمضان المبارک میں سحری و افطار کا لائیو کاؤنٹ ڈاؤن ٹائمر دیکھنے کے لیے Hifz Pro ڈاؤن لوڈ کریں',cp=fit(CT,25,'bold PX '+UF2,W-2*M-80);
+    x.save();rr(x,M+24,yy+12,W-2*M-48,52,26);x.fillStyle=gd;x.globalAlpha=lt?.16:.24;x.fill();x.globalAlpha=1;x.lineWidth=2;x.strokeStyle=gd;x.stroke();x.restore();
+    t(CT,cp,'bold PX '+UF2,lt?gd:'#fff',yy+46,'center');yy+=70;
     /* نیچے کی قطار */
     var rt=yy+20,rb=BY+BH-18,lx=M+24,ls2=134,ly=rt+(rb-rt-ls2)/2;
     if(IM&&IM.logo){x.save();rr(x,lx,ly,ls2,ls2,26);x.clip();x.drawImage(IM.logo,lx,ly,ls2,ls2);x.restore();x.save();rr(x,lx,ly,ls2,ls2,26);x.lineWidth=3;x.strokeStyle=gd;x.stroke();x.restore();}
