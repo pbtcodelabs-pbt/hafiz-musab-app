@@ -2104,7 +2104,7 @@ body #welcomeOverlay #wlcVerTag2{display:inline-block;margin:3px 0 0!important;f
 <div id="hz534" aria-hidden="true"><div class="bx"><div class="veil"></div><div class="glow"></div><div class="lp l"></div><div class="lp r"></div>
 <div class="mid"><div class="rm050"><div class="t" data-rmt="1">🌙 یکم رمضان المبارک 1448ھ</div><div class="d" dir="ltr" data-rmg="1">Mon, 8 Feb 2027</div><div class="cd" data-rmcd="1">—</div><div class="du">اللہ پاک ہمیں رمضان کی رحمتیں، برکتیں اور سعادتیں نصیب فرمائے</div></div>
 <span class="on" id="hz534on" hidden><i></i><span>Online</span></span><div class="st" hidden><b id="hz534tx"><em id="hz534pc"></em></b><div class="pb"><i id="hz534pb"></i></div></div></div>
-<div class="vsm" id="hz534vc">HFZ#069</div></div></div>
+<div class="vsm" id="hz534vc">HFZ#070</div></div></div>
 <script id="hfz050rm">
 /* HFZ0312TH052 (مالک کا حکم): یکم رمضان 1448ھ (ام القریٰ: پیر 8 فروری 2027) تک الٹی گنتی — اسپلیش اور ہوم پر */
 (function(){
@@ -2502,11 +2502,9 @@ body #welcomeOverlay #wlcVerTag2{display:inline-block;margin:3px 0 0!important;f
     y+=72;t('رمضان المبارک '+r.hy+'ھ',fit('رمضان المبارک '+r.hy+'ھ',84,'PX '+KF2,W-160),'PX '+KF2,gd,y);
     y+=58;t('RAMADAN CALENDAR '+r.s.getFullYear(),32,'bold PX Arial',tx,y);
     /* HFZ#068 (مالک کا حکم): چنا ہوا شہر نمایاں — نستعلیق کشیدہ، موٹا، الگ پس منظر کی گولی؛ نیچے عرض بلد / طول بلد صاف لکھا */
-    y+=30;var cn='📍 '+c.n,cpx=fit(cn,44,'bold PX '+KQ,W-260);x.font='bold '+cpx+'px '+KQ;var cw2=Math.min(W-180,x.measureText(cn).width+80);
-    x.save();rr(x,(W-cw2)/2,y,cw2,72,36);x.fillStyle=gd;x.globalAlpha=lt?.18:.26;x.fill();x.globalAlpha=1;x.lineWidth=2.5;x.strokeStyle=gd;x.stroke();x.restore();
-    t(cn,cpx,'bold PX '+KQ,lt?gd:'#fff',y+50);y+=72;
-    var en=(c.e&&!/^-?\d/.test(c.e))?c.e+'  ·  ':'',co=en+'عرض بلد '+Math.abs(c.la).toFixed(2)+'° '+(c.la>=0?'شمالی':'جنوبی')+'  ·  طول بلد '+Math.abs(c.lo).toFixed(2)+'° '+(c.lo>=0?'مشرقی':'مغربی');
-    y+=34;t(co,fit(co,25,'bold PX '+UF2,W-200),'bold PX '+UF2,sb,y);y-=2;
+    y+=30;var cn='📍 '+(String(c.n).replace(/\s*\(میرا شہر\)\s*/,'')||c.n),cpx=fit(cn,56,'bold PX '+KQ,W-260);x.font='bold '+cpx+'px '+KQ;var cw2=Math.min(W-160,x.measureText(cn).width+90); /* HFZ#070 (مالک کا حکم): صرف شہر کا نام، بڑا — عرض / طول بلد اور «(میرا شہر)» پوسٹر پر نہیں */
+    x.save();rr(x,(W-cw2)/2,y,cw2,86,43);x.fillStyle=gd;x.globalAlpha=lt?.18:.26;x.fill();x.globalAlpha=1;x.lineWidth=2.5;x.strokeStyle=gd;x.stroke();x.restore();
+    t(cn,cpx,'bold PX '+KQ,lt?gd:'#fff',y+60);y+=86;
     y+=48;var ln='پہلا روزہ: '+ustr(r.s)+'   •   عید الفطر (متوقع): '+ustr(D.eid);t(ln,fit(ln,25,'PX '+UF2,W-140),'PX '+UF2,sb,y);
     /* تین عشرے — برابر کالم (دائیں سے: پہلا، دوسرا، تیسرا) */
     y+=34;var M=56,G=14,CW=(W-2*M-2*G)/3,RH=60,top=y,CH=0;
@@ -2893,7 +2891,7 @@ body #welcomeOverlay #wlcVerTag2{display:inline-block;margin:3px 0 0!important;f
   <div style="display:none" id="splashNetStatus"><span class="net-dot online" id="splashNetDot"></span><span id="splashNetLabel">آن لائن</span></div>
   <div class="status-block" style="margin-top:10px;">
     <span class="ver-pill" id="splashVerPill">Online</span>
-    <span class="ver-code" id="splashVerCode">HFZ#069</span>
+    <span class="ver-code" id="splashVerCode">HFZ#070</span>
   </div>
 </div>
 
@@ -6750,9 +6748,9 @@ function plOnEnded(){
 // ── ورژن کوڈ کا قاعدہ (مالک کی ہدایت): HFZ + تاریخ + مہینہ + دن کے دو حروف + تین ہندسوں کا سیریل ──
 //    مثال: HFZ610TU018 = 6 اکتوبر، منگل (TU)، سیریل 012 — اگلا ورژن 013، پھر 014، 015… (سیریل کبھی دوبارہ شروع نہیں ہوتا)
 //    دن: MO پیر، TU منگل، WE بدھ، TH جمعرات، FR جمعہ، SA ہفتہ، SU اتوار — زِپ کا نام بھی یہی: HFZ610TU018.zip
-const APP_VERSION='HFZ#069';
-const UPDATE_NOTE='📍 رمضان کیلنڈر: «میرا مقام» کی جگہ «میرا شہر»';
-const APP_VERSION_DISPLAY='HFZ#069';
+const APP_VERSION='HFZ#070';
+const UPDATE_NOTE='📍 رمضان پوسٹر پر صرف شہر کا نام بڑا (عرض / طول بلد ہٹائے)';
+const APP_VERSION_DISPLAY='HFZ#070';
 
 // ══ ONLINE / OFFLINE INDICATOR + VERSION BADGE ══
 function updateNetStatus(){
@@ -8083,7 +8081,7 @@ if('serviceWorker' in navigator){
 })();
 </script>
 
-<script src="https://pbtcodelabs-pbt.github.io/help/widget.js" data-app="hafiz-musab-app" data-ver="HFZ#069" defer></script> <!-- 🆘 HFZ0511TH042: PBT Help Desk -->
+<script src="https://pbtcodelabs-pbt.github.io/help/widget.js" data-app="hafiz-musab-app" data-ver="HFZ#070" defer></script> <!-- 🆘 HFZ0511TH042: PBT Help Desk -->
 <!-- HFZ0312TH052 (#528): ہوم کا نیا ڈیزائن — چار بٹن ایک قطار، خوش آمدید، شیڈول کی پٹی، اصل گنتی -->
 <style id="hfz528css">
 .hh-home .hh-head{padding-bottom:10px!important}
