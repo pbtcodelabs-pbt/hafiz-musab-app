@@ -2082,7 +2082,7 @@ body #welcomeOverlay #wlcVerTag2{display:inline-block;margin:3px 0 0!important;f
 @font-face{font-family:'JNK050';font-display:swap;src:url('https://pbtcodelabs-pbt.github.io/fonts/JameelNooriNastaleeqKasheeda.woff2') format('woff2'),url('https://ffpos-pbt.github.io/jameel-noori-kasheeda.woff2') format('woff2');}
 #hz534 .rm050,.hh-rm050{font-family:'JNK050','Jameel Noori Nastaleeq Kasheeda','Jameel-Noori.N','JN',serif!important}
 .rm050 .t,.rm050 .cd,.rm050 .du,.hh-rm050 .t,.hh-rm050 .cd,.hh-rm050 .du{font-family:inherit}
-#hz534 .rm050 .t{font-size:clamp(17px,5.2vw,24px)}#hz534 .rm050 .du{font-size:clamp(13px,4vw,18px)}
+#hz534 .rm050 .t{font-size:clamp(17px,5.2vw,24px)}#hz534 .rm050 .du{font-size:clamp(11px,3.3vw,15px);line-height:1.75}
 .hh-rm050 .t{font-size:17px!important}.hh-rm050 .du{font-size:14px!important}
 #hz534 .rm050 .cd,.hh-rm050 .cd{display:inline-block;margin:.3em 0;padding:.1em .9em;border-radius:999px;background:linear-gradient(#fffbea,#f7dc8a);border:1.5px solid #d4af37;color:#0b3d2e!important;box-shadow:inset 0 1px 0 #fff,0 2px 8px rgba(0,0,0,.25)}
 #hz534 .rm050 .cd b,.hh-rm050 .cd b{color:#9a3412!important}
@@ -2104,7 +2104,7 @@ body #welcomeOverlay #wlcVerTag2{display:inline-block;margin:3px 0 0!important;f
 <div id="hz534" aria-hidden="true"><div class="bx"><div class="veil"></div><div class="glow"></div><div class="lp l"></div><div class="lp r"></div>
 <div class="mid"><div class="rm050"><div class="t" data-rmt="1">🌙 یکم رمضان المبارک 1448ھ</div><div class="d" dir="ltr" data-rmg="1">Mon, 8 Feb 2027</div><div class="cd" data-rmcd="1">—</div><div class="du">اللہ پاک ہمیں رمضان کی رحمتیں، برکتیں اور سعادتیں نصیب فرمائے</div></div>
 <span class="on" id="hz534on" hidden><i></i><span>Online</span></span><div class="st" hidden><b id="hz534tx"><em id="hz534pc"></em></b><div class="pb"><i id="hz534pb"></i></div></div></div>
-<div class="vsm" id="hz534vc">HFZ#065</div></div></div>
+<div class="vsm" id="hz534vc">HFZ#066</div></div></div>
 <script id="hfz050rm">
 /* HFZ0312TH052 (مالک کا حکم): یکم رمضان 1448ھ (ام القریٰ: پیر 8 فروری 2027) تک الٹی گنتی — اسپلیش اور ہوم پر */
 (function(){
@@ -2146,7 +2146,7 @@ body #welcomeOverlay #wlcVerTag2{display:inline-block;margin:3px 0 0!important;f
     d.innerHTML = '<div class="t"><span data-rmt="1">🌙 یکم رمضان المبارک 1448ھ</span> <small dir="ltr" data-rmg="1">8 Feb 2027</small></div><div class="cd" data-rmcd="1">—</div><div class="du">اللہ پاک ہمیں رمضان کی رحمتیں، برکتیں اور سعادتیں نصیب فرمائے</div>';
     b.parentNode.insertBefore(d, b.nextSibling); CK = '';
   }
-  function tick(){ var t = txt(); document.querySelectorAll('[data-rmcd]').forEach(function(e){ if(e.innerHTML !== t) e.innerHTML = t; }); }
+  function tick(){ var t = txt(), ch = false; document.querySelectorAll('[data-rmcd]').forEach(function(e){ if(e.innerHTML !== t){ e.innerHTML = t; ch = true; } }); if(ch && window.hfzCdFit) window.hfzCdFit(); }
   function go(){ home(); tick(); }
   if(document.readyState === 'loading') document.addEventListener('DOMContentLoaded', go); else go();
   tick(); setInterval(tick, 1000);
@@ -2850,7 +2850,7 @@ body #welcomeOverlay #wlcVerTag2{display:inline-block;margin:3px 0 0!important;f
   <div style="display:none" id="splashNetStatus"><span class="net-dot online" id="splashNetDot"></span><span id="splashNetLabel">آن لائن</span></div>
   <div class="status-block" style="margin-top:10px;">
     <span class="ver-pill" id="splashVerPill">Online</span>
-    <span class="ver-code" id="splashVerCode">HFZ#065</span>
+    <span class="ver-code" id="splashVerCode">HFZ#066</span>
   </div>
 </div>
 
@@ -6707,9 +6707,9 @@ function plOnEnded(){
 // ── ورژن کوڈ کا قاعدہ (مالک کی ہدایت): HFZ + تاریخ + مہینہ + دن کے دو حروف + تین ہندسوں کا سیریل ──
 //    مثال: HFZ610TU018 = 6 اکتوبر، منگل (TU)، سیریل 012 — اگلا ورژن 013، پھر 014، 015… (سیریل کبھی دوبارہ شروع نہیں ہوتا)
 //    دن: MO پیر، TU منگل، WE بدھ، TH جمعرات، FR جمعہ، SA ہفتہ، SU اتوار — زِپ کا نام بھی یہی: HFZ610TU018.zip
-const APP_VERSION='HFZ#065';
-const UPDATE_NOTE='🌙 رمضان کیلنڈر پوسٹر پہلے سے ایپ کے سبز سنہری رنگ میں';
-const APP_VERSION_DISPLAY='HFZ#065';
+const APP_VERSION='HFZ#066';
+const UPDATE_NOTE='🛠️ رمضان کی الٹی گنتی کا کیپسول اب شروع سے ہی اپنی جگہ پر (بائیں نہیں نکلتا)';
+const APP_VERSION_DISPLAY='HFZ#066';
 
 // ══ ONLINE / OFFLINE INDICATOR + VERSION BADGE ══
 function updateNetStatus(){
@@ -8040,7 +8040,7 @@ if('serviceWorker' in navigator){
 })();
 </script>
 
-<script src="https://pbtcodelabs-pbt.github.io/help/widget.js" data-app="hafiz-musab-app" data-ver="HFZ#065" defer></script> <!-- 🆘 HFZ0511TH042: PBT Help Desk -->
+<script src="https://pbtcodelabs-pbt.github.io/help/widget.js" data-app="hafiz-musab-app" data-ver="HFZ#066" defer></script> <!-- 🆘 HFZ0511TH042: PBT Help Desk -->
 <!-- HFZ0312TH052 (#528): ہوم کا نیا ڈیزائن — چار بٹن ایک قطار، خوش آمدید، شیڈول کی پٹی، اصل گنتی -->
 <style id="hfz528css">
 .hh-home .hh-head{padding-bottom:10px!important}
@@ -8142,7 +8142,7 @@ if(document.readyState==='loading')document.addEventListener('DOMContentLoaded',
 .hh-rate053 .r-b .go{position:absolute;left:-6px;bottom:-10px;font-size:22px;animation:hfz056t 1.4s ease-in-out infinite;pointer-events:none}
 @keyframes hfz056p{0%,100%{box-shadow:0 3px 10px rgba(0,0,0,.14)}50%{box-shadow:0 0 0 5px rgba(34,197,94,.22),0 3px 10px rgba(0,0,0,.14)}}
 @keyframes hfz056t{0%,100%{transform:translate(0,0)}50%{transform:translate(-3px,-5px)}}
-.rm050 .cd,.hh-rm050 .cd{display:block!important;width:fit-content;max-width:100%;margin:.3em auto!important;box-sizing:border-box;white-space:nowrap;padding:.1em .7em!important;overflow:hidden}
+.rm050 .cd,.hh-rm050 .cd{visibility:hidden;display:block!important;width:fit-content;max-width:100%;margin:.3em auto!important;box-sizing:border-box;white-space:nowrap;padding:.1em .7em!important;overflow:hidden}
 .rm050 .cd b,.hh-rm050 .cd b{display:inline-block;min-width:1.25em;text-align:center;font-variant-numeric:tabular-nums}
 .rm050,.hh-rm050{overflow:hidden}
 .hh-home .hh-dates,.hh-dates{gap:6px!important;align-items:stretch}
@@ -8155,8 +8155,12 @@ html body .hh-dates > #pbtPw686.pbtPw686 svg{width:19px!important;height:19px!im
 <script id="hfz053js">
 /* الٹی گنتی کا کیپسول: ڈبے سے بڑا ہو تو خود چھوٹا */
 (function(){
-  function fit(){ document.querySelectorAll('.rm050 .cd,.hh-rm050 .cd').forEach(function(c){ var p = c.parentNode; if(!p || !p.clientWidth) return; var w = p.clientWidth - 8; c.style.removeProperty('font-size'); var fs = parseFloat(getComputedStyle(c).fontSize) || 16, n = 0; while(c.scrollWidth > w && fs > 10 && n++ < 12){ fs -= 1; c.style.setProperty('font-size', fs + 'px', 'important'); } }); }
-  setInterval(fit, 1000); window.addEventListener('resize', fit); setTimeout(fit, 300);
+  function fit(){ document.querySelectorAll('.rm050 .cd,.hh-rm050 .cd').forEach(function(c){ var p = c.parentNode; if(!p || !p.clientWidth) return; var w = p.clientWidth - 8; c.style.removeProperty('font-size'); var fs = parseFloat(getComputedStyle(c).fontSize) || 16, n = 0; while((c.scrollWidth > w || c.scrollWidth > c.clientWidth + 1) && fs > 10 && n++ < 14){ fs -= 1; c.style.setProperty('font-size', fs + 'px', 'important'); } }); }
+  /* HFZ#066 (مالک کا حکم — «کیپسول پہلے بائیں نکلتا پھر سیدھا ہوتا»): ہر نئے ہندسے کے ساتھ ہی ناپ (window.hfzCdFit، tick سے)، فونٹ آتے ہی بھی؛
+     جب تک ناپ نہ ہو کیپسول چھپا (visibility) تاکہ باہر نکلا نظر نہ آئے */
+  window.hfzCdFit = function(){ fit(); document.querySelectorAll('.rm050 .cd,.hh-rm050 .cd').forEach(function(c){ if(c.parentNode && c.parentNode.clientWidth) c.style.visibility = 'visible'; }); };
+  setInterval(window.hfzCdFit, 1000); window.addEventListener('resize', window.hfzCdFit); setTimeout(window.hfzCdFit, 0); setTimeout(window.hfzCdFit, 300);
+  try{ document.fonts.addEventListener('loadingdone', window.hfzCdFit); document.fonts.ready.then(window.hfzCdFit); }catch(e){}
   /* HFZ0312TH057: پلے اسٹور بٹن پر وہی ڈھال والا آئیکن جو پلے اسٹور پر ہے (اوپر بائیں والا لوگو) */
   function ico(){ var l = document.querySelector('.hh-logo'), i = document.querySelector('#hhRate053 .ai'); if(l && i && l.src && i.src !== l.src) i.src = l.src; }
   ico(); setTimeout(ico, 800);
