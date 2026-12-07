@@ -2107,7 +2107,7 @@ body #welcomeOverlay #wlcVerTag2{display:inline-block;margin:3px 0 0!important;f
 <div id="hz534" aria-hidden="true"><div class="bx"><div class="veil"></div><div class="glow"></div><div class="lp l"></div><div class="lp r"></div>
 <div class="mid"><div class="rm050"><div class="t" data-rmt="1">🌙 یکم رمضان المبارک 1448ھ</div><div class="d" dir="ltr" data-rmg="1">Mon, 8 Feb 2027</div><div class="cd" data-rmcd="1">—</div><div class="du">اللہ پاک ہمیں رمضان کی رحمتیں، برکتیں اور سعادتیں نصیب فرمائے</div></div>
 <span class="on" id="hz534on" hidden><i></i><span>Online</span></span><div class="st" hidden><b id="hz534tx"><em id="hz534pc"></em></b><div class="pb"><i id="hz534pb"></i></div></div></div>
-<div class="vsm" id="hz534vc">HFZ#080</div></div></div>
+<div class="vsm" id="hz534vc">HFZ#081</div></div></div>
 <script id="hfz050rm">
 /* HFZ0312TH052 (مالک کا حکم): یکم رمضان 1448ھ (ام القریٰ: پیر 8 فروری 2027) تک الٹی گنتی — اسپلیش اور ہوم پر */
 (function(){
@@ -2228,6 +2228,7 @@ body #welcomeOverlay #wlcVerTag2{display:inline-block;margin:3px 0 0!important;f
 #rc62 .sha{margin:0 0 10px}#rc62 .sha .wa{display:block;width:100%;margin-bottom:6px;font-size:18px;background:linear-gradient(#25d366,#128c7e);border-color:#25d366;color:#fff}
 #rc62 .row1.cty{margin:0 0 10px}#rc62 .row1.cty .city{font-family:'JNK050','Jameel-Noori.N',serif;font-size:22px;font-weight:700;color:#fff;background:rgba(212,175,55,.18)}
 #rc62 .tpl{display:flex;gap:6px;margin-bottom:8px}#rc62 .tpl .ch{flex:1;font-size:17px;padding:4px 6px}
+#rc62 .bz .bzi{display:block;width:100%;box-sizing:border-box;margin:5px 0;padding:8px 12px;border:1.5px solid var(--gd);border-radius:12px;background:rgba(255,255,255,.95);color:#111;font:inherit;font-size:17px}
 #rc62 .grp{border:1.5px solid var(--gd);border-radius:14px;padding:6px 10px;margin-bottom:8px;background:rgba(255,255,255,.06)}
 #rc62 .gh2{font-size:16px;color:var(--gd);line-height:1.8}
 #rc62 .sl{margin:2px 0 6px}#rc62 .sl-l{font-size:13px;color:var(--sb);line-height:1.6}
@@ -2373,7 +2374,7 @@ body #welcomeOverlay #wlcVerTag2{display:inline-block;margin:3px 0 0!important;f
   function el(){var o=document.getElementById('rc62');if(o)return o;
     o=document.createElement('div');o.id='rc62';o.innerHTML='<div class="tb"><button data-a="x" aria-label="بند">✕</button><b>🌙 رمضان کیلنڈر</b><span style="min-width:40px"></span></div><div class="sc"></div>';
     document.body.appendChild(o);
-    o.addEventListener('input',function(e){var t=e.target;if(!t.matches||!t.matches('input[type=range][data-k]'))return;var k=t.getAttribute('data-k'),C2=cust();C2[k]=+t.value;ls('hfzRcCust',JSON.stringify(C2));
+    o.addEventListener('input',function(e){var t=e.target;if(t.matches&&t.matches('input.bzi')){var B=biz();B[t.getAttribute('data-b')]=t.value;ls('hfzRcBiz',JSON.stringify(B));pv();return;}if(!t.matches||!t.matches('input[type=range][data-k]'))return;var k=t.getAttribute('data-k'),C2=cust();C2[k]=+t.value;ls('hfzRcCust',JSON.stringify(C2));
       if(/H$/.test(k)){var lk=k.replace('H','L'),li=o.querySelector('input[data-k='+lk+']');if(li)li.style.setProperty('--trk','linear-gradient(90deg,#000,hsl('+t.value+',60%,50%),#fff)');}pv();});
     o.addEventListener('click',function(e){var pz=e.target.closest('#rc62pw');if(pz&&!e.target.closest('[data-a]')){pz.classList.toggle('big');var z=pz.querySelector('.zm');if(z)z.textContent=pz.classList.contains('big')?'👆 چھوٹا کریں':'👆 بڑا دیکھیں';return;}});
     o.addEventListener('click',function(e){var b=e.target.closest('[data-a]');if(!b)return;var a=b.getAttribute('data-a');
@@ -2401,6 +2402,10 @@ body #welcomeOverlay #wlcVerTag2{display:inline-block;margin:3px 0 0!important;f
     h+='<div class="tpl"><button class="ch'+(TP==='b'?' on':'')+'" data-a="tp" data-v="b">🌟 25 ڈیزائن</button><button class="ch'+(TP==='old'?' on':'')+'" data-a="tp" data-v="old">🎨 رنگ و بارڈر</button></div>';
     if(TP==='old')h+='<div class="nv"><button class="btn o" data-a="dp">▶ پچھلا</button><div class="dn2">ڈیزائن <b id="rc62dn">'+(des()+1)+'</b> / '+NDES+'</div><button class="btn o" data-a="dn">اگلا ◀</button></div>';
     /* HFZ#077 (مالک کا حکم): «کوئی بھی ڈیزائن / اصل رنگ» کی جگہ شہر — جو یہاں لکھا وہی پوسٹر پر */
+    var BZ=biz();h+='<div class="grp bz"><div class="gh2">🏪 آپ کا نام / دکان / ادارہ — کیلنڈر پر نمایاں</div>'
+      +'<input class="bzi" data-b="b" dir="auto" maxlength="40" placeholder="دکان / ادارہ / کاروبار کا نام" value="'+esc(BZ.b)+'">'
+      +'<input class="bzi" data-b="p" dir="auto" maxlength="40" placeholder="آپ کا نام" value="'+esc(BZ.p)+'">'
+      +'<input class="bzi" data-b="m" dir="ltr" inputmode="tel" maxlength="20" placeholder="موبائل نمبر — 03xx-xxxxxxx" value="'+esc(BZ.m)+'"></div>';
     h+='<div class="row1 cty"><div class="city">📍 <span>'+esc(String(c.n).replace(/\s*\(میرا شہر\)\s*/,'')||c.n)+'</span></div><button class="btn" data-a="city">📍 شہر بدلیں</button></div>';
     h+='<div class="grp"><div class="gh2">🎨 پس منظر</div>'+sld('bgH','رنگ',0,360,V)+sld('bgL','ہلکا ← → گہرا نہیں: گہرا ← → ہلکا',4,96,V).replace('ہلکا ← → گہرا نہیں: ','')+'</div>';
     h+='<div class="grp"><div class="gh2">✍️ لکھائی</div>'+sld('txH','رنگ',0,360,V)+sld('txL','گہری ← → ہلکی',4,96,V)+'<div class="frs"><button class="ch'+(cust().tb?'':' on')+'" data-a="tb" data-v="0">عام لکھائی</button><button class="ch'+(cust().tb?' on':'')+'" data-a="tb" data-v="1">موٹی لکھائی</button></div></div>';
@@ -2480,6 +2485,21 @@ body #welcomeOverlay #wlcVerTag2{display:inline-block;margin:3px 0 0!important;f
   /* HFZ#080 (مالک کا حکم): لکھائی کی فہرست — نیا فونٹ ہو تو یہاں ایک لائن [کلید، نام، عام لکھائی، عنوان] (فونٹ فائل `@font-face` میں) */
   var JNN='"JNN063","Jameel-Noori.N","JN",serif',JNK='"JNK050","Jameel-Noori.N","JN",serif',NSK='"Noto Naskh Arabic","Amiri Quran",serif',NNU='"Noto Nastaliq Urdu","JN",serif',AMR='"Amiri Quran","Noto Naskh Arabic",serif';
   var FONTS=[['m','ملی جلی',JNN,JNK],['k','نستعلیق کشیدہ',JNK,JNK],['n','نوری نستعلیق',JNN,JNN],['nk','نسخ',NSK,NSK],['nu','نوٹو نستعلیق',NNU,NNU],['am','عربی (امیری)',AMR,AMR]];
+  /* HFZ#081 (مالک کا حکم): کیلنڈر پر بندے / دکان / ادارے / کاروبار کا نام اور موبائل نمبر — `hfzRcBiz` {p,b,m} */
+  function biz(){try{var o=JSON.parse(ls('hfzRcBiz')||'{}');return{p:String(o.p||'').trim(),b:String(o.b||'').trim(),m:String(o.m||'').trim()};}catch(e){return{p:'',b:'',m:''};}}
+  /* HFZ#081 (مالک کا حکم): کارڈ نیچے، Hifz Pro کی پٹی سے پہلے — اوپر الگ کیپسول «آپ کی دعاؤں کے طالب»، نیچے دکان / ادارہ، نام، موبائل؛ خالی خانہ کی جگہ نہیں */
+  function bizH(){var B=biz();if(!B.p&&!B.b&&!B.m)return 0;return 40+(B.b?62:0)+(B.p?50:0)+(B.m?48:0)+40+30;}
+  function bizCard(x,W,y,dr,o){var B=biz();if(!B.p&&!B.b&&!B.m)return y;var H=(B.b?62:0)+(B.p?50:0)+(B.m?48:0)+40,X=90,w=W-180,cy=y+30;
+    if(dr){x.save();x.shadowColor='rgba(0,0,0,.25)';x.shadowBlur=14;x.shadowOffsetY=5;rr(x,X,cy,w,H,28);var g=x.createLinearGradient(0,cy,0,cy+H);g.addColorStop(0,o.c1);g.addColorStop(1,o.c2);x.fillStyle=g;x.fill();x.restore();
+      x.save();rr(x,X,cy,w,H,28);x.lineWidth=4;x.strokeStyle=o.gd;x.stroke();rr(x,X+9,cy+9,w-18,H-18,21);x.lineWidth=1.5;x.setLineDash([6,5]);x.stroke();x.setLineDash([]);x.fillStyle=o.gd;[[X,cy+H/2],[X+w,cy+H/2]].forEach(function(q){star(x,q[0],q[1],20,8);x.fill();});x.restore();
+      var t=o.t,cap='🤲 آپ کی دعاؤں کے طالب',cw=Math.min(w-60,420);
+      x.save();rr(x,(W-cw)/2,y,cw,56,28);var g2=x.createLinearGradient(0,y,0,y+56);g2.addColorStop(0,o.p1);g2.addColorStop(1,o.p2);x.shadowColor='rgba(0,0,0,.25)';x.shadowBlur=8;x.shadowOffsetY=3;x.fillStyle=g2;x.fill();x.shadowColor='transparent';x.lineWidth=3;x.strokeStyle=o.gd;x.stroke();x.restore();
+      t(cap,o.fit(cap,28,'bold PX '+o.uf,cw-40),'bold PX '+o.uf,'#fff',y+38);
+      var yy=cy+28;
+      if(B.b){yy+=50;t(B.b,o.fit(B.b,48,'bold PX '+o.kf,w-90),'bold PX '+o.kf,o.hi,yy);yy+=12;}
+      if(B.p){yy+=40;t(B.p,o.fit(B.p,34,'bold PX '+o.uf,w-90),'bold PX '+o.uf,o.tx,yy);yy+=10;}
+      if(B.m){yy+=40;var mm='📞 '+B.m;t(mm,o.fit(mm,32,'bold PX Arial',w-90),'bold PX Arial',o.hi,yy);}}
+    return cy+H+30;}
   function pfont(){var v=ls('hfzRcFont');for(var i=0;i<FONTS.length;i++)if(FONTS[i][0]===v)return v;return'm';}
   function fontPair(){var v=pfont();for(var i=0;i<FONTS.length;i++)if(FONTS[i][0]===v)return{u:FONTS[i][2],k:FONTS[i][3]};return{u:JNN,k:JNK};}
   function cust(){try{var o=JSON.parse(ls('hfzRcCust')||'{}');return o&&typeof o==='object'?o:{};}catch(e){return{};}}
@@ -2534,6 +2554,8 @@ body #welcomeOverlay #wlcVerTag2{display:inline-block;margin:3px 0 0!important;f
       x.beginPath();x.moveTo(lx,ly+24*s);x.lineTo(lx,ly+116*s);x.moveTo(lx-28*s,ly+70*s);x.lineTo(lx+28*s,ly+70*s);x.lineWidth=2*s;x.stroke();
       x.fillStyle=GD;x.beginPath();x.moveTo(lx-22*s,ly+116*s);x.lineTo(lx+22*s,ly+116*s);x.lineTo(lx,ly+142*s);x.closePath();x.fill();x.restore();}
     function crescent(mx,my,R,col){x.save();x.beginPath();x.arc(mx,my,R,0,Math.PI*2);x.clip();x.beginPath();x.arc(mx,my,R,0,Math.PI*2);x.arc(mx+R*.42,my-R*.22,R*.88,0,Math.PI*2,true);x.fillStyle=col;x.fill('evenodd');x.restore();}
+    /* HFZ#081 (مالک کا حکم): ہلکی پہچان «Hifz Pro» — جدول کے ہر کالم کے نیچے کونے میں اور اوپر کونے میں (کاٹیں تو کیلنڈر کٹ جائے)؛ بڑا ترچھا واٹر مارک نہیں */
+    function wm(X,Y,al,sz){x.save();x.globalAlpha=.5;x.font='bold '+(sz||15)+'px Georgia,"Times New Roman",serif';x.fillStyle=DK?GDL:G;x.textAlign=al||'left';x.direction='ltr';x.fillText('✦ Hifz Pro',X,Y);x.restore();}
     var ASHC=[['پہلا عشرہ','رحمت',ASH[0][1]],['دوسرا عشرہ','مغفرت',ASH[1][1]],['تیسرا عشرہ','جہنم سے نجات',ASH[2][1]]];
     var cityN=String(c.n).replace(/\s*\(میرا شہر\)\s*/,'')||c.n,YR=r.s.getFullYear()+' / '+r.hy+'ھ',TT='رمضان المبارک';
     function sehri(q){return hm(q.f).replace(/ [AP]M/,'');}function iftar(q){return hm(q.m).replace(/ [AP]M/,'');}function dstr(q){return q.d.getDate()+' '+UM[q.d.getMonth()];}
@@ -2569,7 +2591,7 @@ body #welcomeOverlay #wlcVerTag2{display:inline-block;margin:3px 0 0!important;f
     /* ── جدول ── */
     function table(y,dr){var tb=bi.t,M2=40,GP=14,CW=(W-2*M2-2*GP)/3;
       function colHead(X,Y,w,a,hh){x.save();rr(x,X,Y,w,hh,18);x.fillStyle=grad(Y,hh,G2,G);x.fill();x.restore();var an=ASHC[a];t(an[0],fit(an[0],30,'bold PX '+KF,w-24),'bold PX '+KF,'#fff',Y+40,'center',X+w/2);t(an[1],fit(an[1],21,'PX '+UF,w-24),'PX '+UF,GDL,Y+70,'center',X+w/2);t(an[2],fit(an[2],19,'PX '+AF,w-20),'PX '+AF,'#fff',Y+hh-14,'center',X+w/2);}
-      if(tb===0||tb===1||tb===4){var HH=118,SH=tb===0?40:34,RH=tb===0?58:62,tabH=HH+SH+10*RH+14;
+      if(tb===0||tb===1||tb===4){var HH=118,SH=tb===0?40:34,RH=tb===0?58:62,tabH=HH+SH+10*RH+26;
         for(var a=0;a<3;a++){var seg=L.slice(a*10,a*10+10),X=W-M2-(a+1)*CW-a*GP,c1=X+CW-30,c2=X+CW-118,c3=X+122,c4=X+46;if(tb===4){c3=X+136;c4=X+66;}if(!dr)continue;
           if(tb===0){card(X,y,CW,tabH,20,PN,null,1);x.save();rr(x,X,y,CW,tabH,20);x.clip();x.fillStyle=grad(y,HH,G2,G);x.fillRect(X,y,CW,HH);x.restore();var an=ASHC[a];t(an[0],fit(an[0],30,'bold PX '+KF,CW-24),'bold PX '+KF,'#fff',y+40,'center',X+CW/2);t(an[1],21,'PX '+UF,GDL,y+70,'center',X+CW/2);t(an[2],fit(an[2],19,'PX '+AF,CW-20),'PX '+AF,'#fff',y+104,'center',X+CW/2);}
           else colHead(X,y,CW,a,HH);
@@ -2584,7 +2606,7 @@ body #welcomeOverlay #wlcVerTag2{display:inline-block;margin:3px 0 0!important;f
             t(String(q.n),19,'bold PX Arial',tb===4?'#fff':(DK?GDL:G),yy+RH/2+7,'center',tb===4?X+CW-26:c1);
             t(dstr(q),20,(q.fr?'bold ':'')+'PX '+UF,q.fr?(DK?GDL:G):INK,yy+RH/2-3,'center',c2);t(UD[q.d.getDay()],17,(q.fr?'bold ':'')+'PX '+UF,q.fr?(DK?GDL:G):SUB,yy+RH/2+19,'center',c2);
             t(sehri(q),23,'bold PX Arial',INK,yy+RH/2+8,'center',c3);t(iftar(q),23,'bold PX Arial',INK,yy+RH/2+8,'center',c4);yy+=RH;});
-          if(tb===0){x.save();rr(x,X,y,CW,tabH,20);x.lineWidth=3.5;x.strokeStyle=GD;x.stroke();x.restore();}}
+          if(tb===0){x.save();rr(x,X,y,CW,tabH,20);x.lineWidth=3.5;x.strokeStyle=GD;x.stroke();x.restore();}wm(X+CW/2,y+tabH-8,'center',14);}
         return y+tabH;}
       if(tb===2){var TW2=(W-2*M2-4*12)/5,TH=132,yy2=y;
         for(var a2=0;a2<3;a2++){var seg2=L.slice(a2*10,a2*10+10);if(dr){pill(M2,yy2,W-2*M2,50,G2,G,GD);var s2=ASHC[a2][0]+' — '+ASHC[a2][1]+'   ·   '+ASHC[a2][2];t(s2,fit(s2,26,'bold PX '+UF,W-2*M2-40),'bold PX '+UF,'#fff',yy2+35);}
@@ -2594,7 +2616,7 @@ body #welcomeOverlay #wlcVerTag2{display:inline-block;margin:3px 0 0!important;f
             x.save();x.strokeStyle='rgba(200,150,44,.5)';x.beginPath();x.moveTo(X+12,Y+66);x.lineTo(X+TW2-12,Y+66);x.stroke();x.restore();
             t('سحری',15,'PX '+UF,SUB,Y+92,'center',X+TW2*0.74);t('افطار',15,'PX '+UF,SUB,Y+92,'center',X+TW2*0.26);
             t(sehri(q),21,'bold PX Arial',INK,Y+120,'center',X+TW2*0.74);t(iftar(q),21,'bold PX Arial',INK,Y+120,'center',X+TW2*0.26);});
-          yy2+=2*(TH+12)+10;}
+          yy2+=2*(TH+12)+10;if(dr)wm(M2+4,yy2-8,'left',13);}
         return yy2;}
       /* دو حصے: 15 | 15 */
       var HW=(W-2*M2-GP)/2,RH3=50,top=y;
@@ -2606,12 +2628,12 @@ body #welcomeOverlay #wlcVerTag2{display:inline-block;margin:3px 0 0!important;f
             x.save();x.beginPath();x.arc(k1,yy3+RH3/2,17,0,7);x.strokeStyle=[G2,GD,'#b45309'][ai];x.lineWidth=2.5;x.stroke();x.restore();t(String(q.n),18,'bold PX Arial',DK?GDL:G,yy3+RH3/2+7,'center',k1);
             t(dstr(q)+' · '+UD[q.d.getDay()],fit(dstr(q)+' · '+UD[q.d.getDay()],19,'PX '+UF,150),(q.fr?'bold ':'')+'PX '+UF,q.fr?(DK?GDL:G):INK,yy3+RH3/2+7,'center',k2);
             t(sehri(q),22,'bold PX Arial',INK,yy3+RH3/2+8,'center',k3);t(iftar(q),22,'bold PX Arial',INK,yy3+RH3/2+8,'center',k4);}yy3+=RH3;});}
-      if(dr){var lg='عشرے کی پہچان:',lx=W/2+260;t(lg,20,'bold PX '+UF,SUB,top+70+15*RH3+52,'right',lx);[[G2,'رحمت'],[GD,'مغفرت'],['#b45309','نجات']].forEach(function(z,i){var px=lx-170-i*150;x.fillStyle=z[0];x.fillRect(px,top+70+15*RH3+36,22,18);t(z[1],20,'PX '+UF,SUB,top+70+15*RH3+52,'right',px-8);});}
+      if(dr){wm(X3+0,0,'left',1);[0,1].forEach(function(k){wm(W-M2-(k+1)*HW-k*GP+12,top+70+15*RH3+8,'left',13);});var lg='عشرے کی پہچان:',lx=W/2+260;t(lg,20,'bold PX '+UF,SUB,top+70+15*RH3+52,'right',lx);[[G2,'رحمت'],[GD,'مغفرت'],['#b45309','نجات']].forEach(function(z,i){var px=lx-170-i*150;x.fillStyle=z[0];x.fillRect(px,top+70+15*RH3+36,22,18);t(z[1],20,'PX '+UF,SUB,top+70+15*RH3+52,'right',px-8);});}
       return top+70+15*RH3+70;}
 
     function go(dr){var H=dr;
       if(dr){var g=x.createLinearGradient(0,0,0,H);g.addColorStop(0,SK[0]);g.addColorStop(.18,SK[1]);g.addColorStop(1,SK[2]);x.fillStyle=g;x.fillRect(0,0,W,H);}
-      var y=head(dr);
+      var y=head(dr);if(dr)wm(30,36,'left',20);
       var p1='📍 '+cityN+'   ·   پہلا روزہ: '+r.s.getDate()+' '+UM[r.s.getMonth()]+' '+r.s.getFullYear()+' ('+UD[r.s.getDay()]+')';
       if(dr){pill(110,y-44,W-220,64,DK?'rgba(255,255,255,.12)':'#f3f7ee',DK?'rgba(255,255,255,.06)':'#e3eed8',GD);t(p1,fit(p1,30,'bold PX '+UF,W-300),'bold PX '+UF,DK?GDL:G,y);x.save();x.fillStyle=GD;[150,W-150].forEach(function(sx){star(x,sx,y-12,16,8);x.fill();});x.restore();}
       y+=58;x.font='30px '+AF;wrap(x,AY,W-160).forEach(function(s){if(dr)t(s,30,'PX '+AF,DK?GDL:G,y);y+=46;});
@@ -2633,7 +2655,7 @@ body #welcomeOverlay #wlcVerTag2{display:inline-block;margin:3px 0 0!important;f
         var RCX=(RX1+130+RX2-20)/2,RW=RX2-RX1-170,R1='🎨 اپنی مرضی کا رمضان کیلنڈر خود بنائیں!',R2='Hifz Pro ڈاؤن لوڈ کریں — ان گنت ڈیزائن اور رنگوں میں کیلنڈر بنا کر عزیزوں، دوستوں اور بھائیوں کو بھیجیں';
         t(R1,fit(R1,34,'bold PX '+KQ,RW),'bold PX '+KQ,'#fff',RY+48,'center',RCX);t(R2,fit(R2,22,'bold PX '+UF,RW),'bold PX '+UF,'#fff7ed',RY+88,'center',RCX);}
       y=RY+RHh+40;
-      var QL='🎙️ قراء کرام: شیخ عبدالرحمٰن السدیس، مشاری راشد العفاسی، عبدالباسط عبدالصمد، محمود خلیل الحصری، محمد صدیق المنشاوی، ماہر المعیقلی، سعود الشریم اور دیگر',
+      var QL='🎙️ قراء کرام: شیخ عبدالرحمٰن السدیس، مشاری راشد العفاسی، عبدالباسط عبدالصمد، محمود خلیل الحصری، محمد صدیق المنشاوی، ماہر المعیقلی، سعود الشریم، قاری شاکر قاسمی، سید صداقت علی اور دیگر',
           TL='📖 اردو ترجمہ: مفتی محمد تقی عثمانی، اعلیٰ حضرت احمد رضا خاں، مولانا محمد جوناگڑھی، سید ابوالاعلیٰ مودودی، مولانا فتح محمد جالندھری، شیخ الہند مولانا محمود الحسن';
       x.font='bold 24px '+UF;var ql=wrap(x,QL,W-180),tl=wrap(x,TL,W-180),NB=26+(ql.length+tl.length)*36+20+70;
       if(dr)card(60,y,W-120,NB,22,PN,G2,0);
@@ -2641,6 +2663,7 @@ body #welcomeOverlay #wlcVerTag2{display:inline-block;margin:3px 0 0!important;f
       y3+=22;var CT='⏱️ رمضان المبارک میں سحری و افطار کا لائیو کاؤنٹ ڈاؤن ٹائمر دیکھنے کے لیے Hifz Pro ڈاؤن لوڈ کریں';
       if(dr){pill(84,y3,W-168,50,DK?'rgba(255,255,255,.12)':'#f3f7ee',DK?'rgba(255,255,255,.06)':'#e3eed8',G2);t(CT,fit(CT,23,'bold PX '+UF,W-220),'bold PX '+UF,DK?GDL:G,y3+34);}
       y=y+NB+30;
+      y=bizCard(x,W,y,dr,{t:t,fit:fit,c1:DK?'rgba(255,255,255,.14)':'#fffaf0',c2:DK?'rgba(255,255,255,.06)':'#f6ecd4',p1:G2,p2:G,gd:GD,hi:DK?GDL:G,tx:INK,kf:KF,uf:UF});
       var FY=y,FH=320;
       if(dr){x.save();x.beginPath();x.moveTo(0,FY+30);x.quadraticCurveTo(W/4,FY-10,W/2,FY+20);x.quadraticCurveTo(3*W/4,FY+50,W,FY+10);x.lineTo(W,FY+FH+60);x.lineTo(0,FY+FH+60);x.closePath();
         x.fillStyle=grad(FY,FH,G2,G);x.fill();x.lineWidth=6;x.strokeStyle=GDL;x.stroke();x.restore();
@@ -2658,7 +2681,7 @@ body #welcomeOverlay #wlcVerTag2{display:inline-block;margin:3px 0 0!important;f
   function poster(D,d,IM){
     if(tpl()==='b')return posterB(D,IM);
     var p=PAL[d%PAL.length],fr=Math.floor(d/PAL.length)%5,pt=Math.floor(d/(PAL.length*5))%4,
-        b1=p[0],b2=p[1],gd=p[2],tx=p[3],sb=p[4],lt=p[5],W=1080,H=2400,r=D.r,L=D.L,c=D.c;
+        b1=p[0],b2=p[1],gd=p[2],tx=p[3],sb=p[4],lt=p[5],W=1080,H=2400+Math.max(0,bizH()-55),r=D.r,L=D.L,c=D.c;
     /* HFZ#067 (مالک کا حکم): سلائیڈ بار سے بدلے رنگ / بارڈر (hfzRcCust) — جو چھیڑا وہی بدلے */
     var C=cust(),bh=hexHsl(p[0]),th0=hexHsl(p[3]),gh=hexHsl(p[2]);
     /* HFZ#075 (مالک کا حکم): پس منظر ہلکا کریں تو لکھائی خود گہری اور ابھری (اور گہرا کریں تو سفید) — نمایاں رنگ بھی پس منظر کے مخالف؛ لکھائی / نمایاں رنگ کی اپنی سلائیڈ الگ */
@@ -2673,6 +2696,7 @@ body #welcomeOverlay #wlcVerTag2{display:inline-block;margin:3px 0 0!important;f
     var TB=!!C.tb;function t(s,px,f,col,yy,al,xx){if(TB&&!/^bold/.test(f))f='bold '+f;x.font=f.replace('PX',px+'px');x.fillStyle=col;x.textAlign=al||'center';x.direction=/[؀-ۿ]/.test(s)?'rtl':'ltr';x.fillText(s,xx===undefined?W/2:xx,yy);}
     function fit(s,px,f,maxw){if(TB&&!/^bold/.test(f))f='bold '+f;x.font=f.replace('PX',px+'px');while(px>14&&x.measureText(s).width>maxw){px-=1;x.font=f.replace('PX',px+'px');}return px;}
     var g=x.createLinearGradient(0,0,0,H);g.addColorStop(0,b1);g.addColorStop(1,b2);x.fillStyle=g;x.fillRect(0,0,W,H);
+    x.save();x.globalAlpha=.5;x.font='bold 20px Georgia,serif';x.fillStyle=gd;x.textAlign='left';x.direction='ltr';x.fillText('✦ Hifz Pro',48,70);x.restore();
     /* پس منظر */
     x.save();x.globalAlpha=lt?.07:.09;x.fillStyle=gd;x.strokeStyle=gd;
     if(pt===1){for(var yy=40;yy<H;yy+=120)for(var xx=40+((yy/120)%2)*60;xx<W;xx+=120){star(x,xx,yy,26,8);x.fill();}}
@@ -2726,7 +2750,7 @@ body #welcomeOverlay #wlcVerTag2{display:inline-block;margin:3px 0 0!important;f
         t(UD[q.d.getDay()],FN==='k'?18:21,(q.fr?'bold ':'')+'PX '+UF2,q.fr?gd:sb,yy+51,'center',c2);
         var f1=hm(q.f).replace(/ AM| PM/,''),f2=hm(q.m).replace(/ AM| PM/,'');
         t(f1,22,'bold PX Arial',tx,yy+RH/2+8,'center',c3);t(f2,22,'bold PX Arial',tx,yy+RH/2+8,'center',c4);
-        yy+=RH;});}
+        yy+=RH;});x.save();x.globalAlpha=.5;x.font='bold 14px Georgia,serif';x.fillStyle=gd;x.textAlign='center';x.direction='ltr';x.fillText('✦ Hifz Pro',cx,yy+13);x.restore();} /* HFZ#081: ہلکی پہچان */
     y=top+CH+50;
     t('سحری کے اوقات صبح (AM) · افطار شام (PM) — احتیاطاً سحری 2–3 منٹ پہلے ختم کریں',fit('سحری کے اوقات صبح (AM) · افطار شام (PM) — احتیاطاً سحری 2–3 منٹ پہلے ختم کریں',22,'PX '+UF2,W-140),'PX '+UF2,sb,y);
     y+=46;var s1='سحری کی نیت: '+DS;t(s1,fit(s1,27,'PX '+AF2,W-140),'PX '+AF2,gd,y);
@@ -2744,9 +2768,10 @@ body #welcomeOverlay #wlcVerTag2{display:inline-block;margin:3px 0 0!important;f
     t(R1,fit(R1,36,'bold PX '+KQ,RW),'bold PX '+KQ,'#fff',RY+50,'center',RCX);
     t(R2,fit(R2,23,'bold PX '+UF2,RW),'bold PX '+UF2,'#fff7ed',RY+92,'center',RCX);
     y=RY+RHh+6;
+    y=bizCard(x,W,y+20,1,{t:t,fit:fit,c1:lt?'#ffffff':'rgba(255,255,255,.14)',c2:lt?'#f5efe0':'rgba(255,255,255,.06)',p1:gd,p2:gd,gd:gd,hi:lt?gd:'#fff',tx:tx,kf:KF2,uf:UF2})-14;
     /* HFZ#063 (مالک کا حکم، تصویر پر نشان): پٹی میں اوپر قراء کرام / اردو ترجمہ کے موٹے نام؛ نیچے بائیں Hifz Pro کا آئیکن + Google Play کا بٹن
        اور اس کے نیچے «یہ لکھ کر سرچ کریں»؛ دائیں «PBT CodeLabs کی پیشکش» + خوبیاں */
-    var QL='🎙️ قراء کرام: شیخ عبدالرحمٰن السدیس، مشاری راشد العفاسی، عبدالباسط عبدالصمد، محمود خلیل الحصری، محمد صدیق المنشاوی، ماہر المعیقلی، سعود الشریم اور دیگر',
+    var QL='🎙️ قراء کرام: شیخ عبدالرحمٰن السدیس، مشاری راشد العفاسی، عبدالباسط عبدالصمد، محمود خلیل الحصری، محمد صدیق المنشاوی، ماہر المعیقلی، سعود الشریم، قاری شاکر قاسمی، سید صداقت علی اور دیگر',
         TL='📖 اردو ترجمہ: مفتی محمد تقی عثمانی، اعلیٰ حضرت احمد رضا خاں، مولانا محمد جوناگڑھی، سید ابوالاعلیٰ مودودی، مولانا فتح محمد جالندھری، شیخ الہند مولانا محمود الحسن';
     var NF='bold PX '+UF2,NP=FN==='k'?23:26,NW=W-2*M-56;x.font=NF.replace('PX',NP+'px');var ql=wrap(x,QL,NW),tl=wrap(x,TL,NW),NL=NP+16,
         BHn=30+(ql.length+tl.length)*NL+24+250+70;
@@ -3104,7 +3129,7 @@ body #welcomeOverlay #wlcVerTag2{display:inline-block;margin:3px 0 0!important;f
   <div style="display:none" id="splashNetStatus"><span class="net-dot online" id="splashNetDot"></span><span id="splashNetLabel">آن لائن</span></div>
   <div class="status-block" style="margin-top:10px;">
     <span class="ver-pill" id="splashVerPill">Online</span>
-    <span class="ver-code" id="splashVerCode">HFZ#080</span>
+    <span class="ver-code" id="splashVerCode">HFZ#081</span>
   </div>
 </div>
 
@@ -6961,9 +6986,9 @@ function plOnEnded(){
 // ── ورژن کوڈ کا قاعدہ (مالک کی ہدایت): HFZ + تاریخ + مہینہ + دن کے دو حروف + تین ہندسوں کا سیریل ──
 //    مثال: HFZ610TU018 = 6 اکتوبر، منگل (TU)، سیریل 012 — اگلا ورژن 013، پھر 014، 015… (سیریل کبھی دوبارہ شروع نہیں ہوتا)
 //    دن: MO پیر، TU منگل، WE بدھ، TH جمعرات، FR جمعہ، SA ہفتہ، SU اتوار — زِپ کا نام بھی یہی: HFZ610TU018.zip
-const APP_VERSION='HFZ#080';
-const UPDATE_NOTE='🌟 رمضان کیلنڈر: 25 اصل الگ ڈیزائن + لکھائی کی فہرست (نستعلیق، کشیدہ، نسخ…)';
-const APP_VERSION_DISPLAY='HFZ#080';
+const APP_VERSION='HFZ#081';
+const UPDATE_NOTE='🏪 رمضان کیلنڈر پر اپنا نام، دکان / ادارہ اور موبائل نمبر';
+const APP_VERSION_DISPLAY='HFZ#081';
 
 // ══ ONLINE / OFFLINE INDICATOR + VERSION BADGE ══
 function updateNetStatus(){
@@ -8294,7 +8319,7 @@ if('serviceWorker' in navigator){
 })();
 </script>
 
-<script src="https://pbtcodelabs-pbt.github.io/help/widget.js" data-app="hafiz-musab-app" data-ver="HFZ#080" defer></script> <!-- 🆘 HFZ0511TH042: PBT Help Desk -->
+<script src="https://pbtcodelabs-pbt.github.io/help/widget.js" data-app="hafiz-musab-app" data-ver="HFZ#081" defer></script> <!-- 🆘 HFZ0511TH042: PBT Help Desk -->
 <!-- HFZ0312TH052 (#528): ہوم کا نیا ڈیزائن — چار بٹن ایک قطار، خوش آمدید، شیڈول کی پٹی، اصل گنتی -->
 <style id="hfz528css">
 .hh-home .hh-head{padding-bottom:10px!important}
