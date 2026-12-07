@@ -2202,7 +2202,7 @@ body #welcomeOverlay #wlcVerTag2{display:inline-block;margin:3px 0 0!important;f
 #rc62 .acts{display:flex;gap:8px;margin-top:10px}
 #rc62 .pst{margin-top:12px;border:2px solid var(--gd);border-radius:18px;padding:8px;background:var(--cd)}
 #rc62 .pst .ph{text-align:center;font-size:18px;color:var(--gd)}#rc62 .pst .ph b{font:800 18px Arial,sans-serif}
-#rc62 #rc62pv{display:block;width:100%;max-width:420px;aspect-ratio:9/16;margin:6px auto;border-radius:12px;background:rgba(0,0,0,.2);box-shadow:0 4px 14px rgba(0,0,0,.35)}
+#rc62 #rc62pv{display:block;width:100%;max-width:420px;aspect-ratio:1080/2000;margin:6px auto;border-radius:12px;background:rgba(0,0,0,.2);box-shadow:0 4px 14px rgba(0,0,0,.35)}
 #rc62 .pst .nv{display:flex;gap:6px}#rc62 .pst .nv .btn{flex:1;font-size:16px;padding:4px 6px}
 #rc62 .acts .btn{flex:1;font-size:17px}
 #rc62 .ash{margin-top:14px;border:2px solid var(--gd);border-radius:18px;overflow:hidden;background:var(--cd)}
@@ -2435,7 +2435,7 @@ body #welcomeOverlay #wlcVerTag2{display:inline-block;margin:3px 0 0!important;f
     tri(A,M,B,'#4285F4');tri(A,C,M,'#34A853');tri(B,M,C,'#EA4335');tri([X+s*.62,Y+s*.36],C,[X+s*.62,Y+s*.64],'#FBBC04');}
   function poster(D,d,IM){
     var p=PAL[d%PAL.length],fr=Math.floor(d/PAL.length)%5,pt=Math.floor(d/(PAL.length*5))%4,
-        b1=p[0],b2=p[1],gd=p[2],tx=p[3],sb=p[4],lt=p[5],ra=lt?'rgba(0,0,0,.05)':'rgba(255,255,255,.07)',W=1080,H=1920,r=D.r,L=D.L,c=D.c;
+        b1=p[0],b2=p[1],gd=p[2],tx=p[3],sb=p[4],lt=p[5],ra=lt?'rgba(0,0,0,.05)':'rgba(255,255,255,.07)',W=1080,H=2000,r=D.r,L=D.L,c=D.c;
     var cv=document.createElement('canvas');cv.width=W;cv.height=H;var x=cv.getContext('2d');
     function t(s,px,f,col,yy,al,xx){x.font=f.replace('PX',px+'px');x.fillStyle=col;x.textAlign=al||'center';x.direction=/[؀-ۿ]/.test(s)?'rtl':'ltr';x.fillText(s,xx===undefined?W/2:xx,yy);}
     function fit(s,px,f,maxw){x.font=f.replace('PX',px+'px');while(px>14&&x.measureText(s).width>maxw){px-=1;x.font=f.replace('PX',px+'px');}return px;}
@@ -2487,15 +2487,24 @@ body #welcomeOverlay #wlcVerTag2{display:inline-block;margin:3px 0 0!important;f
     y+=46;var s1='سحری کی نیت: '+DS;t(s1,fit(s1,27,'PX '+AF2,W-140),'PX '+AF2,gd,y);
     y+=46;var s2='افطار کی دعا: '+DI;t(s2,fit(s2,27,'PX '+AF2,W-140),'PX '+AF2,gd,y);
     /* نیچے: PBT CodeLabs کی پیشکش — Hifz Pro (Google Play) */
-    var BY=Math.max(y+34,H-300),BH=H-64-BY;if(BY-y>110)t('🎉 عید الفطر مبارک — '+ustr(D.eid),40,'PX '+KF2,gd,y+(BY-y)/2+18);x.save();rr(x,M,BY,W-2*M,BH,26);x.fillStyle=lt?'rgba(255,255,255,.75)':'rgba(0,0,0,.30)';x.fill();x.lineWidth=2.5;x.strokeStyle=gd;x.stroke();x.restore();
-    var lx=W-M-24-120;if(IM&&IM.logo){x.save();rr(x,lx,BY+(BH-120)/2,120,120,24);x.clip();x.drawImage(IM.logo,lx,BY+(BH-120)/2,120,120);x.restore();}
-    var tx2=lx-22;t('PBT CodeLabs کی پیشکش — Hifz Pro',fit('PBT CodeLabs کی پیشکش — Hifz Pro',34,'PX '+KF2,560),'PX '+KF2,gd,BY+62,'right',tx2);
-    t('📖 قاریوں کی آواز میں تلاوت · اردو ترجمہ · منزل · رمضان کیلنڈر',fit('📖 قاریوں کی آواز میں تلاوت · اردو ترجمہ · منزل · رمضان کیلنڈر',21,'PX '+UF2,560),'PX '+UF2,tx,BY+108,'right',tx2);
-    t('Google Play میں یہ لکھ کر سرچ کریں:',22,'PX '+UF2,sb,BY+152,'right',tx2);
-    x.save();rr(x,tx2-230,BY+168,230,44,10);x.fillStyle=lt?'#fff':'rgba(255,255,255,.95)';x.fill();x.strokeStyle=gd;x.lineWidth=2;x.stroke();x.restore();
-    t('🔍 Hifz Pro',26,'bold PX Arial','#111',BY+199,'center',tx2-115);
-    /* Google Play کا بیج */
-    var gx=M+26,gy=BY+(BH-84)/2;x.save();rr(x,gx,gy,250,84,14);x.fillStyle='#000';x.fill();x.lineWidth=2;x.strokeStyle='#a6a6a6';x.stroke();x.restore();
+    /* HFZ#063 (مالک کا حکم): پٹی میں قراء کرام اور اردو ترجمے والے علماء کرام کے نام (جو واقعی ایپ میں ہیں) */
+    var QL='🎙️ قراء کرام: شیخ عبدالرحمٰن السدیس، مشاری راشد العفاسی، عبدالباسط عبدالصمد، محمود خلیل الحصری، محمد صدیق المنشاوی، ماہر المعیقلی، سعود الشریم اور دیگر',
+        TL='📖 اردو ترجمہ: مولانا فتح محمد جالندھری، مفتی محمد تقی عثمانی، مولانا سید ابوالاعلیٰ مودودی، مولانا محمد جوناگڑھی، مولانا احمد رضا خان';
+    var NW=W-2*M-60;x.font='22px '+UF2;var ql=wrap(x,QL,NW),tl=wrap(x,TL,NW),BHn=170+(ql.length+tl.length)*36+120;
+    var BY=Math.max(y+34,H-50-BHn),BH=H-50-BY;if(BY-y>110)t('🎉 عید الفطر مبارک — '+ustr(D.eid),40,'PX '+KF2,gd,y+(BY-y)/2+18);
+    x.save();rr(x,M,BY,W-2*M,BH,26);x.fillStyle=lt?'rgba(255,255,255,.78)':'rgba(0,0,0,.32)';x.fill();x.lineWidth=2.5;x.strokeStyle=gd;x.stroke();x.restore();
+    var lx=W-M-24-110;if(IM&&IM.logo){x.save();rr(x,lx,BY+22,110,110,22);x.clip();x.drawImage(IM.logo,lx,BY+22,110,110);x.restore();}
+    var tx2=lx-22;t('PBT CodeLabs کی پیشکش — Hifz Pro',fit('PBT CodeLabs کی پیشکش — Hifz Pro',38,'PX '+KF2,tx2-M-30),'PX '+KF2,gd,BY+70,'right',tx2);
+    t('تلاوت · اردو ترجمہ · منزل · حفظ کا شیڈول · رمضان کیلنڈر',fit('تلاوت · اردو ترجمہ · منزل · حفظ کا شیڈول · رمضان کیلنڈر',24,'PX '+UF2,tx2-M-30),'PX '+UF2,tx,BY+114,'right',tx2);
+    var yy=BY+150;x.save();x.strokeStyle=gd;x.globalAlpha=.5;x.lineWidth=1.5;x.beginPath();x.moveTo(M+30,yy);x.lineTo(W-M-30,yy);x.stroke();x.restore();
+    yy+=14;ql.forEach(function(s){yy+=36;t(s,22,'PX '+UF2,tx,yy,'center');});
+    yy+=6;tl.forEach(function(s){yy+=36;t(s,22,'PX '+UF2,tx,yy,'center');});
+    /* نیچے کی قطار: بائیں Google Play کا بیج، دائیں «یہ لکھ کر سرچ کریں» */
+    var gy=BY+BH-104,gx=M+26;
+    t('Google Play میں یہ لکھ کر سرچ کریں:',24,'PX '+UF2,sb,gy+36,'right',W-M-30);
+    x.save();rr(x,W-M-30-260,gy+46,260,46,10);x.fillStyle=lt?'#fff':'rgba(255,255,255,.95)';x.fill();x.strokeStyle=gd;x.lineWidth=2;x.stroke();x.restore();
+    t('🔍 Hifz Pro',27,'bold PX Arial','#111',gy+79,'center',W-M-30-130);
+    x.save();rr(x,gx,gy+6,250,84,14);x.fillStyle='#000';x.fill();x.lineWidth=2;x.strokeStyle='#a6a6a6';x.stroke();x.restore();gy+=6;
     playIcon(x,gx+16,gy+18,48);t('GET IT ON',15,'bold PX Arial','#fff',gy+34,'left',gx+76);t('Google Play',30,'PX Arial','#fff',gy+66,'left',gx+76);
     return cv;
   }
