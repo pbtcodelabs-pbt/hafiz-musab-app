@@ -2532,26 +2532,24 @@ body #welcomeOverlay #wlcVerTag2{display:inline-block;margin:3px 0 0!important;f
         x.save();x.fillStyle=GD;[150,W-150].forEach(function(sx){star(x,sx,y-12,16,8);x.fill();});x.restore();}
       y+=58;x.font='30px '+AF;var al=wrap(x,AY,W-160);al.forEach(function(s){if(dr)t(s,30,'PX '+AF,G,y);y+=46;});
       x.font='22px '+UF;wrap(x,'«'+AYU+'» (البقرہ: 183)',W-160).forEach(function(s){if(dr)t(s,22,'PX '+UF,INK,y);y+=36;});
-      /* جدول */
-      y+=10;var TX=50,TW=W-100,cw=[150,290,270,270],HH=100,RH=40,SH=38,top=y,cx=[];var acc=TX+TW;cw.forEach(function(w){cx.push(acc-w/2);acc-=w;});
-      var tabH=HH+L.length*RH+3*SH;
-      if(dr){x.save();x.shadowColor='rgba(0,0,0,.2)';x.shadowBlur=12;x.shadowOffsetY=4;rr(x,TX,top,TW,tabH,22);x.fillStyle='#fffaf0';x.fill();x.restore();
-        x.save();rr(x,TX,top,TW,tabH,22);x.clip();var hg=x.createLinearGradient(0,top,0,top+HH);hg.addColorStop(0,G2);hg.addColorStop(1,G);x.fillStyle=hg;x.fillRect(TX,top,TW,HH);
-        var HL=[['روزہ','رمضان'],['تاریخ','دن'],['سحری کا وقت','صبح صادق'],['افطاری کا وقت','غروبِ آفتاب']]; /* HFZ#079: سب اردو — انگریزی ذیلی عنوان / «گریگورین» نہیں */
-        HL.forEach(function(h2,i){t(h2[0],fit(h2[0],28,'bold PX '+UF,cw[i]-20),'bold PX '+UF,'#fff',top+50,'center',cx[i]);t(h2[1],20,'PX '+UF,'#e8f5e9',top+84,'center',cx[i]);});
-        x.strokeStyle='rgba(255,255,255,.35)';x.lineWidth=1.5;acc=TX+TW;cw.slice(0,3).forEach(function(w){acc-=w;x.beginPath();x.moveTo(acc,top+10);x.lineTo(acc,top+HH-10);x.stroke();});x.restore();}
-      var yy=top+HH,ri=0;
-      for(var a=0;a<3;a++){var seg=L.slice(a*10,a*10+10);if(!seg.length)continue;
-        if(dr){x.save();var sg=x.createLinearGradient(TX,0,TX+TW,0);sg.addColorStop(0,'#d9efc9');sg.addColorStop(.5,'#c3e3ad');sg.addColorStop(1,'#d9efc9');x.fillStyle=sg;x.fillRect(TX,yy,TW,SH);x.restore();
-          var sl=ASHC[a][0]+'   ·   '+ASHC[a][1];t(sl,fit(sl,24,'bold PX '+UF,TW-40),'bold PX '+UF,G,yy+27);}
-        yy+=SH;
-        seg.forEach(function(q){if(dr){x.fillStyle=ri%2?'#f7e9c9':'#fffaf0';if(q.fr)x.fillStyle='#e3f3d6';x.fillRect(TX,yy,TW,RH);x.strokeStyle='rgba(200,150,44,.35)';x.lineWidth=1;x.beginPath();x.moveTo(TX,yy+RH);x.lineTo(TX+TW,yy+RH);x.stroke();
-            t(String(q.n),24,'bold PX Arial',INK,yy+29,'center',cx[0]);
-            t(q.d.getDate()+' '+UM[q.d.getMonth()],24,(q.fr?'bold ':'')+'PX '+UF,q.fr?G:INK,yy+29,'center',cx[1]+50);
-            t(UD[q.d.getDay()],23,(q.fr?'bold ':'')+'PX '+UF,q.fr?G:'#6b5a3a',yy+29,'center',cx[1]-80);
-            t(hm(q.f).replace(/ [AP]M/,''),27,'bold PX Arial',INK,yy+29,'center',cx[2]);t(hm(q.m).replace(/ [AP]M/,''),27,'bold PX Arial',INK,yy+29,'center',cx[3]);}
-          yy+=RH;ri++;});}
-      if(dr){x.save();rr(x,TX,top,TW,tabH,22);x.lineWidth=4;x.strokeStyle=GD;x.stroke();x.strokeStyle='rgba(200,150,44,.35)';x.lineWidth=1.2;acc=TX+TW;cw.slice(0,3).forEach(function(w){acc-=w;x.beginPath();x.moveTo(acc,top+HH);x.lineTo(acc,top+tabH);x.stroke();});x.restore();}
+      /* جدول — HFZ#079 (مالک کا حکم): تین عشرے برابر کالموں میں ساتھ ساتھ (دائیں پہلا)، ہر کالم: نمبر، تاریخ + نیچے دن، سحری، افطار */
+      y+=14;var M2=40,GP=14,CW=(W-2*M2-2*GP)/3,HH=118,SH=40,RH=58,top=y,tabH=HH+SH+10*RH+12;
+      for(var a=0;a<3;a++){var seg=L.slice(a*10,a*10+10),X=W-M2-(a+1)*CW-a*GP,c1=X+CW-30,c2=X+CW-118,c3=X+122,c4=X+46;
+        if(!dr)continue;
+        x.save();x.shadowColor='rgba(0,0,0,.2)';x.shadowBlur=10;x.shadowOffsetY=4;rr(x,X,top,CW,tabH,20);x.fillStyle='#fffaf0';x.fill();x.restore();
+        x.save();rr(x,X,top,CW,tabH,20);x.clip();var hg=x.createLinearGradient(0,top,0,top+HH);hg.addColorStop(0,G2);hg.addColorStop(1,G);x.fillStyle=hg;x.fillRect(X,top,CW,HH);
+        var an=ASHC[a][0].split(' — ');t(an[0],fit(an[0],30,'bold PX '+KF,CW-24),'bold PX '+KF,'#fff',top+42,'center',X+CW/2);t(an[1],fit(an[1],22,'PX '+UF,CW-24),'PX '+UF,GDL,top+72,'center',X+CW/2);
+        t(ASHC[a][1],fit(ASHC[a][1],19,'PX '+AF,CW-20),'PX '+AF,'#fff',top+104,'center',X+CW/2);
+        x.fillStyle='#d9efc9';x.fillRect(X,top+HH,CW,SH);
+        [['روزہ',c1],['تاریخ',c2],['سحری',c3],['افطار',c4]].forEach(function(h2){t(h2[0],19,'bold PX '+UF,G,top+HH+27,'center',h2[1]);});
+        var yy=top+HH+SH;
+        seg.forEach(function(q,i){x.fillStyle=q.fr?'#e3f3d6':(i%2?'#f7e9c9':'#fffaf0');x.fillRect(X,yy,CW,RH);
+          x.strokeStyle=GD;x.lineWidth=2;x.beginPath();x.arc(c1,yy+RH/2,17,0,7);x.stroke();t(String(q.n),19,'bold PX Arial',G,yy+RH/2+7,'center',c1);
+          t(q.d.getDate()+' '+UM[q.d.getMonth()],20,(q.fr?'bold ':'')+'PX '+UF,q.fr?G:INK,yy+25,'center',c2);
+          t(UD[q.d.getDay()],17,(q.fr?'bold ':'')+'PX '+UF,q.fr?G:'#6b5a3a',yy+48,'center',c2);
+          t(hm(q.f).replace(/ [AP]M/,''),23,'bold PX Arial',INK,yy+RH/2+8,'center',c3);t(hm(q.m).replace(/ [AP]M/,''),23,'bold PX Arial',INK,yy+RH/2+8,'center',c4);
+          yy+=RH;});
+        x.restore();x.save();rr(x,X,top,CW,tabH,20);x.lineWidth=3.5;x.strokeStyle=GD;x.stroke();x.restore();}
       y=top+tabH+44;var nt='سحری = صبح صادق، افطار = غروبِ آفتاب ('+cityN+' کے حساب سے) — احتیاطاً سحری 2–3 منٹ پہلے ختم کریں';if(dr)t(nt,fit(nt,21,'PX '+UF,W-120),'PX '+UF,'#6b5a3a',y);
       y+=50;if(dr)t('🎉 عید الفطر مبارک — '+ustr(D.eid),36,'PX '+KF,G,y);
       /* دعاؤں کے ڈبے */
