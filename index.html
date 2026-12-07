@@ -2107,7 +2107,7 @@ body #welcomeOverlay #wlcVerTag2{display:inline-block;margin:3px 0 0!important;f
 <div id="hz534" aria-hidden="true"><div class="bx"><div class="veil"></div><div class="glow"></div><div class="lp l"></div><div class="lp r"></div>
 <div class="mid"><div class="rm050"><div class="t" data-rmt="1">🌙 یکم رمضان المبارک 1448ھ</div><div class="d" dir="ltr" data-rmg="1">Mon, 8 Feb 2027</div><div class="cd" data-rmcd="1">—</div><div class="du">اللہ پاک ہمیں رمضان کی رحمتیں، برکتیں اور سعادتیں نصیب فرمائے</div></div>
 <span class="on" id="hz534on" hidden><i></i><span>Online</span></span><div class="st" hidden><b id="hz534tx"><em id="hz534pc"></em></b><div class="pb"><i id="hz534pb"></i></div></div></div>
-<div class="vsm" id="hz534vc">HFZ#079</div></div></div>
+<div class="vsm" id="hz534vc">HFZ#080</div></div></div>
 <script id="hfz050rm">
 /* HFZ0312TH052 (مالک کا حکم): یکم رمضان 1448ھ (ام القریٰ: پیر 8 فروری 2027) تک الٹی گنتی — اسپلیش اور ہوم پر */
 (function(){
@@ -2377,7 +2377,7 @@ body #welcomeOverlay #wlcVerTag2{display:inline-block;margin:3px 0 0!important;f
       if(/H$/.test(k)){var lk=k.replace('H','L'),li=o.querySelector('input[data-k='+lk+']');if(li)li.style.setProperty('--trk','linear-gradient(90deg,#000,hsl('+t.value+',60%,50%),#fff)');}pv();});
     o.addEventListener('click',function(e){var pz=e.target.closest('#rc62pw');if(pz&&!e.target.closest('[data-a]')){pz.classList.toggle('big');var z=pz.querySelector('.zm');if(z)z.textContent=pz.classList.contains('big')?'👆 چھوٹا کریں':'👆 بڑا دیکھیں';return;}});
     o.addEventListener('click',function(e){var b=e.target.closest('[data-a]');if(!b)return;var a=b.getAttribute('data-a');
-      if(a==='x')close(0);else if(a==='city')pick();else if(a==='sh')share('png');else if(a==='wa')share('wa');else if(a==='dl')share('dl');else if(a==='pdf')share('pdf');else if(a==='pf'){ls('hfzRcFont',b.getAttribute('data-v'));o.querySelectorAll('[data-a=pf]').forEach(function(z){z.classList.toggle('on',z===b);});pv();}else if(a==='dp'||a==='dn'||a==='dr'){var v=des();v=a==='dr'?Math.floor(Math.random()*NDES):(v+(a==='dn'?1:-1)+NDES)%NDES;ls('hfzRcDesign',String(v));ls('hfzRcCust',null);draw();}else if(a==='tb'){var C3=cust();if(b.getAttribute('data-v')==='1')C3.tb=1;else delete C3.tb;ls('hfzRcCust',JSON.stringify(C3));o.querySelectorAll('[data-a=tb]').forEach(function(z){z.classList.toggle('on',z===b);});pv();}else if(a==='tp'){ls('hfzRcTpl',b.getAttribute('data-v')==='old'?'old':null);ls('hfzRcCust',null);draw();}else if(a==='rs'){ls('hfzRcCust',null);draw();}else if(a==='fr'){var C2=cust();C2.fr=+b.getAttribute('data-v');delete C2.bw;ls('hfzRcCust',JSON.stringify(C2));draw();}
+      if(a==='x')close(0);else if(a==='city')pick();else if(a==='sh')share('png');else if(a==='wa')share('wa');else if(a==='dl')share('dl');else if(a==='pdf')share('pdf');else if(a==='pf'){ls('hfzRcFont',b.getAttribute('data-v'));o.querySelectorAll('[data-a=pf]').forEach(function(z){z.classList.toggle('on',z===b);});pv();}else if((a==='dp'||a==='dn')&&tpl()==='b'){var v2=(bdz()+(a==='dn'?1:-1)+NBD)%NBD;ls('hfzRcBD',String(v2));ls('hfzRcCust',null);draw();}else if(a==='dp'||a==='dn'||a==='dr'){var v=des();v=a==='dr'?Math.floor(Math.random()*NDES):(v+(a==='dn'?1:-1)+NDES)%NDES;ls('hfzRcDesign',String(v));ls('hfzRcCust',null);draw();}else if(a==='tb'){var C3=cust();if(b.getAttribute('data-v')==='1')C3.tb=1;else delete C3.tb;ls('hfzRcCust',JSON.stringify(C3));o.querySelectorAll('[data-a=tb]').forEach(function(z){z.classList.toggle('on',z===b);});pv();}else if(a==='tp'){ls('hfzRcTpl',b.getAttribute('data-v')==='old'?'old':null);ls('hfzRcCust',null);draw();}else if(a==='rs'){ls('hfzRcCust',null);draw();}else if(a==='fr'){var C2=cust();C2.fr=+b.getAttribute('data-v');delete C2.bw;ls('hfzRcCust',JSON.stringify(C2));draw();}
       else if(a==='th'){ls('hfzRcTheme',b.getAttribute('data-v'));draw();}
       else if(a==='sf'){ls('hfzRcShift',b.getAttribute('data-v'));window.hfzRcShiftV=shift();draw();try{window.dispatchEvent(new Event('hfzrc'));}catch(x){}}});
     return o;}
@@ -2397,7 +2397,8 @@ body #welcomeOverlay #wlcVerTag2{display:inline-block;margin:3px 0 0!important;f
     h+='<div class="pvw'+(big?' big':'')+'" id="rc62pw"><div class="cvw"><canvas id="rc62cv" width="1080" height="2400"></canvas><span class="zm">'+(big?'👆 چھوٹا کریں':'👆 بڑا دیکھیں')+'</span></div>'
       +'<div class="sbar"><button class="sb-wa" data-a="wa"><svg viewBox="0 0 32 32" aria-hidden="true"><path fill="#fff" d="M16 3C9 3 3.3 8.6 3.3 15.6c0 2.4.7 4.7 1.9 6.7L3 29l6.9-2.2c1.9 1 4 1.6 6.1 1.6 7 0 12.7-5.7 12.7-12.7S23 3 16 3zm0 23.1c-2 0-3.9-.6-5.5-1.6l-.4-.2-4.1 1.3 1.3-4-.3-.4c-1.1-1.7-1.7-3.6-1.7-5.6C5.3 9.8 10.1 5 16 5s10.7 4.8 10.7 10.6S21.9 26.1 16 26.1zm5.9-7.9c-.3-.2-1.9-.9-2.2-1s-.5-.2-.7.2-.8 1-1 1.2-.4.2-.7.1c-.3-.2-1.4-.5-2.6-1.6-1-.9-1.6-1.9-1.8-2.2s0-.5.1-.7l.5-.6c.2-.2.2-.3.3-.5s0-.4 0-.6l-1-2.4c-.3-.6-.5-.5-.7-.5h-.6c-.2 0-.6.1-.9.4s-1.2 1.1-1.2 2.8 1.2 3.2 1.4 3.4c.2.2 2.3 3.6 5.7 5 .8.3 1.4.5 1.9.7.8.3 1.5.2 2.1.1.6-.1 1.9-.8 2.2-1.5s.3-1.4.2-1.5c-.1-.2-.3-.3-.6-.4z"/></svg><span>واٹس ایپ / اسٹیٹس</span></button><button class="sb-sh" data-a="sh"><svg viewBox="0 0 24 24" aria-hidden="true"><path fill="#fff" d="M18 16.1c-.8 0-1.5.3-2 .8l-7.1-4.2c.1-.2.1-.5.1-.7s0-.5-.1-.7L16 7.2c.5.5 1.2.8 2 .8 1.7 0 3-1.3 3-3s-1.3-3-3-3-3 1.3-3 3c0 .2 0 .5.1.7L8 9.8C7.5 9.3 6.8 9 6 9c-1.7 0-3 1.3-3 3s1.3 3 3 3c.8 0 1.5-.3 2-.8l7.1 4.2c-.1.2-.1.4-.1.6 0 1.6 1.3 2.9 2.9 2.9s2.9-1.3 2.9-2.9-1.2-2.9-2.8-2.9z"/></svg><span>شیئر</span></button><button class="sb-dl" data-a="dl"><svg viewBox="0 0 24 24" aria-hidden="true"><path fill="#fff" d="M5 20h14v-2H5v2zM19 9h-4V3H9v6H5l7 7 7-7z"/></svg><span>ڈاؤن لوڈ</span></button><button class="sb-pd" data-a="pdf"><svg viewBox="0 0 24 24" aria-hidden="true"><path fill="#fff" d="M14 2H6c-1.1 0-2 .9-2 2v16c0 1.1.9 2 2 2h12c1.1 0 2-.9 2-2V8l-6-6zm-1 7V3.5L18.5 9H13zM8 13h8v1.6H8V13zm0 3h8v1.6H8V16z"/></svg><span>PDF</span></button></div></div>';
     h+='<div class="ctl">';
-    var TP=tpl();h+='<div class="tpl"><button class="ch'+(TP==='b'?' on':'')+'" data-a="tp" data-v="b">🌟 خاص ڈیزائن</button><button class="ch'+(TP==='old'?' on':'')+'" data-a="tp" data-v="old">🎨 رنگ و بارڈر</button></div>';
+    var TP=tpl();if(TP==='b'){var bi0=bdInfo(bdz());h+='<div class="nv"><button class="btn o" data-a="dp">▶ پچھلا</button><div class="dn2">ڈیزائن <b id="rc62dn">'+(bdz()+1)+'</b> / '+NBD+'<br><small style="font-size:13px">'+HEADN[bi0.h]+' · '+TABN[bi0.t]+'</small></div><button class="btn o" data-a="dn">اگلا ◀</button></div>';}
+    h+='<div class="tpl"><button class="ch'+(TP==='b'?' on':'')+'" data-a="tp" data-v="b">🌟 25 ڈیزائن</button><button class="ch'+(TP==='old'?' on':'')+'" data-a="tp" data-v="old">🎨 رنگ و بارڈر</button></div>';
     if(TP==='old')h+='<div class="nv"><button class="btn o" data-a="dp">▶ پچھلا</button><div class="dn2">ڈیزائن <b id="rc62dn">'+(des()+1)+'</b> / '+NDES+'</div><button class="btn o" data-a="dn">اگلا ◀</button></div>';
     /* HFZ#077 (مالک کا حکم): «کوئی بھی ڈیزائن / اصل رنگ» کی جگہ شہر — جو یہاں لکھا وہی پوسٹر پر */
     h+='<div class="row1 cty"><div class="city">📍 <span>'+esc(String(c.n).replace(/\s*\(میرا شہر\)\s*/,'')||c.n)+'</span></div><button class="btn" data-a="city">📍 شہر بدلیں</button></div>';
@@ -2406,7 +2407,7 @@ body #welcomeOverlay #wlcVerTag2{display:inline-block;margin:3px 0 0!important;f
     h+='<div class="grp"><div class="gh2">⭐ سنہری / نمایاں رنگ (عنوان، بارڈر، نمبر)</div>'+sld('acH','رنگ',0,360,V)+sld('acL','گہرا ← → ہلکا',10,90,V)+'</div>';
     if(TP==='old')h+='<div class="grp"><div class="gh2">🖼️ بارڈر</div><div class="frs">'+FRN.map(function(n2,i){return'<button class="ch'+(V.fr===i?' on':'')+'" data-a="fr" data-v="'+i+'">'+n2+'</button>';}).join('')+'</div>'
       +sld('rad','کونوں کی گولائی',0,120,V)+sld('bw','بارڈر کی موٹائی',1,18,V)+'</div>';
-    h+='<div class="grp"><div class="gh2">✍️ لکھائی کا انداز</div><div class="frs">'+[['m','ملی جلی'],['k','نستعلیق کشیدہ'],['n','سادہ نستعلیق']].map(function(f){return'<button class="ch'+(pfont()===f[0]?' on':'')+'" data-a="pf" data-v="'+f[0]+'">'+f[1]+'</button>';}).join('')+'</div></div>';
+    h+='<div class="grp"><div class="gh2">✍️ لکھائی (فونٹ)</div><div class="frs">'+FONTS.map(function(f){return'<button class="ch'+(pfont()===f[0]?' on':'')+'" data-a="pf" data-v="'+f[0]+'" style="font-family:'+f[2].replace(/"/g,"'")+'">'+f[1]+'</button>';}).join('')+'</div></div>';
     h+='<div class="grp"><div class="frs"><span style="font-size:14px">📅 یکم رمضان:</span><button class="ch'+(sh===-1?' on':'')+'" data-a="sf" data-v="-1">ایک دن پہلے</button><button class="ch'+(sh===0?' on':'')+'" data-a="sf" data-v="0">ام القریٰ</button><button class="ch'+(sh===1?' on':'')+'" data-a="sf" data-v="1">ایک دن بعد</button></div></div>';
     h+='<div class="nt2">سحری = صبح صادق (فجر '+c.fa+'°)، افطار = غروبِ آفتاب — '+esc(c.n)+' کے حساب سے۔ احتیاطاً سحری 2–3 منٹ پہلے ختم کریں۔</div></div>';
     sc.innerHTML=h;sc.scrollTop=st;pv();
@@ -2476,92 +2477,154 @@ body #welcomeOverlay #wlcVerTag2{display:inline-block;margin:3px 0 0!important;f
     function tri(p,q,r,c){x.beginPath();x.moveTo(p[0],p[1]);x.lineTo(q[0],q[1]);x.lineTo(r[0],r[1]);x.closePath();x.fillStyle=c;x.fill();}
     tri(A,M,B,'#4285F4');tri(A,C,M,'#34A853');tri(B,M,C,'#EA4335');tri([X+s*.62,Y+s*.36],C,[X+s*.62,Y+s*.64],'#FBBC04');}
   /* HFZ#063 (مالک کا حکم): پوسٹر کی اردو لکھائی — m = ملی جلی (عنوان کشیدہ، باقی نستعلیق)، k = سب نوری نستعلیق کشیدہ، n = سب سادہ نوری نستعلیق */
-  function pfont(){var v=ls('hfzRcFont');return(v==='k'||v==='n')?v:'m';}
+  /* HFZ#080 (مالک کا حکم): لکھائی کی فہرست — نیا فونٹ ہو تو یہاں ایک لائن [کلید، نام، عام لکھائی، عنوان] (فونٹ فائل `@font-face` میں) */
+  var JNN='"JNN063","Jameel-Noori.N","JN",serif',JNK='"JNK050","Jameel-Noori.N","JN",serif',NSK='"Noto Naskh Arabic","Amiri Quran",serif',NNU='"Noto Nastaliq Urdu","JN",serif',AMR='"Amiri Quran","Noto Naskh Arabic",serif';
+  var FONTS=[['m','ملی جلی',JNN,JNK],['k','نستعلیق کشیدہ',JNK,JNK],['n','نوری نستعلیق',JNN,JNN],['nk','نسخ',NSK,NSK],['nu','نوٹو نستعلیق',NNU,NNU],['am','عربی (امیری)',AMR,AMR]];
+  function pfont(){var v=ls('hfzRcFont');for(var i=0;i<FONTS.length;i++)if(FONTS[i][0]===v)return v;return'm';}
+  function fontPair(){var v=pfont();for(var i=0;i<FONTS.length;i++)if(FONTS[i][0]===v)return{u:FONTS[i][2],k:FONTS[i][3]};return{u:JNN,k:JNK};}
   function cust(){try{var o=JSON.parse(ls('hfzRcCust')||'{}');return o&&typeof o==='object'?o:{};}catch(e){return{};}}
   function hsl(h,s2,l){return'hsl('+Math.round(h)+','+Math.round(s2)+'%,'+Math.round(l)+'%)';}
   function hexHsl(hx){var m=/^#?([0-9a-f]{2})([0-9a-f]{2})([0-9a-f]{2})$/i.exec(hx||'');if(!m)return[0,0,50];var r2=parseInt(m[1],16)/255,g2=parseInt(m[2],16)/255,b3=parseInt(m[3],16)/255,mx=Math.max(r2,g2,b3),mn=Math.min(r2,g2,b3),h=0,s2=0,l=(mx+mn)/2;
     if(mx!==mn){var dd=mx-mn;s2=l>.5?dd/(2-mx-mn):dd/(mx+mn);h=mx===r2?(g2-b3)/dd+(g2<b3?6:0):mx===g2?(b3-r2)/dd+2:(r2-g2)/dd+4;h*=60;}return[h,s2*100,l*100];}
   /* HFZ#079 (مالک کا حکم — مالک کا دیا نمونہ): «خاص ڈیزائن» — صبح کا آسمان، بائیں مسجد و کھجور، دائیں چاند و لالٹین، بیچ میں محراب،
      سبز ربن میں سال، ایک صاف جدول (سبز سر، کریم دھاریاں، عشروں کی پٹیاں)، دعاؤں کے دو ڈبے، سبز پٹی میں Hifz Pro — ہماری سب معلومات وہی */
+  /* HFZ#080 (مالک کا حکم): 25 اصل الگ ڈیزائن — 5 سرِ ورق (محراب، رات، بینر، فریم، گنبد) × 5 جدول (کالم، کارڈ، ٹائلیں، دو حصے، کیپسول)،
+     ہر ایک کا اپنا رنگ؛ ہر ڈیزائن میں رنگ کی سلائیڈیں اور لکھائی کی فہرست (FONTS) — نیا فونٹ ہو تو FONTS میں ایک لائن جوڑیں */
   function tpl(){return ls('hfzRcTpl')==='old'?'old':'b';}
+  var NBD=25;function bdz(){var v=parseInt(ls('hfzRcBD'),10);return(v>=0&&v<NBD)?v:0;}
+  var HEADN=['محراب','رات کا آسمان','بینر و لالٹین','نقشین فریم','گنبد و مینار'],TABN=['کالم','کارڈ','ٹائلیں','دو حصے','کیپسول'];
+  function bdInfo(i){return{h:i%5,t:(i+Math.floor(i/5))%5,p:i%8};}
+  var BPAL=[
+   {s:['#f6dcc4','#fbeedd','#f8f1e2'],G:'#14532d',G2:'#1f7a4a',GD:'#c8962c',GDL:'#e9c46a',INK:'#1b1b1b',SUB:'#6b5a3a',r0:'#fffaf0',r1:'#f7e9c9',rf:'#e3f3d6',pn:'#fffaf0',dk:0},
+   {s:['#0b1533','#152a5c','#1c2f5e'],G:'#0f1d44',G2:'#23407e',GD:'#e8c25a',GDL:'#f6dc8c',INK:'#f8fafc',SUB:'#c7d2fe',r0:'#18284f',r1:'#1e3160',rf:'#2a3f72',pn:'#16244a',dk:1},
+   {s:['#f7e4dc','#fdf1ec','#faf3ee'],G:'#6b1d2a',G2:'#8f2c3c',GD:'#c8962c',GDL:'#f0c987',INK:'#2a1215',SUB:'#7c4a4f',r0:'#fffaf7',r1:'#f7e3dc',rf:'#f3d9d0',pn:'#fffaf7',dk:0},
+   {s:['#d5f0ea','#e9f8f4','#f1faf7'],G:'#0f4c4a',G2:'#177a72',GD:'#c8962c',GDL:'#ecd18a',INK:'#0f1f1e',SUB:'#3f6360',r0:'#ffffff',r1:'#e3f4ef',rf:'#d4efe7',pn:'#ffffff',dk:0},
+   {s:['#e8def7','#f4effb','#f8f5fc'],G:'#3b1f6b',G2:'#5b33a0',GD:'#c8962c',GDL:'#f0d58a',INK:'#1d1430',SUB:'#5d4a80',r0:'#ffffff',r1:'#efe7fa',rf:'#e2d6f5',pn:'#ffffff',dk:0},
+   {s:['#0b0b0b','#1a1712','#221d14'],G:'#111111',G2:'#2b2416',GD:'#d4af37',GDL:'#f3d27a',INK:'#fdf6e3',SUB:'#d8c9a0',r0:'#1d1a14',r1:'#26211a',rf:'#33291a',pn:'#1a1712',dk:1},
+   {s:['#efe0c6','#f8efdf','#fbf5ea'],G:'#5a3a1a',G2:'#80542a',GD:'#b8862c',GDL:'#e8c98a',INK:'#2b1b0d',SUB:'#7a5b3a',r0:'#fffaf2',r1:'#f4e6cf',rf:'#eadbbd',pn:'#fffaf2',dk:0},
+   {s:['#d6e8fb','#ebf4fe','#f3f8fe'],G:'#0c3b6e',G2:'#1c5fa8',GD:'#c8962c',GDL:'#f0d08a',INK:'#0b1b2e',SUB:'#3d5b7c',r0:'#ffffff',r1:'#e5f0fc',rf:'#d6e8fb',pn:'#ffffff',dk:0}];
   function posterB(D,IM){
-    var C=cust(),W=1080,r=D.r,L=D.L,c=D.c,cv=document.createElement('canvas'),x=cv.getContext('2d'),TB=!!C.tb;
-    var G=('acH' in C||'acL' in C)?hsl(('acH' in C)?C.acH:145,62,Math.max(14,Math.min(38,('acL' in C)?C.acL:24))):'#14532d',
-        G2=('acH' in C)?hsl(C.acH,55,40):'#1f7a4a',GD='#c8962c',GDL='#e9c46a',INK=('txH' in C||'txL' in C)?hsl(('txH' in C)?C.txH:0,('txH' in C)?60:0,Math.min(35,('txL' in C)?C.txL:8)):'#1b1b1b',
-        BGH=('bgH' in C)?C.bgH:28,BGL=('bgL' in C)?Math.max(70,C.bgL):92;
-    var FN=pfont(),NQ='"JNN063","Jameel-Noori.N","JN",serif',KQ='"JNK050","Jameel-Noori.N","JN",serif',UF=FN==='k'?KQ:NQ,KF=FN==='n'?NQ:KQ,AF='"Amiri Quran","Noto Naskh Arabic",serif',SF='Georgia,"Times New Roman",serif';
+    var C=cust(),bi=bdInfo(bdz()),P=BPAL[bi.p],W=1080,r=D.r,L=D.L,c=D.c,cv=document.createElement('canvas'),x=cv.getContext('2d'),TB=!!C.tb;
+    var G=P.G,G2=P.G2,GD=P.GD,GDL=P.GDL,INK=P.INK,SUB=P.SUB,DK=P.dk,SK=P.s.slice(),R0=P.r0,R1=P.r1,RF=P.rf,PN=P.pn;
+    if('acH' in C||'acL' in C){var ah=('acH' in C)?C.acH:hexHsl(P.G)[0],al2=('acL' in C)?C.acL:hexHsl(P.G)[2];G=hsl(ah,60,Math.max(10,Math.min(45,al2)));G2=hsl(ah,55,Math.max(18,Math.min(55,al2+14)));}
+    if('bgH' in C||'bgL' in C){var bh2=('bgH' in C)?C.bgH:hexHsl(P.s[1])[0],bl2=('bgL' in C)?C.bgL:hexHsl(P.s[1])[2];DK=bl2<50?1:0;SK=[hsl(bh2,60,Math.max(4,bl2-8)),hsl(bh2,62,bl2),hsl(bh2+12,55,Math.min(97,bl2+3))];
+      R0=DK?hsl(bh2,40,Math.min(30,bl2+8)):'#fffdf8';R1=DK?hsl(bh2,40,Math.min(34,bl2+12)):hsl(bh2,55,Math.max(86,bl2-4));RF=DK?hsl(bh2,45,Math.min(38,bl2+18)):hsl(110,45,88);PN=R0;
+      if(!('txH' in C||'txL' in C)){INK=DK?'#f8fafc':'#141414';SUB=DK?'#e2e8f0':'#4b4b4b';}}
+    if('txH' in C||'txL' in C){INK=hsl(('txH' in C)?C.txH:0,('txH' in C)?60:0,('txL' in C)?C.txL:(DK?95:8));SUB=INK;}
+    var FP=fontPair(),UF=FP.u,KF=FP.k,KQ='"JNK050","Jameel-Noori.N","JN",serif',AF='"Amiri Quran","Noto Naskh Arabic",serif',SF='Georgia,"Times New Roman",serif';
     function t(s,px,f,col,yy,al,xx){if(TB&&!/^bold/.test(f))f='bold '+f;x.font=f.replace('PX',px+'px');x.fillStyle=col;x.textAlign=al||'center';x.direction=/[؀-ۿ]/.test(s)?'rtl':'ltr';x.fillText(s,xx===undefined?W/2:xx,yy);}
     function fit(s,px,f,mw){if(TB&&!/^bold/.test(f))f='bold '+f;x.font=f.replace('PX',px+'px');while(px>12&&x.measureText(s).width>mw){px-=1;x.font=f.replace('PX',px+'px');}return px;}
     function pill(X,Y,w,h,c1,c2,st){x.save();var g=x.createLinearGradient(0,Y,0,Y+h);g.addColorStop(0,c1);g.addColorStop(1,c2);rr(x,X,Y,w,h,h/2);x.shadowColor='rgba(0,0,0,.25)';x.shadowBlur=8;x.shadowOffsetY=3;x.fillStyle=g;x.fill();x.shadowColor='transparent';if(st){x.lineWidth=3;x.strokeStyle=st;x.stroke();}x.restore();}
-    function mosque(bx,base,s,op){x.save();x.globalAlpha=op;
-      x.fillStyle='#f3eee4';x.fillRect(bx,base-60*s,190*s,60*s);
-      x.fillStyle=G2;x.beginPath();x.arc(bx+95*s,base-60*s,46*s,Math.PI,0);x.fill();x.fillStyle=GD;x.fillRect(bx+93*s,base-120*s,4*s,16*s);x.beginPath();x.arc(bx+95*s,base-124*s,5*s,0,7);x.fill();
-      [[bx+20*s,70],[bx+170*s,70]].forEach(function(q){x.fillStyle=G2;x.beginPath();x.arc(q[0],base-60*s,18*s,Math.PI,0);x.fill();});
-      [[bx-6*s,190],[bx+196*s,190]].forEach(function(q){x.fillStyle='#ece4d3';x.fillRect(q[0]-7*s,base-q[1]*s,14*s,q[1]*s);x.fillStyle=G2;x.beginPath();x.arc(q[0],base-q[1]*s,9*s,Math.PI,0);x.fill();x.fillStyle=GD;x.fillRect(q[0]-1.5*s,base-(q[1]+22)*s,3*s,12*s);x.fillStyle='rgba(255,200,90,.9)';x.fillRect(q[0]-4*s,base-(q[1]-40)*s,8*s,6*s);});
-      x.fillStyle='rgba(255,196,90,.85)';for(var i=0;i<5;i++){x.beginPath();x.arc(bx+(35+i*30)*s,base-28*s,6*s,Math.PI,0);x.lineTo(bx+(41+i*30)*s,base-14*s);x.lineTo(bx+(29+i*30)*s,base-14*s);x.fill();}
-      x.restore();}
-    function palm(px,base,h,op){x.save();x.globalAlpha=op;x.strokeStyle='#5b4a2e';x.lineWidth=7;x.beginPath();x.moveTo(px,base);x.quadraticCurveTo(px+10,base-h/2,px+4,base-h);x.stroke();
-      x.strokeStyle='#2f6b3a';x.lineWidth=5;for(var i=0;i<7;i++){var a=-Math.PI/2+(i-3)*0.5;x.beginPath();x.moveTo(px+4,base-h);x.quadraticCurveTo(px+4+Math.cos(a)*40,base-h+Math.sin(a)*20-10,px+4+Math.cos(a)*70,base-h+Math.sin(a)*35+30);x.stroke();}x.restore();}
+    function card(X,Y,w,h,rad,fill,st,sh){x.save();if(sh){x.shadowColor='rgba(0,0,0,.22)';x.shadowBlur=10;x.shadowOffsetY=4;}rr(x,X,Y,w,h,rad);x.fillStyle=fill;x.fill();x.restore();if(st){x.save();rr(x,X,Y,w,h,rad);x.lineWidth=2.5;x.strokeStyle=st;x.stroke();x.restore();}}
+    function grad(Y,h,c1,c2){var g=x.createLinearGradient(0,Y,0,Y+h);g.addColorStop(0,c1);g.addColorStop(1,c2);return g;}
+    function mosqueS(bx,base,s,col,op){x.save();x.globalAlpha=op;x.fillStyle=col;x.fillRect(bx,base-60*s,190*s,60*s);x.beginPath();x.arc(bx+95*s,base-60*s,46*s,Math.PI,0);x.fill();
+      [20,170].forEach(function(d){x.beginPath();x.arc(bx+d*s,base-60*s,18*s,Math.PI,0);x.fill();});
+      [-6,196].forEach(function(d){x.fillRect(bx+(d-7)*s,base-190*s,14*s,190*s);x.beginPath();x.arc(bx+d*s,base-190*s,9*s,Math.PI,0);x.fill();x.fillRect(bx+(d-1.5)*s,base-212*s,3*s,12*s);});
+      x.fillRect(bx+93*s,base-125*s,4*s,20*s);x.restore();}
+    function mosque(bx,base,s){x.save();x.fillStyle='#f3eee4';x.fillRect(bx,base-60*s,190*s,60*s);x.fillStyle=G2;x.beginPath();x.arc(bx+95*s,base-60*s,46*s,Math.PI,0);x.fill();x.fillStyle=GD;x.fillRect(bx+93*s,base-120*s,4*s,16*s);x.beginPath();x.arc(bx+95*s,base-124*s,5*s,0,7);x.fill();
+      [20,170].forEach(function(d){x.fillStyle=G2;x.beginPath();x.arc(bx+d*s,base-60*s,18*s,Math.PI,0);x.fill();});
+      [[-6,190],[196,190]].forEach(function(q){x.fillStyle='#ece4d3';x.fillRect(bx+(q[0]-7)*s,base-q[1]*s,14*s,q[1]*s);x.fillStyle=G2;x.beginPath();x.arc(bx+q[0]*s,base-q[1]*s,9*s,Math.PI,0);x.fill();x.fillStyle=GD;x.fillRect(bx+(q[0]-1.5)*s,base-(q[1]+22)*s,3*s,12*s);});
+      x.fillStyle='rgba(255,196,90,.85)';for(var i=0;i<5;i++){x.beginPath();x.arc(bx+(35+i*30)*s,base-28*s,6*s,Math.PI,0);x.lineTo(bx+(41+i*30)*s,base-14*s);x.lineTo(bx+(29+i*30)*s,base-14*s);x.fill();}x.restore();}
+    function palm(px,base,h){x.save();x.strokeStyle='#5b4a2e';x.lineWidth=7;x.beginPath();x.moveTo(px,base);x.quadraticCurveTo(px+10,base-h/2,px+4,base-h);x.stroke();x.strokeStyle='#2f6b3a';x.lineWidth=5;
+      for(var i=0;i<7;i++){var a=-Math.PI/2+(i-3)*0.5;x.beginPath();x.moveTo(px+4,base-h);x.quadraticCurveTo(px+4+Math.cos(a)*40,base-h+Math.sin(a)*20-10,px+4+Math.cos(a)*70,base-h+Math.sin(a)*35+30);x.stroke();}x.restore();}
     function lantern(lx,ly,s){x.save();x.strokeStyle=GD;x.lineWidth=2;x.beginPath();x.moveTo(lx,0);x.lineTo(lx,ly);x.stroke();
-      var gl=x.createRadialGradient(lx,ly+70*s,5,lx,ly+70*s,110*s);gl.addColorStop(0,'rgba(255,214,120,.75)');gl.addColorStop(1,'rgba(255,214,120,0)');x.fillStyle=gl;x.fillRect(lx-120*s,ly-40*s,240*s,240*s);
+      var gl=x.createRadialGradient(lx,ly+70*s,5,lx,ly+70*s,110*s);gl.addColorStop(0,'rgba(255,214,120,.7)');gl.addColorStop(1,'rgba(255,214,120,0)');x.fillStyle=gl;x.fillRect(lx-120*s,ly-40*s,240*s,240*s);
       x.fillStyle=GD;x.beginPath();x.moveTo(lx-26*s,ly+22*s);x.lineTo(lx,ly);x.lineTo(lx+26*s,ly+22*s);x.closePath();x.fill();
-      var bg2=x.createLinearGradient(0,ly+22*s,0,ly+118*s);bg2.addColorStop(0,'#fff1c2');bg2.addColorStop(1,'#ffc65a');rr(x,lx-28*s,ly+24*s,56*s,92*s,10*s);x.fillStyle=bg2;x.fill();x.lineWidth=4*s;x.strokeStyle=GD;x.stroke();
+      var b2=x.createLinearGradient(0,ly+22*s,0,ly+118*s);b2.addColorStop(0,'#fff1c2');b2.addColorStop(1,'#ffc65a');rr(x,lx-28*s,ly+24*s,56*s,92*s,10*s);x.fillStyle=b2;x.fill();x.lineWidth=4*s;x.strokeStyle=GD;x.stroke();
       x.beginPath();x.moveTo(lx,ly+24*s);x.lineTo(lx,ly+116*s);x.moveTo(lx-28*s,ly+70*s);x.lineTo(lx+28*s,ly+70*s);x.lineWidth=2*s;x.stroke();
       x.fillStyle=GD;x.beginPath();x.moveTo(lx-22*s,ly+116*s);x.lineTo(lx+22*s,ly+116*s);x.lineTo(lx,ly+142*s);x.closePath();x.fill();x.restore();}
-    function moon(mx,my,R){x.save();var mg=x.createRadialGradient(mx,my,4,mx,my,R*2);mg.addColorStop(0,'rgba(255,236,170,.6)');mg.addColorStop(1,'rgba(255,236,170,0)');x.fillStyle=mg;x.fillRect(mx-R*2,my-R*2,R*4,R*4);
-      x.beginPath();x.arc(mx,my,R,0,7);x.clip();x.fillStyle='#f7d774';x.fillRect(mx-R,my-R,R*2,R*2);x.fillStyle=skyAt(my);x.beginPath();x.arc(mx+R*.42,my-R*.22,R*.9,0,7);x.fill();x.restore();}
-    var SK=[hsl(BGH,70,Math.min(95,BGL-6)),hsl(BGH+15,75,Math.min(97,BGL)),hsl(45,60,Math.min(96,BGL+1))];
-    function skyAt(yy){return yy<200?SK[0]:SK[1];}
-    var ASHC=[['پہلا عشرہ — رحمت',ASH[0][1]],['دوسرا عشرہ — مغفرت',ASH[1][1]],['تیسرا عشرہ — جہنم سے نجات',ASH[2][1]]];
-    var UDE=['Sun','Mon','Tue','Wed','Thu','Fri','Sat'],MN=['Jan','Feb','Mar','Apr','May','Jun','Jul','Aug','Sep','Oct','Nov','Dec'];
-    var cityN=String(c.n).replace(/\s*\(میرا شہر\)\s*/,'')||c.n;
-    function go(dr){var y=0,H=dr;
-      if(dr){var g=x.createLinearGradient(0,0,0,H);g.addColorStop(0,SK[0]);g.addColorStop(.18,SK[1]);g.addColorStop(1,SK[2]);x.fillStyle=g;x.fillRect(0,0,W,H);
-        /* بائیں مسجد و کھجور، دائیں چاند و لالٹین */
-        palm(14,330,170,.9);mosque(34,330,.9,1);
-        moon(860,70,42);lantern(990,40,1.05);
-        /* محراب */
-        x.save();x.beginPath();x.moveTo(270,360);x.lineTo(270,170);x.quadraticCurveTo(270,60,W/2,28);x.quadraticCurveTo(W-270,60,W-270,170);x.lineTo(W-270,360);x.closePath();
-        x.shadowColor='rgba(0,0,0,.18)';x.shadowBlur=14;x.fillStyle='rgba(255,252,244,.96)';x.fill();x.shadowColor='transparent';x.lineWidth=5;x.strokeStyle=GD;x.stroke();x.restore();}
-      if(dr){t('رمضان المبارک',fit('رمضان المبارک',80,'bold PX '+KF,500),'bold PX '+KF,G,150);
-        t('— رمضان کیلنڈر —',fit('— رمضان کیلنڈر —',40,'bold PX '+UF,420),'bold PX '+UF,GD,203);
-        pill(330,222,420,60,G2,G,GDL);t(r.s.getFullYear()+' / '+r.hy+'ھ',36,'bold PX '+UF,'#fff',263);}
-      y=372;
+    function crescent(mx,my,R,col){x.save();x.beginPath();x.arc(mx,my,R,0,Math.PI*2);x.clip();x.beginPath();x.arc(mx,my,R,0,Math.PI*2);x.arc(mx+R*.42,my-R*.22,R*.88,0,Math.PI*2,true);x.fillStyle=col;x.fill('evenodd');x.restore();}
+    var ASHC=[['پہلا عشرہ','رحمت',ASH[0][1]],['دوسرا عشرہ','مغفرت',ASH[1][1]],['تیسرا عشرہ','جہنم سے نجات',ASH[2][1]]];
+    var cityN=String(c.n).replace(/\s*\(میرا شہر\)\s*/,'')||c.n,YR=r.s.getFullYear()+' / '+r.hy+'ھ',TT='رمضان المبارک';
+    function sehri(q){return hm(q.f).replace(/ [AP]M/,'');}function iftar(q){return hm(q.m).replace(/ [AP]M/,'');}function dstr(q){return q.d.getDate()+' '+UM[q.d.getMonth()];}
+
+    /* ── سرِ ورق ── */
+    function head(dr){
+      var h=bi.h;
+      if(h===0){if(dr){mosque(34,330,.9);palm(14,330,170);crescent(860,70,42,'#f7d774');lantern(990,40,1.05);
+          x.save();x.beginPath();x.moveTo(270,360);x.lineTo(270,170);x.quadraticCurveTo(270,60,W/2,28);x.quadraticCurveTo(W-270,60,W-270,170);x.lineTo(W-270,360);x.closePath();x.shadowColor='rgba(0,0,0,.18)';x.shadowBlur=14;x.fillStyle=DK?'rgba(255,255,255,.08)':'rgba(255,252,244,.96)';x.fill();x.shadowColor='transparent';x.lineWidth=5;x.strokeStyle=GD;x.stroke();x.restore();
+          t(TT,fit(TT,80,'bold PX '+KF,480),'bold PX '+KF,DK?GDL:G,150);t('— رمضان کیلنڈر —',fit('— رمضان کیلنڈر —',40,'bold PX '+UF,420),'bold PX '+UF,GD,203);pill(330,222,420,60,G2,G,GDL);t(YR,36,'bold PX '+UF,'#fff',263);}
+        return 372;}
+      if(h===1){if(dr){x.save();x.fillStyle=grad(0,440,'#0a1230','#22356b');x.fillRect(0,0,W,440);x.fillStyle='rgba(255,255,255,.85)';for(var i=0;i<70;i++){var sx=(i*197)%W,sy=(i*83)%330;x.beginPath();x.arc(sx,sy,1+(i%3),0,7);x.fill();}x.restore();
+          var mg=x.createRadialGradient(W/2,120,10,W/2,120,180);mg.addColorStop(0,'rgba(255,230,150,.45)');mg.addColorStop(1,'rgba(255,230,150,0)');x.fillStyle=mg;x.fillRect(W/2-200,0,400,320);crescent(W/2,118,70,'#f7d774');
+          mosqueS(60,440,1.1,'#050a1c',1);mosqueS(780,440,1.1,'#050a1c',1);mosqueS(420,440,1.25,'#081232',1);
+          t(TT,fit(TT,84,'bold PX '+KF,700),'bold PX '+KF,'#f6dc8c',268);t('رمضان کیلنڈر · '+YR,fit('رمضان کیلنڈر · '+YR,34,'bold PX '+UF,700),'bold PX '+UF,'#fff',322);}
+        return 500;}
+      if(h===2){if(dr){x.save();x.beginPath();x.moveTo(0,0);x.lineTo(W,0);x.lineTo(W,300);for(var k=0;k<=18;k++){var xx2=W-k*W/18;x.quadraticCurveTo(xx2-W/36,k%2?330:300,xx2-W/18,300);}x.closePath();x.fillStyle=grad(0,330,G2,G);x.fill();x.lineWidth=4;x.strokeStyle=GD;x.stroke();x.restore();
+          x.save();x.globalAlpha=.12;x.fillStyle='#fff';for(var yy=30;yy<290;yy+=70)for(var xx=40;xx<W;xx+=90){star(x,xx+(yy%140?45:0),yy,16,8);x.fill();}x.restore();
+          [150,300,W-300,W-150].forEach(function(lx,i){lantern(lx,20+(i%2?40:0),.75);});
+          t(TT,fit(TT,86,'bold PX '+KF,560),'bold PX '+KF,'#fff',150);t('— رمضان کیلنڈر —',34,'bold PX '+UF,GDL,205);t(YR,34,'bold PX '+UF,'#fff',258);}
+        return 400;}
+      if(h===3){if(dr){var fx=70,fy=40,fw=W-140,fh=270;x.save();card(fx,fy,fw,fh,30,DK?'rgba(255,255,255,.06)':'rgba(255,255,255,.75)',null,1);
+          x.lineWidth=5;x.strokeStyle=GD;rr(x,fx,fy,fw,fh,30);x.stroke();x.lineWidth=2;rr(x,fx+14,fy+14,fw-28,fh-28,22);x.stroke();x.fillStyle=GD;[[fx,fy],[fx+fw,fy],[fx,fy+fh],[fx+fw,fy+fh]].forEach(function(q){star(x,q[0],q[1],30,8);x.fill();});
+          [[fx+40,fy+fh/2],[fx+fw-40,fy+fh/2]].forEach(function(q){x.beginPath();x.moveTo(q[0],q[1]-80);x.lineTo(q[0],q[1]+80);x.stroke();star(x,q[0],q[1],14,8);x.fill();});x.restore();
+          t(TT,fit(TT,84,'bold PX '+KF,640),'bold PX '+KF,DK?GDL:G,150);t('— رمضان کیلنڈر —',34,'bold PX '+UF,GD,205);pill(W/2-200,228,400,56,G2,G,GDL);t(YR,32,'bold PX '+UF,'#fff',267);}
+        return 360;}
+      if(dr){x.save();x.fillStyle=grad(0,420,G2,G);x.beginPath();x.moveTo(170,420);x.lineTo(170,250);x.arc(W/2,250,W/2-170,Math.PI,0);x.lineTo(W-170,420);x.closePath();x.fill();x.lineWidth=5;x.strokeStyle=GD;x.stroke();
+          [[80],[W-80]].forEach(function(q){x.fillStyle=grad(60,360,G2,G);x.fillRect(q[0]-24,90,48,330);x.strokeStyle=GD;x.lineWidth=3;x.strokeRect(q[0]-24,90,48,330);x.beginPath();x.moveTo(q[0]-30,90);x.lineTo(q[0],30);x.lineTo(q[0]+30,90);x.closePath();x.fillStyle=GD;x.fill();for(var b=140;b<400;b+=70){x.fillStyle=GDL;x.fillRect(q[0]-26,b,52,8);}});
+          crescent(W/2,48,26,GD);x.restore();
+          t(TT,fit(TT,82,'bold PX '+KF,560),'bold PX '+KF,'#fff',230);t('— رمضان کیلنڈر —',34,'bold PX '+UF,GDL,285);t(YR,34,'bold PX '+UF,'#fff',340);}
+      return 470;}
+
+    /* ── جدول ── */
+    function table(y,dr){var tb=bi.t,M2=40,GP=14,CW=(W-2*M2-2*GP)/3;
+      function colHead(X,Y,w,a,hh){x.save();rr(x,X,Y,w,hh,18);x.fillStyle=grad(Y,hh,G2,G);x.fill();x.restore();var an=ASHC[a];t(an[0],fit(an[0],30,'bold PX '+KF,w-24),'bold PX '+KF,'#fff',Y+40,'center',X+w/2);t(an[1],fit(an[1],21,'PX '+UF,w-24),'PX '+UF,GDL,Y+70,'center',X+w/2);t(an[2],fit(an[2],19,'PX '+AF,w-20),'PX '+AF,'#fff',Y+hh-14,'center',X+w/2);}
+      if(tb===0||tb===1||tb===4){var HH=118,SH=tb===0?40:34,RH=tb===0?58:62,tabH=HH+SH+10*RH+14;
+        for(var a=0;a<3;a++){var seg=L.slice(a*10,a*10+10),X=W-M2-(a+1)*CW-a*GP,c1=X+CW-30,c2=X+CW-118,c3=X+122,c4=X+46;if(tb===4){c3=X+136;c4=X+66;}if(!dr)continue;
+          if(tb===0){card(X,y,CW,tabH,20,PN,null,1);x.save();rr(x,X,y,CW,tabH,20);x.clip();x.fillStyle=grad(y,HH,G2,G);x.fillRect(X,y,CW,HH);x.restore();var an=ASHC[a];t(an[0],fit(an[0],30,'bold PX '+KF,CW-24),'bold PX '+KF,'#fff',y+40,'center',X+CW/2);t(an[1],21,'PX '+UF,GDL,y+70,'center',X+CW/2);t(an[2],fit(an[2],19,'PX '+AF,CW-20),'PX '+AF,'#fff',y+104,'center',X+CW/2);}
+          else colHead(X,y,CW,a,HH);
+          var hy=y+HH+(tb===0?0:4);if(tb===0){x.fillStyle=RF;x.fillRect(X,hy,CW,SH);}
+          [['روزہ',c1],['تاریخ',c2],['سحری',c3],['افطار',c4]].forEach(function(h2){t(h2[0],19,'bold PX '+UF,tb===0?G:(DK?GDL:G),hy+SH*0.7,'center',h2[1]);});
+          var yy=hy+SH;
+          seg.forEach(function(q,i){
+            if(tb===0){x.fillStyle=q.fr?RF:(i%2?R1:R0);x.fillRect(X,yy,CW,RH);}
+            else if(tb===1){card(X+4,yy+4,CW-8,RH-8,14,q.fr?RF:(i%2?R1:R0),q.fr?GD:null,1);}
+            else{card(X+20,yy+8,CW-24,RH-16,(RH-16)/2,q.fr?RF:R0,GD,0);}
+            var cc=tb===4?X+30:c1;x.save();x.beginPath();x.arc(tb===4?X+CW-26:c1,yy+RH/2,tb===4?22:17,0,7);if(tb===4){x.fillStyle=grad(yy,RH,G2,G);x.fill();}x.strokeStyle=GD;x.lineWidth=2;x.stroke();x.restore();
+            t(String(q.n),19,'bold PX Arial',tb===4?'#fff':(DK?GDL:G),yy+RH/2+7,'center',tb===4?X+CW-26:c1);
+            t(dstr(q),20,(q.fr?'bold ':'')+'PX '+UF,q.fr?(DK?GDL:G):INK,yy+RH/2-3,'center',c2);t(UD[q.d.getDay()],17,(q.fr?'bold ':'')+'PX '+UF,q.fr?(DK?GDL:G):SUB,yy+RH/2+19,'center',c2);
+            t(sehri(q),23,'bold PX Arial',INK,yy+RH/2+8,'center',c3);t(iftar(q),23,'bold PX Arial',INK,yy+RH/2+8,'center',c4);yy+=RH;});
+          if(tb===0){x.save();rr(x,X,y,CW,tabH,20);x.lineWidth=3.5;x.strokeStyle=GD;x.stroke();x.restore();}}
+        return y+tabH;}
+      if(tb===2){var TW2=(W-2*M2-4*12)/5,TH=132,yy2=y;
+        for(var a2=0;a2<3;a2++){var seg2=L.slice(a2*10,a2*10+10);if(dr){pill(M2,yy2,W-2*M2,50,G2,G,GD);var s2=ASHC[a2][0]+' — '+ASHC[a2][1]+'   ·   '+ASHC[a2][2];t(s2,fit(s2,26,'bold PX '+UF,W-2*M2-40),'bold PX '+UF,'#fff',yy2+35);}
+          yy2+=62;seg2.forEach(function(q,i){var col=i%5,row=Math.floor(i/5),X=W-M2-(col+1)*TW2-col*12,Y=yy2+row*(TH+12);if(!dr)return;
+            card(X,Y,TW2,TH,18,q.fr?RF:R0,q.fr?GD:'rgba(0,0,0,.08)',1);x.save();x.beginPath();x.arc(X+TW2-24,Y+24,17,0,7);x.fillStyle=grad(Y,40,G2,G);x.fill();x.restore();t(String(q.n),18,'bold PX Arial','#fff',Y+31,'center',X+TW2-24);
+            t(dstr(q),19,'bold PX '+UF,INK,Y+30,'center',X+TW2/2-14);t(UD[q.d.getDay()],16,'PX '+UF,q.fr?(DK?GDL:G):SUB,Y+54,'center',X+TW2/2);
+            x.save();x.strokeStyle='rgba(200,150,44,.5)';x.beginPath();x.moveTo(X+12,Y+66);x.lineTo(X+TW2-12,Y+66);x.stroke();x.restore();
+            t('سحری',15,'PX '+UF,SUB,Y+92,'center',X+TW2*0.74);t('افطار',15,'PX '+UF,SUB,Y+92,'center',X+TW2*0.26);
+            t(sehri(q),21,'bold PX Arial',INK,Y+120,'center',X+TW2*0.74);t(iftar(q),21,'bold PX Arial',INK,Y+120,'center',X+TW2*0.26);});
+          yy2+=2*(TH+12)+10;}
+        return yy2;}
+      /* دو حصے: 15 | 15 */
+      var HW=(W-2*M2-GP)/2,RH3=50,top=y;
+      for(var hf=0;hf<2;hf++){var X3=W-M2-(hf+1)*HW-hf*GP,seg3=L.slice(hf*15,hf*15+15),k1=X3+HW-36,k2=X3+HW-160,k3=X3+150,k4=X3+56;
+        if(dr){card(X3,top,HW,70+15*RH3+12,20,PN,GD,1);x.save();rr(x,X3,top,HW,70,20);x.clip();x.fillStyle=grad(top,70,G2,G);x.fillRect(X3,top,HW,70);x.restore();
+          [['روزہ',k1],['تاریخ / دن',k2],['سحری',k3],['افطار',k4]].forEach(function(h2){t(h2[0],22,'bold PX '+UF,'#fff',top+45,'center',h2[1]);});}
+        var yy3=top+70;seg3.forEach(function(q,i){if(dr){var ai=Math.floor((q.n-1)/10);x.fillStyle=q.fr?RF:(i%2?R1:R0);x.fillRect(X3+3,yy3,HW-6,RH3);
+            x.fillStyle=[G2,GD,'#b45309'][ai];x.fillRect(X3+HW-8,yy3+4,5,RH3-8);
+            x.save();x.beginPath();x.arc(k1,yy3+RH3/2,17,0,7);x.strokeStyle=[G2,GD,'#b45309'][ai];x.lineWidth=2.5;x.stroke();x.restore();t(String(q.n),18,'bold PX Arial',DK?GDL:G,yy3+RH3/2+7,'center',k1);
+            t(dstr(q)+' · '+UD[q.d.getDay()],fit(dstr(q)+' · '+UD[q.d.getDay()],19,'PX '+UF,150),(q.fr?'bold ':'')+'PX '+UF,q.fr?(DK?GDL:G):INK,yy3+RH3/2+7,'center',k2);
+            t(sehri(q),22,'bold PX Arial',INK,yy3+RH3/2+8,'center',k3);t(iftar(q),22,'bold PX Arial',INK,yy3+RH3/2+8,'center',k4);}yy3+=RH3;});}
+      if(dr){var lg='عشرے کی پہچان:',lx=W/2+260;t(lg,20,'bold PX '+UF,SUB,top+70+15*RH3+52,'right',lx);[[G2,'رحمت'],[GD,'مغفرت'],['#b45309','نجات']].forEach(function(z,i){var px=lx-170-i*150;x.fillStyle=z[0];x.fillRect(px,top+70+15*RH3+36,22,18);t(z[1],20,'PX '+UF,SUB,top+70+15*RH3+52,'right',px-8);});}
+      return top+70+15*RH3+70;}
+
+    function go(dr){var H=dr;
+      if(dr){var g=x.createLinearGradient(0,0,0,H);g.addColorStop(0,SK[0]);g.addColorStop(.18,SK[1]);g.addColorStop(1,SK[2]);x.fillStyle=g;x.fillRect(0,0,W,H);}
+      var y=head(dr);
       var p1='📍 '+cityN+'   ·   پہلا روزہ: '+r.s.getDate()+' '+UM[r.s.getMonth()]+' '+r.s.getFullYear()+' ('+UD[r.s.getDay()]+')';
-      if(dr){pill(110,y-44,W-220,64,'#e9f5df','#cfe8bd',GD);t(p1,fit(p1,30,'bold PX '+UF,W-300),'bold PX '+UF,G,y);
-        x.save();x.fillStyle=GD;[150,W-150].forEach(function(sx){star(x,sx,y-12,16,8);x.fill();});x.restore();}
-      y+=58;x.font='30px '+AF;var al=wrap(x,AY,W-160);al.forEach(function(s){if(dr)t(s,30,'PX '+AF,G,y);y+=46;});
+      if(dr){pill(110,y-44,W-220,64,DK?'rgba(255,255,255,.12)':'#f3f7ee',DK?'rgba(255,255,255,.06)':'#e3eed8',GD);t(p1,fit(p1,30,'bold PX '+UF,W-300),'bold PX '+UF,DK?GDL:G,y);x.save();x.fillStyle=GD;[150,W-150].forEach(function(sx){star(x,sx,y-12,16,8);x.fill();});x.restore();}
+      y+=58;x.font='30px '+AF;wrap(x,AY,W-160).forEach(function(s){if(dr)t(s,30,'PX '+AF,DK?GDL:G,y);y+=46;});
       x.font='22px '+UF;wrap(x,'«'+AYU+'» (البقرہ: 183)',W-160).forEach(function(s){if(dr)t(s,22,'PX '+UF,INK,y);y+=36;});
-      /* جدول — HFZ#079 (مالک کا حکم): تین عشرے برابر کالموں میں ساتھ ساتھ (دائیں پہلا)، ہر کالم: نمبر، تاریخ + نیچے دن، سحری، افطار */
-      y+=14;var M2=40,GP=14,CW=(W-2*M2-2*GP)/3,HH=118,SH=40,RH=58,top=y,tabH=HH+SH+10*RH+12;
-      for(var a=0;a<3;a++){var seg=L.slice(a*10,a*10+10),X=W-M2-(a+1)*CW-a*GP,c1=X+CW-30,c2=X+CW-118,c3=X+122,c4=X+46;
-        if(!dr)continue;
-        x.save();x.shadowColor='rgba(0,0,0,.2)';x.shadowBlur=10;x.shadowOffsetY=4;rr(x,X,top,CW,tabH,20);x.fillStyle='#fffaf0';x.fill();x.restore();
-        x.save();rr(x,X,top,CW,tabH,20);x.clip();var hg=x.createLinearGradient(0,top,0,top+HH);hg.addColorStop(0,G2);hg.addColorStop(1,G);x.fillStyle=hg;x.fillRect(X,top,CW,HH);
-        var an=ASHC[a][0].split(' — ');t(an[0],fit(an[0],30,'bold PX '+KF,CW-24),'bold PX '+KF,'#fff',top+42,'center',X+CW/2);t(an[1],fit(an[1],22,'PX '+UF,CW-24),'PX '+UF,GDL,top+72,'center',X+CW/2);
-        t(ASHC[a][1],fit(ASHC[a][1],19,'PX '+AF,CW-20),'PX '+AF,'#fff',top+104,'center',X+CW/2);
-        x.fillStyle='#d9efc9';x.fillRect(X,top+HH,CW,SH);
-        [['روزہ',c1],['تاریخ',c2],['سحری',c3],['افطار',c4]].forEach(function(h2){t(h2[0],19,'bold PX '+UF,G,top+HH+27,'center',h2[1]);});
-        var yy=top+HH+SH;
-        seg.forEach(function(q,i){x.fillStyle=q.fr?'#e3f3d6':(i%2?'#f7e9c9':'#fffaf0');x.fillRect(X,yy,CW,RH);
-          x.strokeStyle=GD;x.lineWidth=2;x.beginPath();x.arc(c1,yy+RH/2,17,0,7);x.stroke();t(String(q.n),19,'bold PX Arial',G,yy+RH/2+7,'center',c1);
-          t(q.d.getDate()+' '+UM[q.d.getMonth()],20,(q.fr?'bold ':'')+'PX '+UF,q.fr?G:INK,yy+25,'center',c2);
-          t(UD[q.d.getDay()],17,(q.fr?'bold ':'')+'PX '+UF,q.fr?G:'#6b5a3a',yy+48,'center',c2);
-          t(hm(q.f).replace(/ [AP]M/,''),23,'bold PX Arial',INK,yy+RH/2+8,'center',c3);t(hm(q.m).replace(/ [AP]M/,''),23,'bold PX Arial',INK,yy+RH/2+8,'center',c4);
-          yy+=RH;});
-        x.restore();x.save();rr(x,X,top,CW,tabH,20);x.lineWidth=3.5;x.strokeStyle=GD;x.stroke();x.restore();}
-      y=top+tabH+44;var nt='سحری = صبح صادق، افطار = غروبِ آفتاب ('+cityN+' کے حساب سے) — احتیاطاً سحری 2–3 منٹ پہلے ختم کریں';if(dr)t(nt,fit(nt,21,'PX '+UF,W-120),'PX '+UF,'#6b5a3a',y);
-      y+=50;if(dr)t('🎉 عید الفطر مبارک — '+ustr(D.eid),36,'PX '+KF,G,y);
-      /* دعاؤں کے ڈبے */
-      y+=34;var BW2=455,BH2=200,lx=58,rx=W-58-BW2;
-      [[rx,'سحری کی دعا',DS,'میں نے رمضان کے کل کے روزے کی نیت کی'],[lx,'افطاری کی دعا',DI,'اے اللہ! میں نے تیرے لیے روزہ رکھا، تجھ پر ایمان لایا، تجھ پر بھروسہ کیا اور تیرے رزق سے افطار کیا']].forEach(function(b){
-        if(!dr)return;var X=b[0];x.save();x.shadowColor='rgba(0,0,0,.18)';x.shadowBlur=10;x.shadowOffsetY=3;rr(x,X,y+22,BW2,BH2,24);x.fillStyle='#fffaf0';x.fill();x.restore();
-        x.save();rr(x,X,y+22,BW2,BH2,24);x.lineWidth=3;x.strokeStyle=GD;x.stroke();x.restore();
-        pill(X+BW2/2-120,y,240,50,G2,G,GDL);t(b[1],28,'bold PX '+UF,'#fff',y+35,'center',X+BW2/2);
-        x.font='26px '+AF;var dl=wrap(x,b[2],BW2-40),yy2=y+96;dl.forEach(function(s){t(s,26,'bold PX '+AF,G,yy2,'center',X+BW2/2);yy2+=40;});
+      y=table(y+12,dr);
+      y+=44;var nt='سحری = صبح صادق، افطار = غروبِ آفتاب ('+cityN+' کے حساب سے) — احتیاطاً سحری 2–3 منٹ پہلے ختم کریں';if(dr)t(nt,fit(nt,21,'PX '+UF,W-120),'PX '+UF,SUB,y);
+      y+=50;if(dr)t('🎉 عید الفطر مبارک — '+ustr(D.eid),36,'PX '+KF,DK?GDL:G,y);
+      y+=34;var BW2=455,BH2=200;
+      [[W-58-BW2,'سحری کی دعا',DS,'میں نے رمضان کے کل کے روزے کی نیت کی'],[58,'افطاری کی دعا',DI,'اے اللہ! میں نے تیرے لیے روزہ رکھا، تجھ پر ایمان لایا، تجھ پر بھروسہ کیا اور تیرے رزق سے افطار کیا']].forEach(function(b){
+        if(!dr)return;var X=b[0];card(X,y+22,BW2,BH2,24,PN,GD,1);pill(X+BW2/2-120,y,240,50,G2,G,GDL);t(b[1],28,'bold PX '+UF,'#fff',y+35,'center',X+BW2/2);
+        x.font='26px '+AF;var yy2=y+96;wrap(x,b[2],BW2-40).forEach(function(s){t(s,26,'bold PX '+AF,DK?GDL:G,yy2,'center',X+BW2/2);yy2+=40;});
         x.font='19px '+UF;wrap(x,b[3],BW2-40).forEach(function(s){t(s,19,'PX '+UF,INK,yy2,'center',X+BW2/2);yy2+=30;});});
       y+=BH2+54;
-      /* ربن */
       var RY=y,RX1=70,RX2=W-70,RHh=112;
       if(dr){x.save();x.fillStyle='#9a3412';[[RX1-14,1],[RX2+14,-1]].forEach(function(q){var ex=q[0],dd=q[1];x.beginPath();x.moveTo(ex+dd*40,RY+20);x.lineTo(ex-dd*30,RY+20);x.lineTo(ex-dd*6,RY+20+(RHh-20)/2);x.lineTo(ex-dd*30,RY+RHh+12);x.lineTo(ex+dd*40,RY+RHh+12);x.closePath();x.fill();});
         var rg=x.createLinearGradient(0,RY,0,RY+RHh);rg.addColorStop(0,'#fb923c');rg.addColorStop(1,'#ea580c');x.shadowColor='rgba(0,0,0,.3)';x.shadowBlur=10;x.shadowOffsetY=4;rr(x,RX1,RY,RX2-RX1,RHh,14);x.fillStyle=rg;x.fill();x.shadowColor='transparent';
@@ -2570,24 +2633,22 @@ body #welcomeOverlay #wlcVerTag2{display:inline-block;margin:3px 0 0!important;f
         var RCX=(RX1+130+RX2-20)/2,RW=RX2-RX1-170,R1='🎨 اپنی مرضی کا رمضان کیلنڈر خود بنائیں!',R2='Hifz Pro ڈاؤن لوڈ کریں — ان گنت ڈیزائن اور رنگوں میں کیلنڈر بنا کر عزیزوں، دوستوں اور بھائیوں کو بھیجیں';
         t(R1,fit(R1,34,'bold PX '+KQ,RW),'bold PX '+KQ,'#fff',RY+48,'center',RCX);t(R2,fit(R2,22,'bold PX '+UF,RW),'bold PX '+UF,'#fff7ed',RY+88,'center',RCX);}
       y=RY+RHh+40;
-      /* قراء و علماء */
       var QL='🎙️ قراء کرام: شیخ عبدالرحمٰن السدیس، مشاری راشد العفاسی، عبدالباسط عبدالصمد، محمود خلیل الحصری، محمد صدیق المنشاوی، ماہر المعیقلی، سعود الشریم اور دیگر',
           TL='📖 اردو ترجمہ: مفتی محمد تقی عثمانی، اعلیٰ حضرت احمد رضا خاں، مولانا محمد جوناگڑھی، سید ابوالاعلیٰ مودودی، مولانا فتح محمد جالندھری، شیخ الہند مولانا محمود الحسن';
       x.font='bold 24px '+UF;var ql=wrap(x,QL,W-180),tl=wrap(x,TL,W-180),NB=26+(ql.length+tl.length)*36+20+70;
-      if(dr){x.save();rr(x,60,y,W-120,NB,22);x.fillStyle='rgba(255,250,240,.95)';x.fill();x.lineWidth=2.5;x.strokeStyle=G2;x.stroke();x.restore();}
+      if(dr)card(60,y,W-120,NB,22,PN,G2,0);
       var y3=y+14;ql.forEach(function(s){y3+=36;if(dr)t(s,24,'bold PX '+UF,INK,y3);});y3+=6;tl.forEach(function(s){y3+=36;if(dr)t(s,24,'bold PX '+UF,INK,y3);});
       y3+=22;var CT='⏱️ رمضان المبارک میں سحری و افطار کا لائیو کاؤنٹ ڈاؤن ٹائمر دیکھنے کے لیے Hifz Pro ڈاؤن لوڈ کریں';
-      if(dr){pill(84,y3,W-168,50,'#e9f5df','#cfe8bd',G2);t(CT,fit(CT,23,'bold PX '+UF,W-220),'bold PX '+UF,G,y3+34);}
+      if(dr){pill(84,y3,W-168,50,DK?'rgba(255,255,255,.12)':'#f3f7ee',DK?'rgba(255,255,255,.06)':'#e3eed8',G2);t(CT,fit(CT,23,'bold PX '+UF,W-220),'bold PX '+UF,DK?GDL:G,y3+34);}
       y=y+NB+30;
-      /* سبز پٹی — Hifz Pro */
       var FY=y,FH=320;
       if(dr){x.save();x.beginPath();x.moveTo(0,FY+30);x.quadraticCurveTo(W/4,FY-10,W/2,FY+20);x.quadraticCurveTo(3*W/4,FY+50,W,FY+10);x.lineTo(W,FY+FH+60);x.lineTo(0,FY+FH+60);x.closePath();
-        var fg=x.createLinearGradient(0,FY,0,FY+FH);fg.addColorStop(0,G2);fg.addColorStop(1,G);x.fillStyle=fg;x.fill();x.lineWidth=6;x.strokeStyle=GDL;x.stroke();x.restore();
+        x.fillStyle=grad(FY,FH,G2,G);x.fill();x.lineWidth=6;x.strokeStyle=GDL;x.stroke();x.restore();
         if(IM&&IM.logo){x.save();rr(x,46,FY+70,150,150,30);x.clip();x.drawImage(IM.logo,46,FY+70,150,150);x.restore();x.save();rr(x,46,FY+70,150,150,30);x.lineWidth=4;x.strokeStyle=GDL;x.stroke();x.restore();}
         t('Hifz Pro',68,'bold PX '+SF,GDL,FY+118,'center',520);
-        var tg='PBT CodeLabs کی پیشکش — حفظ و تلاوت کی مکمل ایپ';pill(222,FY+136,560,52,'#fff6d8','#f3dc9b',GD);t(tg,fit(tg,25,'bold PX '+UF,530),'bold PX '+UF,G,FY+171,'center',502);
+        var tg='PBT CodeLabs کی پیشکش — حفظ و تلاوت کی مکمل ایپ';pill(222,FY+136,560,52,'#fff6d8','#f3dc9b',GD);t(tg,fit(tg,25,'bold PX '+UF,530),'bold PX '+UF,'#14532d',FY+171,'center',502);
         var CH=['قرآن حفظ','تلاوت سنیں','اردو ترجمہ','منزل','رمضان کیلنڈر'],cx2=1040;x.font='bold 20px '+UF;
-        CH.forEach(function(ch){var w=x.measureText(ch).width+62;cx2-=w;pill(cx2,FY+252,w-8,40,'#ffffff','#eef7e8',null);x.save();x.fillStyle='#16a34a';x.beginPath();x.arc(cx2+w-30,FY+272,11,0,7);x.fill();x.strokeStyle='#fff';x.lineWidth=3;x.beginPath();x.moveTo(cx2+w-35,FY+272);x.lineTo(cx2+w-31,FY+276);x.lineTo(cx2+w-25,FY+267);x.stroke();x.restore();t(ch,20,'bold PX '+UF,G,FY+279,'center',cx2+(w-44)/2+0*(FY));});
+        CH.forEach(function(ch){var w=x.measureText(ch).width+62;cx2-=w;pill(cx2,FY+252,w-8,40,'#ffffff','#eef7e8',null);x.save();x.fillStyle='#16a34a';x.beginPath();x.arc(cx2+w-30,FY+272,11,0,7);x.fill();x.strokeStyle='#fff';x.lineWidth=3;x.beginPath();x.moveTo(cx2+w-35,FY+272);x.lineTo(cx2+w-31,FY+276);x.lineTo(cx2+w-25,FY+267);x.stroke();x.restore();t(ch,20,'bold PX '+UF,'#14532d',FY+279,'center',cx2+(w-44)/2);});
         var gx=W-40-250,gy=FY+76;x.save();rr(x,gx,gy,250,76,14);x.fillStyle='#000';x.fill();x.lineWidth=2;x.strokeStyle='#a6a6a6';x.stroke();x.restore();
         playIcon(x,gx+14,gy+15,46);t('GET IT ON',14,'bold PX Arial','#fff',gy+30,'left',gx+70);t('Google Play',28,'PX Arial','#fff',gy+60,'left',gx+70);
         t('یہ لکھ کر سرچ کریں:',20,'PX '+UF,'#e8f5e9',gy+108,'center',gx+125);x.save();rr(x,gx,gy+118,250,44,10);x.fillStyle='#fff';x.fill();x.restore();t('🔍 Hifz Pro',25,'bold PX Arial','#111',gy+148,'center',gx+125);}
@@ -2631,7 +2692,7 @@ body #welcomeOverlay #wlcVerTag2{display:inline-block;margin:3px 0 0!important;f
     else if(fr===5){x.setLineDash([26,14]);bx(24,BW||4);x.setLineDash([]);}
     else if(fr===6){bx(24,BW||2);}
     x.restore();
-    var FN=pfont(),NQ='"JNN063","Jameel-Noori.N","JN",serif',KQ='"JNK050","Jameel-Noori.N","JN",serif',UF2=FN==='k'?KQ:NQ,KF2=FN==='n'?NQ:KQ,AF2='"Amiri Quran","Noto Naskh Arabic",serif',y=fr===3?150:110;
+    var FN=pfont(),FP2=fontPair(),NQ=JNN,KQ=JNK,UF2=FP2.u,KF2=FP2.k,AF2='"Amiri Quran","Noto Naskh Arabic",serif',y=fr===3?150:110;
     /* اوپر: آیت، عنوان */
     x.font='38px '+AF2;wrap(x,AY,W-200).forEach(function(s){t(s,38,'PX '+AF2,gd,y);y+=58;});
     x.font='25px '+UF2;wrap(x,'«'+AYU+'» (البقرہ: 183)',W-180).forEach(function(s){t(s,25,'PX '+UF2,sb,y);y+=42;});
@@ -2726,7 +2787,7 @@ body #welcomeOverlay #wlcVerTag2{display:inline-block;margin:3px 0 0!important;f
     off[5]=len;add('5 0 obj<</Length '+cont.length+'>>stream\n'+cont+'\nendstream endobj\n');
     var xr=len,s='xref\n0 6\n0000000000 65535 f \n';for(var i=1;i<=5;i++)s+=('0000000000'+off[i]).slice(-10)+' 00000 n \n';
     add(s+'trailer<</Size 6/Root 1 0 R>>\nstartxref\n'+xr+'\n%%EOF');return new Blob(parts,{type:'application/pdf'});}
-  function fontsReady(){try{return Promise.all(['40px "Jameel-Noori.N"','40px "JNK050"','40px "JNN063"','40px "Amiri Quran"'].map(function(f){return document.fonts.load(f).catch(function(){});})).then(function(){return document.fonts.ready;});}catch(e){return Promise.resolve();}}
+  function fontsReady(){try{return Promise.all(['40px "Jameel-Noori.N"','40px "JNK050"','40px "JNN063"','40px "Noto Naskh Arabic"','40px "Noto Nastaliq Urdu"','40px "Amiri Quran"'].map(function(f){return document.fonts.load(f).catch(function(){});})).then(function(){return document.fonts.ready;});}catch(e){return Promise.resolve();}}
   function toast(m){var t=document.createElement('div');t.textContent=m;t.style.cssText='position:fixed;left:50%;top:78px;transform:translateX(-50%);z-index:2147482200;background:#0b3d2e;color:#fde68a;border:1.5px solid #d4af37;border-radius:14px;padding:6px 16px;font:17px "Jameel-Noori.N",serif;direction:rtl';document.body.appendChild(t);setTimeout(function(){t.remove();},2600);}
   function share(mode){toast(mode==='pdf'?'⏳ PDF بن رہی ہے…':'⏳ پوسٹر بن رہا ہے…');
     fontsReady().then(function(){return img(mode==='pdf'?'jpg':'png');}).then(function(o){var D=rows(),base='Ramadan-Calendar-'+D.r.s.getFullYear()+((D.c.e&&!/^-?\d/.test(D.c.e))?'-'+D.c.e.replace(/[^A-Za-z0-9]+/g,'-'):''),b=o.b,nm=base+'.png',ty='image/png';
@@ -2741,7 +2802,7 @@ body #welcomeOverlay #wlcVerTag2{display:inline-block;margin:3px 0 0!important;f
     }).catch(function(){toast('پوسٹر نہیں بن سکا — دوبارہ کوشش کریں');});}
   /* HFZ#067: پیش نظارہ سیدھا کینوس پر — ہر سلائیڈ کے ساتھ فوراً (اوپر ٹکا رہتا ہے) */
   var pvBusy=0,pvAgain=0,pvLogo=null;function pv(){if(pvBusy){pvAgain=1;return;}pvBusy=1;
-    var go=function(){requestAnimationFrame(function(){var cvv=document.getElementById('rc62cv'),n=document.getElementById('rc62dn'),D=rows();if(n)n.textContent=String(des()+1);
+    var go=function(){requestAnimationFrame(function(){var cvv=document.getElementById('rc62cv'),n=document.getElementById('rc62dn'),D=rows();if(n)n.textContent=String((tpl()==='b'?bdz():des())+1);
       if(cvv&&D){var pc=poster(D,des(),{logo:pvLogo});if(cvv.width!==pc.width||cvv.height!==pc.height){cvv.width=pc.width;cvv.height=pc.height;}cvv.getContext('2d').drawImage(pc,0,0);}
       setTimeout(function(){pvBusy=0;if(pvAgain){pvAgain=0;pv();}},40);});};
     if(pvLogo)go();else fontsReady().then(logoImg).then(function(lg){pvLogo=lg;go();});}
@@ -3043,7 +3104,7 @@ body #welcomeOverlay #wlcVerTag2{display:inline-block;margin:3px 0 0!important;f
   <div style="display:none" id="splashNetStatus"><span class="net-dot online" id="splashNetDot"></span><span id="splashNetLabel">آن لائن</span></div>
   <div class="status-block" style="margin-top:10px;">
     <span class="ver-pill" id="splashVerPill">Online</span>
-    <span class="ver-code" id="splashVerCode">HFZ#079</span>
+    <span class="ver-code" id="splashVerCode">HFZ#080</span>
   </div>
 </div>
 
@@ -6900,9 +6961,9 @@ function plOnEnded(){
 // ── ورژن کوڈ کا قاعدہ (مالک کی ہدایت): HFZ + تاریخ + مہینہ + دن کے دو حروف + تین ہندسوں کا سیریل ──
 //    مثال: HFZ610TU018 = 6 اکتوبر، منگل (TU)، سیریل 012 — اگلا ورژن 013، پھر 014، 015… (سیریل کبھی دوبارہ شروع نہیں ہوتا)
 //    دن: MO پیر، TU منگل، WE بدھ، TH جمعرات، FR جمعہ، SA ہفتہ، SU اتوار — زِپ کا نام بھی یہی: HFZ610TU018.zip
-const APP_VERSION='HFZ#079';
-const UPDATE_NOTE='🌟 رمضان کیلنڈر کا نیا خاص ڈیزائن (مسجد، چاند، لالٹین، سبز جدول)';
-const APP_VERSION_DISPLAY='HFZ#079';
+const APP_VERSION='HFZ#080';
+const UPDATE_NOTE='🌟 رمضان کیلنڈر: 25 اصل الگ ڈیزائن + لکھائی کی فہرست (نستعلیق، کشیدہ، نسخ…)';
+const APP_VERSION_DISPLAY='HFZ#080';
 
 // ══ ONLINE / OFFLINE INDICATOR + VERSION BADGE ══
 function updateNetStatus(){
@@ -8233,7 +8294,7 @@ if('serviceWorker' in navigator){
 })();
 </script>
 
-<script src="https://pbtcodelabs-pbt.github.io/help/widget.js" data-app="hafiz-musab-app" data-ver="HFZ#079" defer></script> <!-- 🆘 HFZ0511TH042: PBT Help Desk -->
+<script src="https://pbtcodelabs-pbt.github.io/help/widget.js" data-app="hafiz-musab-app" data-ver="HFZ#080" defer></script> <!-- 🆘 HFZ0511TH042: PBT Help Desk -->
 <!-- HFZ0312TH052 (#528): ہوم کا نیا ڈیزائن — چار بٹن ایک قطار، خوش آمدید، شیڈول کی پٹی، اصل گنتی -->
 <style id="hfz528css">
 .hh-home .hh-head{padding-bottom:10px!important}
