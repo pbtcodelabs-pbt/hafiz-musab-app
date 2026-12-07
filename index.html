@@ -2482,7 +2482,7 @@ body #welcomeOverlay #wlcVerTag2{display:inline-block;margin:3px 0 0!important;f
       seg.forEach(function(q,i){if(i%2===0){x.fillStyle=ra;x.fillRect(X+6,yy,CW-12,RH);}
         x.strokeStyle=gd;x.lineWidth=2;x.beginPath();x.arc(c1,yy+RH/2,18,0,7);x.stroke();t(String(q.n),19,'bold PX Arial',gd,yy+RH/2+7,'center',c1);
         t(q.d.getDate()+' '+q.d.toLocaleDateString('en-GB',{month:'short'}),18,'bold PX Arial',tx,yy+25,'center',c2);
-        t(UD[q.d.getDay()],18,(q.fr?'bold ':'')+'PX '+UF2,q.fr?gd:sb,yy+50,'center',c2);
+        t(UD[q.d.getDay()],FN==='k'?18:21,(q.fr?'bold ':'')+'PX '+UF2,q.fr?gd:sb,yy+51,'center',c2);
         var f1=hm(q.f).replace(/ AM| PM/,''),f2=hm(q.m).replace(/ AM| PM/,'');
         t(f1,22,'bold PX Arial',tx,yy+RH/2+8,'center',c3);t(f2,22,'bold PX Arial',tx,yy+RH/2+8,'center',c4);
         yy+=RH;});}
@@ -2493,7 +2493,7 @@ body #welcomeOverlay #wlcVerTag2{display:inline-block;margin:3px 0 0!important;f
     /* نیچے: PBT CodeLabs کی پیشکش — Hifz Pro (Google Play) */
     /* HFZ#063 (مالک کا حکم): پٹی میں قراء کرام اور اردو ترجمے والے علماء کرام کے نام (جو واقعی ایپ میں ہیں) */
     var QL='🎙️ قراء کرام: شیخ عبدالرحمٰن السدیس، مشاری راشد العفاسی، عبدالباسط عبدالصمد، محمود خلیل الحصری، محمد صدیق المنشاوی، ماہر المعیقلی، سعود الشریم اور دیگر',
-        TL='📖 اردو ترجمہ: مولانا فتح محمد جالندھری، مفتی محمد تقی عثمانی، مولانا سید ابوالاعلیٰ مودودی، مولانا محمد جوناگڑھی، مولانا احمد رضا خان';
+        TL='📖 اردو ترجمہ: مفتی محمد تقی عثمانی، اعلیٰ حضرت احمد رضا خاں، مولانا محمد جوناگڑھی، سید ابوالاعلیٰ مودودی، مولانا فتح محمد جالندھری، شیخ الہند مولانا محمود الحسن';
     var NW=W-2*M-60;x.font='22px '+UF2;var ql=wrap(x,QL,NW),tl=wrap(x,TL,NW),BHn=170+(ql.length+tl.length)*36+120;
     var BY=Math.max(y+34,H-50-BHn),BH=H-50-BY;if(BY-y>110)t('🎉 عید الفطر مبارک — '+ustr(D.eid),40,'PX '+KF2,gd,y+(BY-y)/2+18);
     x.save();rr(x,M,BY,W-2*M,BH,26);x.fillStyle=lt?'rgba(255,255,255,.78)':'rgba(0,0,0,.32)';x.fill();x.lineWidth=2.5;x.strokeStyle=gd;x.stroke();x.restore();
