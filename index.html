@@ -2104,7 +2104,7 @@ body #welcomeOverlay #wlcVerTag2{display:inline-block;margin:3px 0 0!important;f
 <div id="hz534" aria-hidden="true"><div class="bx"><div class="veil"></div><div class="glow"></div><div class="lp l"></div><div class="lp r"></div>
 <div class="mid"><div class="rm050"><div class="t" data-rmt="1">🌙 یکم رمضان المبارک 1448ھ</div><div class="d" dir="ltr" data-rmg="1">Mon, 8 Feb 2027</div><div class="cd" data-rmcd="1">—</div><div class="du">اللہ پاک ہمیں رمضان کی رحمتیں، برکتیں اور سعادتیں نصیب فرمائے</div></div>
 <span class="on" id="hz534on" hidden><i></i><span>Online</span></span><div class="st" hidden><b id="hz534tx"><em id="hz534pc"></em></b><div class="pb"><i id="hz534pb"></i></div></div></div>
-<div class="vsm" id="hz534vc">HFZ#072</div></div></div>
+<div class="vsm" id="hz534vc">HFZ#073</div></div></div>
 <script id="hfz050rm">
 /* HFZ0312TH052 (مالک کا حکم): یکم رمضان 1448ھ (ام القریٰ: پیر 8 فروری 2027) تک الٹی گنتی — اسپلیش اور ہوم پر */
 (function(){
@@ -2205,6 +2205,17 @@ body #welcomeOverlay #wlcVerTag2{display:inline-block;margin:3px 0 0!important;f
 #rc62 .sc{padding:0!important;background:var(--b2)!important}
 #rc62 .pvw{position:sticky;top:0;z-index:3;height:48vh;display:flex;align-items:center;justify-content:center;padding:8px;background:linear-gradient(#04261b,#021a12);border-bottom:2px solid var(--gd);box-shadow:0 6px 14px rgba(0,0,0,.35);transition:height .25s}
 #rc62 .pvw.big{height:84vh}
+#rc62 .pvw{flex-direction:column;height:calc(48vh + 64px)!important;padding:6px 8px!important}#rc62 .pvw.big{height:86vh!important}
+#rc62 .pvw .cvw{position:relative;flex:1;min-height:0;width:100%;display:flex;align-items:center;justify-content:center}
+#rc62 .pvw .zm{top:6px;bottom:auto!important}
+#rc62 .sbar{flex:none;display:flex;gap:6px;width:100%;max-width:520px;margin-top:6px}
+#rc62 .sbar button{flex:1;min-width:0;height:48px;border:0;border-radius:14px;display:flex;align-items:center;justify-content:center;gap:5px;color:#fff;font:inherit;font-size:14px;line-height:1.2;cursor:pointer;box-shadow:0 3px 8px rgba(0,0,0,.35);-webkit-tap-highlight-color:transparent}
+#rc62 .sbar button svg{width:24px;height:24px;flex:none}
+#rc62 .sbar .sb-wa{flex:1.7;background:linear-gradient(#2be36f,#1fa855);font-size:15px}#rc62 .sbar .sb-wa svg{width:28px;height:28px}
+#rc62 .sbar .sb-sh{background:linear-gradient(#3b82f6,#1d4ed8)}
+#rc62 .sbar .sb-dl{background:linear-gradient(#475569,#1e293b)}
+#rc62 .sbar .sb-pd{flex:.8;background:linear-gradient(#64748b,#334155)}
+#rc62 .sbar button:active{transform:translateY(1px)}
 #rc62 .pvw canvas{height:100%;width:auto;max-width:100%;object-fit:contain;border-radius:8px;box-shadow:0 4px 14px rgba(0,0,0,.5)}
 #rc62 .pvw .zm{position:absolute;left:8px;bottom:8px;font-size:13px;padding:1px 10px;border-radius:999px;background:rgba(0,0,0,.55);color:#fde68a}
 #rc62 .ctl{padding:10px 10px 40px}
@@ -2358,7 +2369,7 @@ body #welcomeOverlay #wlcVerTag2{display:inline-block;margin:3px 0 0!important;f
     document.body.appendChild(o);
     o.addEventListener('input',function(e){var t=e.target;if(!t.matches||!t.matches('input[type=range][data-k]'))return;var k=t.getAttribute('data-k'),C2=cust();C2[k]=+t.value;ls('hfzRcCust',JSON.stringify(C2));
       if(/H$/.test(k)){var lk=k.replace('H','L'),li=o.querySelector('input[data-k='+lk+']');if(li)li.style.setProperty('--trk','linear-gradient(90deg,#000,hsl('+t.value+',60%,50%),#fff)');}pv();});
-    o.addEventListener('click',function(e){var pz=e.target.closest('#rc62pw');if(pz){pz.classList.toggle('big');var z=pz.querySelector('.zm');if(z)z.textContent=pz.classList.contains('big')?'👆 چھوٹا کریں':'👆 بڑا دیکھیں';return;}});
+    o.addEventListener('click',function(e){var pz=e.target.closest('#rc62pw');if(pz&&!e.target.closest('[data-a]')){pz.classList.toggle('big');var z=pz.querySelector('.zm');if(z)z.textContent=pz.classList.contains('big')?'👆 چھوٹا کریں':'👆 بڑا دیکھیں';return;}});
     o.addEventListener('click',function(e){var b=e.target.closest('[data-a]');if(!b)return;var a=b.getAttribute('data-a');
       if(a==='x')close(0);else if(a==='city')pick();else if(a==='sh')share('png');else if(a==='wa')share('wa');else if(a==='dl')share('dl');else if(a==='pdf')share('pdf');else if(a==='pf'){ls('hfzRcFont',b.getAttribute('data-v'));o.querySelectorAll('[data-a=pf]').forEach(function(z){z.classList.toggle('on',z===b);});pv();}else if(a==='dp'||a==='dn'||a==='dr'){var v=des();v=a==='dr'?Math.floor(Math.random()*NDES):(v+(a==='dn'?1:-1)+NDES)%NDES;ls('hfzRcDesign',String(v));ls('hfzRcCust',null);draw();}else if(a==='rs'){ls('hfzRcCust',null);draw();}else if(a==='fr'){var C2=cust();C2.fr=+b.getAttribute('data-v');delete C2.bw;ls('hfzRcCust',JSON.stringify(C2));draw();}
       else if(a==='th'){ls('hfzRcTheme',b.getAttribute('data-v'));draw();}
@@ -2376,10 +2387,11 @@ body #welcomeOverlay #wlcVerTag2{display:inline-block;margin:3px 0 0!important;f
     var o=el(),D=rows(),sc=o.querySelector('.sc');o.className='on th-g';
     if(!D){sc.innerHTML='<div class="nt2">اس فون میں اسلامی تقویم دستیاب نہیں — براہ کرم کروم اپڈیٹ کریں۔</div>';return;}
     var c=D.c,sh=shift(),V=baseVals(),st=sc.scrollTop,big=document.getElementById('rc62pw')&&document.getElementById('rc62pw').classList.contains('big'),h='';
-    h+='<div class="pvw'+(big?' big':'')+'" id="rc62pw"><canvas id="rc62cv" width="1080" height="2200"></canvas><span class="zm">'+(big?'👆 چھوٹا کریں':'👆 بڑا دیکھیں')+'</span></div>';
+    /* HFZ#073 (مالک کا حکم): شیئر کی پٹی ہمیشہ کیلنڈر کے نیچے (اوپر ٹکی) — واٹس ایپ کا اصل لوگو، اینڈرائیڈ کا شیئر نشان، ڈاؤن لوڈ، PDF؛ ایموجی / مرون نہیں */
+    h+='<div class="pvw'+(big?' big':'')+'" id="rc62pw"><div class="cvw"><canvas id="rc62cv" width="1080" height="2200"></canvas><span class="zm">'+(big?'👆 چھوٹا کریں':'👆 بڑا دیکھیں')+'</span></div>'
+      +'<div class="sbar"><button class="sb-wa" data-a="wa"><svg viewBox="0 0 32 32" aria-hidden="true"><path fill="#fff" d="M16 3C9 3 3.3 8.6 3.3 15.6c0 2.4.7 4.7 1.9 6.7L3 29l6.9-2.2c1.9 1 4 1.6 6.1 1.6 7 0 12.7-5.7 12.7-12.7S23 3 16 3zm0 23.1c-2 0-3.9-.6-5.5-1.6l-.4-.2-4.1 1.3 1.3-4-.3-.4c-1.1-1.7-1.7-3.6-1.7-5.6C5.3 9.8 10.1 5 16 5s10.7 4.8 10.7 10.6S21.9 26.1 16 26.1zm5.9-7.9c-.3-.2-1.9-.9-2.2-1s-.5-.2-.7.2-.8 1-1 1.2-.4.2-.7.1c-.3-.2-1.4-.5-2.6-1.6-1-.9-1.6-1.9-1.8-2.2s0-.5.1-.7l.5-.6c.2-.2.2-.3.3-.5s0-.4 0-.6l-1-2.4c-.3-.6-.5-.5-.7-.5h-.6c-.2 0-.6.1-.9.4s-1.2 1.1-1.2 2.8 1.2 3.2 1.4 3.4c.2.2 2.3 3.6 5.7 5 .8.3 1.4.5 1.9.7.8.3 1.5.2 2.1.1.6-.1 1.9-.8 2.2-1.5s.3-1.4.2-1.5c-.1-.2-.3-.3-.6-.4z"/></svg><span>واٹس ایپ / اسٹیٹس</span></button><button class="sb-sh" data-a="sh"><svg viewBox="0 0 24 24" aria-hidden="true"><path fill="#fff" d="M18 16.1c-.8 0-1.5.3-2 .8l-7.1-4.2c.1-.2.1-.5.1-.7s0-.5-.1-.7L16 7.2c.5.5 1.2.8 2 .8 1.7 0 3-1.3 3-3s-1.3-3-3-3-3 1.3-3 3c0 .2 0 .5.1.7L8 9.8C7.5 9.3 6.8 9 6 9c-1.7 0-3 1.3-3 3s1.3 3 3 3c.8 0 1.5-.3 2-.8l7.1 4.2c-.1.2-.1.4-.1.6 0 1.6 1.3 2.9 2.9 2.9s2.9-1.3 2.9-2.9-1.2-2.9-2.8-2.9z"/></svg><span>شیئر</span></button><button class="sb-dl" data-a="dl"><svg viewBox="0 0 24 24" aria-hidden="true"><path fill="#fff" d="M5 20h14v-2H5v2zM19 9h-4V3H9v6H5l7 7 7-7z"/></svg><span>ڈاؤن لوڈ</span></button><button class="sb-pd" data-a="pdf"><svg viewBox="0 0 24 24" aria-hidden="true"><path fill="#fff" d="M14 2H6c-1.1 0-2 .9-2 2v16c0 1.1.9 2 2 2h12c1.1 0 2-.9 2-2V8l-6-6zm-1 7V3.5L18.5 9H13zM8 13h8v1.6H8V13zm0 3h8v1.6H8V16z"/></svg><span>PDF</span></button></div></div>';
     h+='<div class="ctl">';
     h+='<div class="nv"><button class="btn o" data-a="dp">▶ پچھلا</button><div class="dn2">ڈیزائن <b id="rc62dn">'+(des()+1)+'</b> / '+NDES+'</div><button class="btn o" data-a="dn">اگلا ◀</button></div>';
-    h+='<div class="sha"><button class="btn wa" data-a="wa">💬 واٹس ایپ — اسٹیٹس / نمبر</button><div class="nv"><button class="btn" data-a="dl">📥 ڈاؤن لوڈ</button><button class="btn" data-a="sh">📤 شیئر</button><button class="btn o" data-a="pdf">📄 PDF</button></div></div>';
     h+='<div class="nv"><button class="btn o" data-a="dr">🎲 کوئی بھی ڈیزائن</button><button class="btn o" data-a="rs">↺ اصل رنگ</button></div>';
     h+='<div class="grp"><div class="gh2">🎨 پس منظر</div>'+sld('bgH','رنگ',0,360,V)+sld('bgL','ہلکا ← → گہرا نہیں: گہرا ← → ہلکا',4,96,V).replace('ہلکا ← → گہرا نہیں: ','')+'</div>';
     h+='<div class="grp"><div class="gh2">✍️ لکھائی</div>'+sld('txH','رنگ',0,360,V)+sld('txL','گہری ← → ہلکی',4,96,V)+'</div>';
@@ -2387,7 +2399,7 @@ body #welcomeOverlay #wlcVerTag2{display:inline-block;margin:3px 0 0!important;f
     h+='<div class="grp"><div class="gh2">🖼️ بارڈر</div><div class="frs">'+FRN.map(function(n2,i){return'<button class="ch'+(V.fr===i?' on':'')+'" data-a="fr" data-v="'+i+'">'+n2+'</button>';}).join('')+'</div>'
       +sld('rad','کونوں کی گولائی',0,120,V)+sld('bw','بارڈر کی موٹائی',1,18,V)+'</div>';
     h+='<div class="grp"><div class="gh2">✍️ لکھائی کا انداز</div><div class="frs">'+[['m','ملی جلی'],['k','نستعلیق کشیدہ'],['n','سادہ نستعلیق']].map(function(f){return'<button class="ch'+(pfont()===f[0]?' on':'')+'" data-a="pf" data-v="'+f[0]+'">'+f[1]+'</button>';}).join('')+'</div></div>';
-    h+='<div class="grp"><div class="row1"><div class="city">📍 <span>'+esc(c.n)+(c.e?' <small style="font:600 12px Arial">('+esc(c.e)+')</small>':'')+'</span></div><button class="btn" data-a="city">شہر بدلیں</button></div>'
+    h+='<div class="grp"><div class="row1"><div class="city">📍 <span>'+esc(c.n)+((c.e&&!/^-?\d/.test(c.e))?' <small style="font:600 12px Arial">('+esc(c.e)+')</small>':'')+'</span></div><button class="btn" data-a="city">شہر بدلیں</button></div>'
       +'<div class="frs" style="margin-top:6px"><span style="font-size:14px">📅 یکم رمضان:</span><button class="ch'+(sh===-1?' on':'')+'" data-a="sf" data-v="-1">ایک دن پہلے</button><button class="ch'+(sh===0?' on':'')+'" data-a="sf" data-v="0">ام القریٰ</button><button class="ch'+(sh===1?' on':'')+'" data-a="sf" data-v="1">ایک دن بعد</button></div></div>';
     h+='<div class="nt2">سحری = صبح صادق (فجر '+c.fa+'°)، افطار = غروبِ آفتاب — '+esc(c.n)+' کے حساب سے۔ احتیاطاً سحری 2–3 منٹ پہلے ختم کریں۔</div></div>';
     sc.innerHTML=h;sc.scrollTop=st;pv();
@@ -2580,7 +2592,7 @@ body #welcomeOverlay #wlcVerTag2{display:inline-block;margin:3px 0 0!important;f
     var xr=len,s='xref\n0 6\n0000000000 65535 f \n';for(var i=1;i<=5;i++)s+=('0000000000'+off[i]).slice(-10)+' 00000 n \n';
     add(s+'trailer<</Size 6/Root 1 0 R>>\nstartxref\n'+xr+'\n%%EOF');return new Blob(parts,{type:'application/pdf'});}
   function fontsReady(){try{return Promise.all(['40px "Jameel-Noori.N"','40px "JNK050"','40px "JNN063"','40px "Amiri Quran"'].map(function(f){return document.fonts.load(f).catch(function(){});})).then(function(){return document.fonts.ready;});}catch(e){return Promise.resolve();}}
-  function toast(m){var t=document.createElement('div');t.textContent=m;t.style.cssText='position:fixed;left:50%;bottom:90px;transform:translateX(-50%);z-index:2147482200;background:#0b3d2e;color:#fde68a;border:1.5px solid #d4af37;border-radius:14px;padding:6px 16px;font:17px "Jameel-Noori.N",serif;direction:rtl';document.body.appendChild(t);setTimeout(function(){t.remove();},2600);}
+  function toast(m){var t=document.createElement('div');t.textContent=m;t.style.cssText='position:fixed;left:50%;top:78px;transform:translateX(-50%);z-index:2147482200;background:#0b3d2e;color:#fde68a;border:1.5px solid #d4af37;border-radius:14px;padding:6px 16px;font:17px "Jameel-Noori.N",serif;direction:rtl';document.body.appendChild(t);setTimeout(function(){t.remove();},2600);}
   function share(mode){toast(mode==='pdf'?'⏳ PDF بن رہی ہے…':'⏳ پوسٹر بن رہا ہے…');
     fontsReady().then(function(){return img(mode==='pdf'?'jpg':'png');}).then(function(o){var D=rows(),base='Ramadan-'+D.r.s.getFullYear()+'-'+(D.c.e||'city').replace(/[^A-Za-z0-9]+/g,'-'),b=o.b,nm=base+'.png',ty='image/png';
       var go=function(){var f=null;try{f=new File([b],nm,{type:ty});}catch(e){}
@@ -2896,7 +2908,7 @@ body #welcomeOverlay #wlcVerTag2{display:inline-block;margin:3px 0 0!important;f
   <div style="display:none" id="splashNetStatus"><span class="net-dot online" id="splashNetDot"></span><span id="splashNetLabel">آن لائن</span></div>
   <div class="status-block" style="margin-top:10px;">
     <span class="ver-pill" id="splashVerPill">Online</span>
-    <span class="ver-code" id="splashVerCode">HFZ#072</span>
+    <span class="ver-code" id="splashVerCode">HFZ#073</span>
   </div>
 </div>
 
@@ -6753,9 +6765,9 @@ function plOnEnded(){
 // ── ورژن کوڈ کا قاعدہ (مالک کی ہدایت): HFZ + تاریخ + مہینہ + دن کے دو حروف + تین ہندسوں کا سیریل ──
 //    مثال: HFZ610TU018 = 6 اکتوبر، منگل (TU)، سیریل 012 — اگلا ورژن 013، پھر 014، 015… (سیریل کبھی دوبارہ شروع نہیں ہوتا)
 //    دن: MO پیر، TU منگل، WE بدھ، TH جمعرات، FR جمعہ، SA ہفتہ، SU اتوار — زِپ کا نام بھی یہی: HFZ610TU018.zip
-const APP_VERSION='HFZ#072';
-const UPDATE_NOTE='💬 شیئر کا پیغام: «رمضان کیلنڈر برائے فتح پور» — «میرا شہر» نہیں';
-const APP_VERSION_DISPLAY='HFZ#072';
+const APP_VERSION='HFZ#073';
+const UPDATE_NOTE='💬 رمضان کیلنڈر کے نیچے پکی پٹی: واٹس ایپ، شیئر، ڈاؤن لوڈ، PDF';
+const APP_VERSION_DISPLAY='HFZ#073';
 
 // ══ ONLINE / OFFLINE INDICATOR + VERSION BADGE ══
 function updateNetStatus(){
@@ -8086,7 +8098,7 @@ if('serviceWorker' in navigator){
 })();
 </script>
 
-<script src="https://pbtcodelabs-pbt.github.io/help/widget.js" data-app="hafiz-musab-app" data-ver="HFZ#072" defer></script> <!-- 🆘 HFZ0511TH042: PBT Help Desk -->
+<script src="https://pbtcodelabs-pbt.github.io/help/widget.js" data-app="hafiz-musab-app" data-ver="HFZ#073" defer></script> <!-- 🆘 HFZ0511TH042: PBT Help Desk -->
 <!-- HFZ0312TH052 (#528): ہوم کا نیا ڈیزائن — چار بٹن ایک قطار، خوش آمدید، شیڈول کی پٹی، اصل گنتی -->
 <style id="hfz528css">
 .hh-home .hh-head{padding-bottom:10px!important}
