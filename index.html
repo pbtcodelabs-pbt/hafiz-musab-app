@@ -2104,7 +2104,7 @@ body #welcomeOverlay #wlcVerTag2{display:inline-block;margin:3px 0 0!important;f
 <div id="hz534" aria-hidden="true"><div class="bx"><div class="veil"></div><div class="glow"></div><div class="lp l"></div><div class="lp r"></div>
 <div class="mid"><div class="rm050"><div class="t" data-rmt="1">🌙 یکم رمضان المبارک 1448ھ</div><div class="d" dir="ltr" data-rmg="1">Mon, 8 Feb 2027</div><div class="cd" data-rmcd="1">—</div><div class="du">اللہ پاک ہمیں رمضان کی رحمتیں، برکتیں اور سعادتیں نصیب فرمائے</div></div>
 <span class="on" id="hz534on" hidden><i></i><span>Online</span></span><div class="st" hidden><b id="hz534tx"><em id="hz534pc"></em></b><div class="pb"><i id="hz534pb"></i></div></div></div>
-<div class="vsm" id="hz534vc">HFZ#071</div></div></div>
+<div class="vsm" id="hz534vc">HFZ#072</div></div></div>
 <script id="hfz050rm">
 /* HFZ0312TH052 (مالک کا حکم): یکم رمضان 1448ھ (ام القریٰ: پیر 8 فروری 2027) تک الٹی گنتی — اسپلیش اور ہوم پر */
 (function(){
@@ -2586,9 +2586,9 @@ body #welcomeOverlay #wlcVerTag2{display:inline-block;margin:3px 0 0!important;f
       var go=function(){var f=null;try{f=new File([b],nm,{type:ty});}catch(e){}
         /* HFZ#071 (مالک کا حکم): «واٹس ایپ» = پہلے فون میں محفوظ، پھر شیئر کی فہرست (واٹس ایپ ← اسٹیٹس یا کوئی نمبر) */
         if(mode==='wa'){var u0=URL.createObjectURL(b),a0=document.createElement('a');a0.href=u0;a0.download=nm;document.body.appendChild(a0);a0.click();a0.remove();setTimeout(function(){URL.revokeObjectURL(u0);},4000);
-          if(f&&navigator.canShare&&navigator.canShare({files:[f]})){toast('✅ پوسٹر محفوظ — اب WhatsApp چنیں: اسٹیٹس یا کوئی نمبر');navigator.share({files:[f],title:'رمضان کیلنڈر',text:'🌙 رمضان المبارک '+D.r.hy+'ھ — '+D.c.n+' کا سحری و افطار کیلنڈر'}).catch(function(){});}
+          if(f&&navigator.canShare&&navigator.canShare({files:[f]})){toast('✅ پوسٹر محفوظ — اب WhatsApp چنیں: اسٹیٹس یا کوئی نمبر');navigator.share({files:[f],title:'رمضان کیلنڈر',text:'🌙 رمضان المبارک '+D.r.hy+'ھ — رمضان کیلنڈر برائے '+(String(D.c.n).replace(/\s*\(میرا شہر\)\s*/,'')||D.c.n)+' (سحری و افطار)'}).catch(function(){});}
           else toast('✅ پوسٹر گیلری / ڈاؤن لوڈ میں محفوظ — واٹس ایپ میں تصویر لگا کر بھیجیں');return;}
-        if(mode!=='dl'&&f&&navigator.canShare&&navigator.canShare({files:[f]})){navigator.share({files:[f],title:'رمضان کیلنڈر',text:'🌙 رمضان المبارک '+D.r.hy+'ھ — '+D.c.n+' کا سحری و افطار کیلنڈر'}).catch(function(){});return;}
+        if(mode!=='dl'&&f&&navigator.canShare&&navigator.canShare({files:[f]})){navigator.share({files:[f],title:'رمضان کیلنڈر',text:'🌙 رمضان المبارک '+D.r.hy+'ھ — رمضان کیلنڈر برائے '+(String(D.c.n).replace(/\s*\(میرا شہر\)\s*/,'')||D.c.n)+' (سحری و افطار)'}).catch(function(){});return;}
         var u=URL.createObjectURL(b),a=document.createElement('a');a.href=u;a.download=nm;document.body.appendChild(a);a.click();a.remove();setTimeout(function(){URL.revokeObjectURL(u);},4000);toast(mode==='pdf'?'✅ PDF محفوظ ہو گئی':'✅ پوسٹر محفوظ ہو گیا');};
       if(mode==='pdf'){b.arrayBuffer().then(function(ab){b=pdf(new Uint8Array(ab),o.cv.width,o.cv.height);nm=base+'.pdf';ty='application/pdf';go();});}else go();
     }).catch(function(){toast('پوسٹر نہیں بن سکا — دوبارہ کوشش کریں');});}
@@ -2896,7 +2896,7 @@ body #welcomeOverlay #wlcVerTag2{display:inline-block;margin:3px 0 0!important;f
   <div style="display:none" id="splashNetStatus"><span class="net-dot online" id="splashNetDot"></span><span id="splashNetLabel">آن لائن</span></div>
   <div class="status-block" style="margin-top:10px;">
     <span class="ver-pill" id="splashVerPill">Online</span>
-    <span class="ver-code" id="splashVerCode">HFZ#071</span>
+    <span class="ver-code" id="splashVerCode">HFZ#072</span>
   </div>
 </div>
 
@@ -6753,9 +6753,9 @@ function plOnEnded(){
 // ── ورژن کوڈ کا قاعدہ (مالک کی ہدایت): HFZ + تاریخ + مہینہ + دن کے دو حروف + تین ہندسوں کا سیریل ──
 //    مثال: HFZ610TU018 = 6 اکتوبر، منگل (TU)، سیریل 012 — اگلا ورژن 013، پھر 014، 015… (سیریل کبھی دوبارہ شروع نہیں ہوتا)
 //    دن: MO پیر، TU منگل، WE بدھ، TH جمعرات، FR جمعہ، SA ہفتہ، SU اتوار — زِپ کا نام بھی یہی: HFZ610TU018.zip
-const APP_VERSION='HFZ#071';
-const UPDATE_NOTE='💬 رمضان پوسٹر: واٹس ایپ / ڈاؤن لوڈ / شیئر کے بٹن ڈیزائن کے ساتھ ہی';
-const APP_VERSION_DISPLAY='HFZ#071';
+const APP_VERSION='HFZ#072';
+const UPDATE_NOTE='💬 شیئر کا پیغام: «رمضان کیلنڈر برائے فتح پور» — «میرا شہر» نہیں';
+const APP_VERSION_DISPLAY='HFZ#072';
 
 // ══ ONLINE / OFFLINE INDICATOR + VERSION BADGE ══
 function updateNetStatus(){
@@ -8086,7 +8086,7 @@ if('serviceWorker' in navigator){
 })();
 </script>
 
-<script src="https://pbtcodelabs-pbt.github.io/help/widget.js" data-app="hafiz-musab-app" data-ver="HFZ#071" defer></script> <!-- 🆘 HFZ0511TH042: PBT Help Desk -->
+<script src="https://pbtcodelabs-pbt.github.io/help/widget.js" data-app="hafiz-musab-app" data-ver="HFZ#072" defer></script> <!-- 🆘 HFZ0511TH042: PBT Help Desk -->
 <!-- HFZ0312TH052 (#528): ہوم کا نیا ڈیزائن — چار بٹن ایک قطار، خوش آمدید، شیڈول کی پٹی، اصل گنتی -->
 <style id="hfz528css">
 .hh-home .hh-head{padding-bottom:10px!important}
