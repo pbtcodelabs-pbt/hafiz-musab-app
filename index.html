@@ -2696,6 +2696,7 @@ body #welcomeOverlay #wlcVerTag2{display:inline-block;margin:3px 0 0!important;f
     var TB=!!C.tb;function t(s,px,f,col,yy,al,xx){if(TB&&!/^bold/.test(f))f='bold '+f;x.font=f.replace('PX',px+'px');x.fillStyle=col;x.textAlign=al||'center';x.direction=/[؀-ۿ]/.test(s)?'rtl':'ltr';x.fillText(s,xx===undefined?W/2:xx,yy);}
     function fit(s,px,f,maxw){if(TB&&!/^bold/.test(f))f='bold '+f;x.font=f.replace('PX',px+'px');while(px>14&&x.measureText(s).width>maxw){px-=1;x.font=f.replace('PX',px+'px');}return px;}
     var g=x.createLinearGradient(0,0,0,H);g.addColorStop(0,b1);g.addColorStop(1,b2);x.fillStyle=g;x.fillRect(0,0,W,H);
+    x.save();x.globalAlpha=.5;x.font='bold 20px Georgia,serif';x.fillStyle=gd;x.textAlign='left';x.direction='ltr';x.fillText('✦ Hifz Pro',48,70);x.restore();
     /* پس منظر */
     x.save();x.globalAlpha=lt?.07:.09;x.fillStyle=gd;x.strokeStyle=gd;
     if(pt===1){for(var yy=40;yy<H;yy+=120)for(var xx=40+((yy/120)%2)*60;xx<W;xx+=120){star(x,xx,yy,26,8);x.fill();}}
@@ -2749,7 +2750,7 @@ body #welcomeOverlay #wlcVerTag2{display:inline-block;margin:3px 0 0!important;f
         t(UD[q.d.getDay()],FN==='k'?18:21,(q.fr?'bold ':'')+'PX '+UF2,q.fr?gd:sb,yy+51,'center',c2);
         var f1=hm(q.f).replace(/ AM| PM/,''),f2=hm(q.m).replace(/ AM| PM/,'');
         t(f1,22,'bold PX Arial',tx,yy+RH/2+8,'center',c3);t(f2,22,'bold PX Arial',tx,yy+RH/2+8,'center',c4);
-        yy+=RH;});}
+        yy+=RH;});x.save();x.globalAlpha=.5;x.font='bold 14px Georgia,serif';x.fillStyle=gd;x.textAlign='center';x.direction='ltr';x.fillText('✦ Hifz Pro',cx,yy+13);x.restore();} /* HFZ#081: ہلکی پہچان */
     y=top+CH+50;
     t('سحری کے اوقات صبح (AM) · افطار شام (PM) — احتیاطاً سحری 2–3 منٹ پہلے ختم کریں',fit('سحری کے اوقات صبح (AM) · افطار شام (PM) — احتیاطاً سحری 2–3 منٹ پہلے ختم کریں',22,'PX '+UF2,W-140),'PX '+UF2,sb,y);
     y+=46;var s1='سحری کی نیت: '+DS;t(s1,fit(s1,27,'PX '+AF2,W-140),'PX '+AF2,gd,y);
