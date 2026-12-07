@@ -2104,7 +2104,7 @@ body #welcomeOverlay #wlcVerTag2{display:inline-block;margin:3px 0 0!important;f
 <div id="hz534" aria-hidden="true"><div class="bx"><div class="veil"></div><div class="glow"></div><div class="lp l"></div><div class="lp r"></div>
 <div class="mid"><div class="rm050"><div class="t" data-rmt="1">🌙 یکم رمضان المبارک 1448ھ</div><div class="d" dir="ltr" data-rmg="1">Mon, 8 Feb 2027</div><div class="cd" data-rmcd="1">—</div><div class="du">اللہ پاک ہمیں رمضان کی رحمتیں، برکتیں اور سعادتیں نصیب فرمائے</div></div>
 <span class="on" id="hz534on" hidden><i></i><span>Online</span></span><div class="st" hidden><b id="hz534tx"><em id="hz534pc"></em></b><div class="pb"><i id="hz534pb"></i></div></div></div>
-<div class="vsm" id="hz534vc">HFZ#063</div></div></div>
+<div class="vsm" id="hz534vc">HFZ#064</div></div></div>
 <script id="hfz050rm">
 /* HFZ0312TH052 (مالک کا حکم): یکم رمضان 1448ھ (ام القریٰ: پیر 8 فروری 2027) تک الٹی گنتی — اسپلیش اور ہوم پر */
 (function(){
@@ -2156,7 +2156,8 @@ body #welcomeOverlay #wlcVerTag2{display:inline-block;margin:3px 0 0!important;f
 /* HFZ#063 (مالک کا حکم): رمضان کیلنڈر — شہر کے حساب سے سحری / افطار، عشرے، آیت، تین ڈیزائن، تصویر شیئر */
 @font-face{font-family:'JNN063';font-display:swap;src:url('https://pbtcodelabs-pbt.github.io/fonts/JameelNooriNastaleeq.woff2') format('woff2');}
 #hhRm050,#hz534 .rm050{cursor:pointer;-webkit-tap-highlight-color:transparent}
-.rc62hint{display:inline-block;margin-top:4px;padding:2px 12px;border-radius:999px;background:rgba(253,230,138,.16);border:1px solid rgba(253,230,138,.55);color:#fde68a;font-size:13px;line-height:1.9}
+.rc62hint{display:block;width:100%;margin:8px 0 2px;padding:6px 10px;border-radius:14px;border:2px solid #fde68a;background:linear-gradient(#fde68a,#d4af37);color:#0b3d2e;font:inherit;font-size:17px;line-height:1.7;font-weight:700;cursor:pointer;box-shadow:0 3px 10px rgba(0,0,0,.3),inset 0 1px 0 #fff}
+.rc62hint small{font-size:13px;font-weight:400;opacity:.85}
 #rc62{position:fixed;inset:0;z-index:2147482000;display:none;direction:rtl;font-family:'Jameel-Noori.N','JN',serif;background:var(--b2);color:var(--tx);
  --b1:#0b3d2e;--b2:#04261b;--gd:#d4af37;--tx:#fff;--sb:#bbf7d0;--ra:rgba(255,255,255,.06);--ac:#fde68a;--cd:rgba(255,255,255,.07)}
 #rc62.th-n{--b1:#10224e;--b2:#070f2b;--gd:#e8c25a;--tx:#fff;--sb:#c7d2fe;--ra:rgba(255,255,255,.06);--ac:#fde68a;--cd:rgba(255,255,255,.07)}
@@ -2554,7 +2555,11 @@ body #welcomeOverlay #wlcVerTag2{display:inline-block;margin:3px 0 0!important;f
 
   /* ── گنتی والے ڈبے دبائیں = کیلنڈر ── */
   document.addEventListener('click',function(e){var b=e.target.closest&&e.target.closest('#hhRm050,#hz534 .rm050');if(!b)return;e.preventDefault();e.stopPropagation();open();},true);
-  function hint(){var b=document.getElementById('hhRm050');if(b&&!b.querySelector('.rc62hint')){var d=document.createElement('div');d.className='rc62hint';d.textContent='👆 پورا رمضان کیلنڈر — سحری و افطار';b.appendChild(d);}}
+  /* HFZ#064 (مالک کا حکم): ہوم پر صاف بٹن «📥 رمضان کیلنڈر ڈاؤن لوڈ کریں» → کیلنڈر کھل کر سیدھا پوسٹر والا حصہ */
+  function hint(){var b=document.getElementById('hhRm050');if(b&&!b.querySelector('.rc62hint')){var r=ramadan(),d=document.createElement('button');d.type='button';d.className='rc62hint';d.setAttribute('data-rc64','1');
+    d.innerHTML='📥 رمضان کیلنڈر '+(r?r.s.getFullYear():'')+' ڈاؤن لوڈ کریں <small>(سحری و افطار · اپنا شہر)</small>';b.appendChild(d);}}
+  document.addEventListener('click',function(e){var b=e.target.closest&&e.target.closest('[data-rc64]');if(!b)return;e.preventDefault();e.stopPropagation();open();
+    setTimeout(function(){var q=document.querySelector('#rc62 .pst');if(q)q.scrollIntoView({behavior:'smooth',block:'start'});},350);},true);
   setInterval(hint,1500);if(document.readyState!=='loading')hint();else document.addEventListener('DOMContentLoaded',hint);
 })();
 </script>
@@ -2845,7 +2850,7 @@ body #welcomeOverlay #wlcVerTag2{display:inline-block;margin:3px 0 0!important;f
   <div style="display:none" id="splashNetStatus"><span class="net-dot online" id="splashNetDot"></span><span id="splashNetLabel">آن لائن</span></div>
   <div class="status-block" style="margin-top:10px;">
     <span class="ver-pill" id="splashVerPill">Online</span>
-    <span class="ver-code" id="splashVerCode">HFZ#063</span>
+    <span class="ver-code" id="splashVerCode">HFZ#064</span>
   </div>
 </div>
 
@@ -6702,9 +6707,9 @@ function plOnEnded(){
 // ── ورژن کوڈ کا قاعدہ (مالک کی ہدایت): HFZ + تاریخ + مہینہ + دن کے دو حروف + تین ہندسوں کا سیریل ──
 //    مثال: HFZ610TU018 = 6 اکتوبر، منگل (TU)، سیریل 012 — اگلا ورژن 013، پھر 014، 015… (سیریل کبھی دوبارہ شروع نہیں ہوتا)
 //    دن: MO پیر، TU منگل، WE بدھ، TH جمعرات، FR جمعہ، SA ہفتہ، SU اتوار — زِپ کا نام بھی یہی: HFZ610TU018.zip
-const APP_VERSION='HFZ#063';
-const UPDATE_NOTE='🌙 رمضان کیلنڈر پوسٹر: 500 ڈیزائن، تینوں عشرے برابر کالموں میں، تصویر / PDF شیئر، Google Play پر Hifz Pro';
-const APP_VERSION_DISPLAY='HFZ#063';
+const APP_VERSION='HFZ#064';
+const UPDATE_NOTE='📥 ہوم پر «رمضان کیلنڈر ڈاؤن لوڈ کریں» کا بٹن';
+const APP_VERSION_DISPLAY='HFZ#064';
 
 // ══ ONLINE / OFFLINE INDICATOR + VERSION BADGE ══
 function updateNetStatus(){
@@ -8035,7 +8040,7 @@ if('serviceWorker' in navigator){
 })();
 </script>
 
-<script src="https://pbtcodelabs-pbt.github.io/help/widget.js" data-app="hafiz-musab-app" data-ver="HFZ#063" defer></script> <!-- 🆘 HFZ0511TH042: PBT Help Desk -->
+<script src="https://pbtcodelabs-pbt.github.io/help/widget.js" data-app="hafiz-musab-app" data-ver="HFZ#064" defer></script> <!-- 🆘 HFZ0511TH042: PBT Help Desk -->
 <!-- HFZ0312TH052 (#528): ہوم کا نیا ڈیزائن — چار بٹن ایک قطار، خوش آمدید، شیڈول کی پٹی، اصل گنتی -->
 <style id="hfz528css">
 .hh-home .hh-head{padding-bottom:10px!important}
