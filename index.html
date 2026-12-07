@@ -2087,6 +2087,9 @@ body #welcomeOverlay #wlcVerTag2{display:inline-block;margin:3px 0 0!important;f
 #hz534 .rm050 .cd,.hh-rm050 .cd{display:inline-block;margin:.3em 0;padding:.1em .9em;border-radius:999px;background:linear-gradient(#fffbea,#f7dc8a);border:1.5px solid #d4af37;color:#0b3d2e!important;box-shadow:inset 0 1px 0 #fff,0 2px 8px rgba(0,0,0,.25)}
 #hz534 .rm050 .cd b,.hh-rm050 .cd b{color:#9a3412!important}
 #hz534 .rm050 .cd{font-size:clamp(14px,4.4vw,20px)!important}.hh-rm050 .cd{font-size:17px!important}
+/* HFZ#078 (مالک کا حکم — «کیپسول کھلتے وقت بائیں نکلتا»): اصل وجہ — یہ انداز صفحے کے آخر میں تھا، اسپلیش اس سے پہلے بن جاتا تھا؛ اب شروع میں: بیچ میں، حد کے اندر، ناپ سے پہلے چھپا */
+.rm050,.hh-rm050{overflow:hidden}
+.rm050 .cd,.hh-rm050 .cd{visibility:hidden;display:block!important;width:fit-content;max-width:100%;margin:.3em auto!important;box-sizing:border-box;white-space:nowrap;overflow:hidden}
 #hz534 .on[hidden],#hz534 .st[hidden]{display:none!important}
 #hz534 .mid{justify-content:center!important}
 #hz534 .rm050{width:100%;box-sizing:border-box;background:linear-gradient(rgba(0,40,24,.82),rgba(0,25,15,.88));border:2px solid #d4af37;border-radius:18px;padding:.55em .7em;text-align:center;direction:rtl;color:#fff;box-shadow:0 0 18px rgba(212,175,55,.35);font-family:'Jameel-Noori.N','JN',serif}
@@ -2104,7 +2107,7 @@ body #welcomeOverlay #wlcVerTag2{display:inline-block;margin:3px 0 0!important;f
 <div id="hz534" aria-hidden="true"><div class="bx"><div class="veil"></div><div class="glow"></div><div class="lp l"></div><div class="lp r"></div>
 <div class="mid"><div class="rm050"><div class="t" data-rmt="1">🌙 یکم رمضان المبارک 1448ھ</div><div class="d" dir="ltr" data-rmg="1">Mon, 8 Feb 2027</div><div class="cd" data-rmcd="1">—</div><div class="du">اللہ پاک ہمیں رمضان کی رحمتیں، برکتیں اور سعادتیں نصیب فرمائے</div></div>
 <span class="on" id="hz534on" hidden><i></i><span>Online</span></span><div class="st" hidden><b id="hz534tx"><em id="hz534pc"></em></b><div class="pb"><i id="hz534pb"></i></div></div></div>
-<div class="vsm" id="hz534vc">HFZ#077</div></div></div>
+<div class="vsm" id="hz534vc">HFZ#078</div></div></div>
 <script id="hfz050rm">
 /* HFZ0312TH052 (مالک کا حکم): یکم رمضان 1448ھ (ام القریٰ: پیر 8 فروری 2027) تک الٹی گنتی — اسپلیش اور ہوم پر */
 (function(){
@@ -2150,6 +2153,7 @@ body #welcomeOverlay #wlcVerTag2{display:inline-block;margin:3px 0 0!important;f
   function go(){ home(); tick(); }
   if(document.readyState === 'loading') document.addEventListener('DOMContentLoaded', go); else go();
   tick(); setInterval(tick, 1000);
+  setTimeout(function(){ if(!window.hfzCdFit) document.querySelectorAll('.rm050 .cd,.hh-rm050 .cd').forEach(function(c){ c.style.visibility = 'visible'; }); }, 2500); /* حفاظت: ناپ والا حصہ نہ چلے تو بھی دکھے */
 })();
 </script>
 <style id="hfz062css">
@@ -2923,7 +2927,7 @@ body #welcomeOverlay #wlcVerTag2{display:inline-block;margin:3px 0 0!important;f
   <div style="display:none" id="splashNetStatus"><span class="net-dot online" id="splashNetDot"></span><span id="splashNetLabel">آن لائن</span></div>
   <div class="status-block" style="margin-top:10px;">
     <span class="ver-pill" id="splashVerPill">Online</span>
-    <span class="ver-code" id="splashVerCode">HFZ#077</span>
+    <span class="ver-code" id="splashVerCode">HFZ#078</span>
   </div>
 </div>
 
@@ -6780,9 +6784,9 @@ function plOnEnded(){
 // ── ورژن کوڈ کا قاعدہ (مالک کی ہدایت): HFZ + تاریخ + مہینہ + دن کے دو حروف + تین ہندسوں کا سیریل ──
 //    مثال: HFZ610TU018 = 6 اکتوبر، منگل (TU)، سیریل 012 — اگلا ورژن 013، پھر 014، 015… (سیریل کبھی دوبارہ شروع نہیں ہوتا)
 //    دن: MO پیر، TU منگل، WE بدھ، TH جمعرات، FR جمعہ، SA ہفتہ، SU اتوار — زِپ کا نام بھی یہی: HFZ610TU018.zip
-const APP_VERSION='HFZ#077';
-const UPDATE_NOTE='📍 رمضان پوسٹر: شہر بدلنے کا بٹن اگلا / پچھلا کے نیچے';
-const APP_VERSION_DISPLAY='HFZ#077';
+const APP_VERSION='HFZ#078';
+const UPDATE_NOTE='🛠️ رمضان کی الٹی گنتی کا کیپسول کھلتے ہی بیچ میں (بائیں نہیں نکلتا)';
+const APP_VERSION_DISPLAY='HFZ#078';
 
 // ══ ONLINE / OFFLINE INDICATOR + VERSION BADGE ══
 function updateNetStatus(){
@@ -8113,7 +8117,7 @@ if('serviceWorker' in navigator){
 })();
 </script>
 
-<script src="https://pbtcodelabs-pbt.github.io/help/widget.js" data-app="hafiz-musab-app" data-ver="HFZ#077" defer></script> <!-- 🆘 HFZ0511TH042: PBT Help Desk -->
+<script src="https://pbtcodelabs-pbt.github.io/help/widget.js" data-app="hafiz-musab-app" data-ver="HFZ#078" defer></script> <!-- 🆘 HFZ0511TH042: PBT Help Desk -->
 <!-- HFZ0312TH052 (#528): ہوم کا نیا ڈیزائن — چار بٹن ایک قطار، خوش آمدید، شیڈول کی پٹی، اصل گنتی -->
 <style id="hfz528css">
 .hh-home .hh-head{padding-bottom:10px!important}
