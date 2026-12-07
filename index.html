@@ -2479,7 +2479,13 @@ body #welcomeOverlay #wlcVerTag2{display:inline-block;margin:3px 0 0!important;f
       var c1=X+CW-30,c2=X+CW-112,c3=X+120,c4=X+48;
       t('روزہ',18,'PX '+UF2,sb,yy+25,'center',c1);t('تاریخ',18,'PX '+UF2,sb,yy+25,'center',c2);t('سحری',18,'PX '+UF2,sb,yy+25,'center',c3);t('افطار',18,'PX '+UF2,sb,yy+25,'center',c4);
       yy+=44;
-      seg.forEach(function(q,i){if(i%2===0){x.fillStyle=ra;x.fillRect(X+6,yy,CW-12,RH);}
+      seg.forEach(function(q,i){ /* HFZ#063 (مالک کا حکم): ہر روزہ الگ باریک کارڈ — گول کونے، ہلکا ابھرا ہوا (سایہ + اوپر چمک)، باری باری ہلکے رنگ */
+        var TN=lt?['rgba(255,255,255,.92)','rgba(255,250,235,.95)','rgba(240,248,255,.95)']:['rgba(255,255,255,.12)','rgba(255,226,140,.18)','rgba(170,235,255,.15)'],cx0=X+8,cy0=yy+4,cw0=CW-16,ch0=RH-8;
+        x.save();x.shadowColor=lt?'rgba(0,0,0,.18)':'rgba(0,0,0,.45)';x.shadowBlur=7;x.shadowOffsetY=3;rr(x,cx0,cy0,cw0,ch0,14);x.fillStyle=lt?'#fff':b2;x.fill();x.restore();
+        x.save();rr(x,cx0,cy0,cw0,ch0,14);x.fillStyle=TN[i%3];x.fill();
+        var hg=x.createLinearGradient(0,cy0,0,cy0+ch0);hg.addColorStop(0,lt?'rgba(255,255,255,.7)':'rgba(255,255,255,.14)');hg.addColorStop(.5,'rgba(255,255,255,0)');hg.addColorStop(1,lt?'rgba(0,0,0,.04)':'rgba(0,0,0,.18)');x.fillStyle=hg;x.fill();
+        x.lineWidth=1.2;x.strokeStyle=lt?'rgba(0,0,0,.10)':'rgba(255,255,255,.16)';x.stroke();
+        if(q.fr){x.lineWidth=2;x.strokeStyle=gd;x.stroke();}x.restore();
         x.strokeStyle=gd;x.lineWidth=2;x.beginPath();x.arc(c1,yy+RH/2,18,0,7);x.stroke();t(String(q.n),19,'bold PX Arial',gd,yy+RH/2+7,'center',c1);
         t(q.d.getDate()+' '+q.d.toLocaleDateString('en-GB',{month:'short'}),18,'bold PX Arial',tx,yy+25,'center',c2);
         t(UD[q.d.getDay()],FN==='k'?18:21,(q.fr?'bold ':'')+'PX '+UF2,q.fr?gd:sb,yy+51,'center',c2);
