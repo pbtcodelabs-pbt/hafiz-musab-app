@@ -2109,7 +2109,7 @@ body #welcomeOverlay #wlcVerTag2{display:inline-block;margin:3px 0 0!important;f
 <div id="hz534" aria-hidden="true"><div class="bx"><div class="veil"></div><div class="glow"></div><div class="lp l"></div><div class="lp r"></div>
 <div class="mid"><div class="rm050"><div class="t" data-rmt="1">🌙 یکم رمضان المبارک 1448ھ</div><div class="d" dir="ltr" data-rmg="1">Mon, 8 Feb 2027</div><div class="cd" data-rmcd="1">—</div><div class="du">اللہ پاک ہمیں رمضان کی رحمتیں، برکتیں اور سعادتیں نصیب فرمائے</div></div>
 <span class="on" id="hz534on" hidden><i></i><span>Online</span></span><div class="st" hidden><b id="hz534tx"><em id="hz534pc"></em></b><div class="pb"><i id="hz534pb"></i></div></div></div>
-<div class="vsm" id="hz534vc">HFZ#085</div></div></div>
+<div class="vsm" id="hz534vc">HFZ#086</div></div></div>
 <script id="hfz050rm">
 /* HFZ0312TH052 (مالک کا حکم): یکم رمضان 1448ھ (ام القریٰ: پیر 8 فروری 2027) تک الٹی گنتی — اسپلیش اور ہوم پر */
 (function(){
@@ -2281,6 +2281,35 @@ body #welcomeOverlay #wlcVerTag2{display:inline-block;margin:3px 0 0!important;f
 #rc62s .it small{font:600 12px Arial,sans-serif;color:#64748b;direction:ltr}
 #rc62s .it.on{background:#fef9c3}
 #rc62s .msg{padding:10px;text-align:center;color:#64748b;font-size:15px}
+/* HFZ#086 (مالک کا حکم): نقشے پر خود پن — جو قصبہ / گاؤں فہرست میں نہیں */
+#rc62s .map{margin:4px 10px;padding:8px 10px;border:1.5px solid #b45309;border-radius:12px;background:#fff7ed;color:#7c2d12;font:inherit;font-size:16px;text-align:right;cursor:pointer}
+#rc62s .it.mp{background:#fff7ed;color:#7c2d12;border:1.5px dashed #f59e0b;border-radius:12px;margin-top:8px;justify-content:center}
+#rc62m{position:fixed;inset:0;z-index:2147482150;display:none;background:#fff;direction:rtl;font-family:'Jameel-Noori.N','JN',serif;flex-direction:column}
+#rc62m.on{display:flex}
+#rc62m .hd{display:flex;gap:6px;align-items:center;padding:8px;background:#0b3d2e;color:#fde68a}
+#rc62m .hd b{flex:1;font-size:18px}
+#rc62m .hd button{border:0;background:rgba(255,255,255,.15);color:#fff;border-radius:10px;width:38px;height:36px;font:700 18px Arial}
+#rc62m .sr{display:flex;gap:6px;padding:6px 8px;background:#f0fdf4}
+#rc62m .sr input{flex:1;min-width:0;padding:7px 10px;border:1.5px solid #0e6b43;border-radius:12px;font:inherit;font-size:16px;direction:rtl}
+#rc62m .sr button{border:0;background:#0e6b43;color:#fff;border-radius:12px;padding:0 12px;font:inherit;font-size:16px}
+#rc62m .sl2{max-height:34vh;overflow-y:auto;background:#fff;border-bottom:1px solid #e5e7eb}
+#rc62m .sl2 div{padding:7px 10px;border-bottom:1px solid #f1f5f9;font-size:16px;cursor:pointer;display:flex;justify-content:space-between;gap:8px}
+#rc62m .sl2 small{font:600 12px Arial,sans-serif;color:#64748b;direction:ltr}
+#rc62m .mw{flex:1;position:relative;direction:ltr;min-height:200px}
+#rc62m .mv{position:absolute;inset:0;background:#e5e7eb}
+#rc62m .pin{position:absolute;left:50%;top:50%;width:44px;height:56px;margin:-56px 0 0 -22px;z-index:900;pointer-events:none;filter:drop-shadow(0 3px 3px rgba(0,0,0,.45))}
+#rc62m .pin:after{content:'';position:absolute;left:50%;bottom:-5px;width:12px;height:5px;margin-left:-6px;border-radius:50%;background:rgba(0,0,0,.35)}
+#rc62m .fl{position:absolute;right:8px;top:8px;z-index:950;display:flex;flex-direction:column;gap:6px}
+#rc62m .fl button{border:0;background:#fff;color:#0b3d2e;border-radius:12px;padding:7px 10px;font:inherit;font-size:15px;box-shadow:0 2px 8px rgba(0,0,0,.3)}
+#rc62m .fl button.on{background:#0b3d2e;color:#fde68a}
+#rc62m .hint{position:absolute;left:50%;bottom:10px;transform:translateX(-50%);z-index:940;background:rgba(11,61,46,.88);color:#fde68a;border-radius:12px;padding:3px 10px;font-size:14px;direction:rtl;white-space:nowrap;pointer-events:none}
+#rc62m .msg2{position:absolute;inset:0;display:flex;align-items:center;justify-content:center;text-align:center;padding:20px;color:#334155;font-size:17px;direction:rtl}
+#rc62m .bt{padding:8px 10px 12px;border-top:2px solid #d4af37;background:#fffbeb}
+#rc62m .bt .l1{font-size:14px;color:#78350f}
+#rc62m .bt input{width:100%;box-sizing:border-box;margin:4px 0;padding:7px 10px;border:1.5px solid #b45309;border-radius:12px;font:inherit;font-size:20px;font-weight:700;color:#0b3d2e;direction:auto}
+#rc62m .bt .l2{font:600 12px Arial,sans-serif;color:#64748b;direction:ltr;text-align:right}
+#rc62m .bt .ok{width:100%;margin-top:6px;border:0;border-radius:14px;padding:10px;background:linear-gradient(#16a34a,#0e6b43);color:#fff;font:inherit;font-size:19px;cursor:pointer}
+#rc62m .bt .ok:disabled{opacity:.5}
 </style>
 <script id="hfz062rc">
 /* HFZ#063 (مالک کا حکم): رمضان کی الٹی گنتی دبائیں → پورا رمضان کیلنڈر (یکم سے آخری روزہ، اسلامی + انگریزی تاریخ، دن، عشرے)
@@ -2428,16 +2457,16 @@ body #welcomeOverlay #wlcVerTag2{display:inline-block;margin:3px 0 0!important;f
   function open(){draw();var o=el();o.classList.add('on');try{history.pushState({rc62:1},'');}catch(e){}}
   function close(pop){var o=document.getElementById('rc62');if(!o||!o.classList.contains('on'))return;o.classList.remove('on');var s=document.getElementById('rc62s');if(s)s.classList.remove('on');
     if(!pop){try{if(history.state&&history.state.rc62)history.back();}catch(e){}}}
-  window.addEventListener('popstate',function(){var s=document.getElementById('rc62s');if(s&&s.classList.contains('on')){s.classList.remove('on');try{history.pushState({rc62:1},'');}catch(e){}return;}close(1);});
+  window.addEventListener('popstate',function(){var mm=document.getElementById('rc62m');if(mm&&mm.classList.contains('on')){mm.classList.remove('on');try{history.pushState({rc62:1},'');}catch(e){}return;}var s=document.getElementById('rc62s');if(s&&s.classList.contains('on')){s.classList.remove('on');try{history.pushState({rc62:1},'');}catch(e){}return;}close(1);});
   window.hfzRcOpen=open;
 
   /* ── شہر چنیں ── */
   function pick(){
     var s=document.getElementById('rc62s');
-    if(!s){s=document.createElement('div');s.id='rc62s';s.innerHTML='<div class="bx"><div class="hd"><b>📍 اپنا شہر / قصبہ / گاؤں چنیں</b><button data-k="x">✕</button></div><input type="search" placeholder="🔍 شہر / قصبہ / گاؤں لکھیں (اردو یا English)"><button class="gps" data-k="gps">📍 میرا شہر — فون کے GPS سے</button><button class="web" data-k="web"></button><div class="ls"></div></div>';
+    if(!s){s=document.createElement('div');s.id='rc62s';s.innerHTML='<div class="bx"><div class="hd"><b>📍 اپنا شہر / قصبہ / گاؤں چنیں</b><button data-k="x">✕</button></div><input type="search" placeholder="🔍 شہر / قصبہ / گاؤں لکھیں (اردو یا English)"><button class="gps" data-k="gps">📍 میرا شہر — فون کے GPS سے</button><button class="map" data-k="map">🗺️ نقشے پر خود پن لگائیں — جو قصبہ / گاؤں فہرست میں نہیں</button><button class="web" data-k="web"></button><div class="ls"></div></div>';
       document.body.appendChild(s);
       s.addEventListener('click',function(e){if(e.target===s){s.classList.remove('on');return;}var b=e.target.closest('[data-k]');if(!b)return;var k=b.getAttribute('data-k');
-        if(k==='x')s.classList.remove('on');else if(k==='gps')gps(s);else if(k==='web')web(s);
+        if(k==='x')s.classList.remove('on');else if(k==='gps')gps(s);else if(k==='web')web(s);else if(k==='map')mapOpen();
         else if(k==='c'){var i=+b.getAttribute('data-i'),c=(s._w||ALL)[i];if(c)set(c);}});
       s.querySelector('input').addEventListener('input',function(){list(s);});}
     s.querySelector('input').value='';s._w=null;list(s);s.classList.add('on');
@@ -2456,6 +2485,7 @@ body #welcomeOverlay #wlcVerTag2{display:inline-block;margin:3px 0 0!important;f
       if(ol){if(!ol.length)h+='<div class="msg">انٹرنیٹ سے کچھ نہیں ملا — انگلش میں لکھ کر دیکھیں (مثلاً Dadyal)</div>';
         ol.forEach(function(c){W2.push(c);h+='<div class="it" data-k="c" data-i="'+(W2.length-1)+'"><span>'+esc(c.n)+'</span><small>'+esc(c.e)+'</small></div>';});}
       else h+='<div class="msg">⏳ تلاش ہو رہی ہے…</div>';
+      h+='<div class="it mp" data-k="map">🗺️ اپنا قصبہ / گاؤں نہیں ملا؟ نقشے پر جا کر خود پن لگائیں</div>';
       if(s._oq!==q0){clearTimeout(webT);webT=setTimeout(function(){web(s,q0);},650);}}
     else if(!h)h='<div class="msg">شہر، قصبے یا گاؤں کا نام لکھیں</div>';
     s._w=W2;s.querySelector('.ls').innerHTML=h;s.querySelector('.web').style.display='none';}
@@ -2476,6 +2506,72 @@ body #welcomeOverlay #wlcVerTag2{display:inline-block;margin:3px 0 0!important;f
       var tz='Asia/Karachi';try{tz=Intl.DateTimeFormat().resolvedOptions().timeZone||tz;}catch(e){}
       var near=best&&Math.sqrt(bd)*111<60;set({n:near?best.n+' (میرا شہر)':'میرا شہر',e:la.toFixed(3)+', '+lo.toFixed(3),la:la,lo:lo,tz:tz,fa:fajrA(tz)});
     },function(){box.innerHTML='<div class="msg">مقام نہیں ملا — فون کی Location آن کریں یا فہرست میں سے چنیں</div>';},{enableHighAccuracy:false,timeout:15000,maximumAge:6e5});}
+
+  /* HFZ#086 (مالک کا حکم — «جہان خان (ضلع بھکر) فہرست میں نہیں»): نقشہ کھلے، بندہ جس قصبے / گاؤں پر چاہے پن لگائے —
+     اسی جگہ کا lat / long، نام نقشے (OpenStreetMap) سے خود، بندہ بدل بھی سکے؛ «یہی جگہ» = اسی کے حساب سے کیلنڈر۔ نقشہ Leaflet + OSM / سیٹلائٹ (Esri) */
+  var LF='https://cdn.jsdelivr.net/npm/leaflet@1.9.4/dist/',lfP=null;
+  function lfLoad(){if(window.L&&L.map)return Promise.resolve();if(lfP)return lfP;
+    lfP=new Promise(function(ok,no){var c=document.createElement('link');c.rel='stylesheet';c.href=LF+'leaflet.css';document.head.appendChild(c);
+      var j=document.createElement('script');j.src=LF+'leaflet.js';j.onload=function(){ok();};j.onerror=function(){lfP=null;no();};document.head.appendChild(j);});return lfP;}
+  var MP={m:null,sat:0,lay:null,lab:null,t:0,seq:0,c:null};
+  function mapEl(){var m=document.getElementById('rc62m');if(m)return m;m=document.createElement('div');m.id='rc62m';
+    m.innerHTML='<div class="hd"><b>🗺️ نقشے پر اپنی جگہ پر پن لگائیں</b><button data-m="x">✕</button></div>'
+      +'<div class="sr"><input type="search" placeholder="🔍 ضلع / شہر لکھ کر وہاں جائیں (مثلاً Bhakkar)"><button data-m="go">جائیں</button></div><div class="sl2"></div>'
+      +'<div class="mw"><div class="mv"></div><div class="hint">👆 نقشہ کھسکائیں — پن اپنے قصبے / گاؤں پر لائیں</div>'
+      +'<svg class="pin" viewBox="0 0 44 56"><path d="M22 1C10.4 1 1 10.3 1 21.8 1 37 22 55 22 55s21-18 21-33.2C43 10.3 33.6 1 22 1z" fill="#dc2626" stroke="#fff" stroke-width="2.5"/><circle cx="22" cy="21" r="7.5" fill="#fff"/></svg>'
+      +'<div class="fl"><button data-m="gps">📍 میری جگہ</button><button data-m="sat">🛰️ سیٹلائٹ</button></div></div>'
+      +'<div class="bt"><div class="l1">📍 پن والی جگہ کا نام (چاہیں تو خود درست کر لیں):</div><input class="nm" maxlength="40" placeholder="⏳ نام معلوم ہو رہا ہے…"><div class="l2"></div>'
+      +'<button class="ok" data-m="ok" disabled>✅ یہی جگہ — اس کے حساب سے کیلنڈر بنائیں</button></div>';
+    document.body.appendChild(m);
+    m.addEventListener('click',function(e){var b=e.target.closest('[data-m]');if(!b)return;var k=b.getAttribute('data-m');
+      if(k==='x')mapClose();else if(k==='gps')mapGps();else if(k==='sat')mapSat(!MP.sat);else if(k==='go')mapFind();else if(k==='ok')mapOk();
+      else if(k==='r'){var r=(MP.res||[])[+b.getAttribute('data-i')];if(r&&MP.m){MP.m.setView([r.la,r.lo],13);m.querySelector('.sl2').innerHTML='';}}});
+    m.querySelector('.sr input').addEventListener('keydown',function(e){if(e.key==='Enter'){e.preventDefault();mapFind();}});
+    m.querySelector('.nm').addEventListener('input',function(){if(MP.c)MP.c.edit=1;});
+    return m;}
+  function mapOpen(){var m=mapEl(),s=document.getElementById('rc62s'),q=s?s.querySelector('input').value.trim():'';
+    m.classList.add('on');m.querySelector('.sr input').value='';m.querySelector('.sl2').innerHTML='';
+    var mv=m.querySelector('.mv');
+    lfLoad().then(function(){var old=mv.querySelector('.msg2');if(old)old.remove();
+      var cur=city();
+      if(!MP.m){MP.m=L.map(mv,{zoomControl:true,attributionControl:true}).setView([+cur.la,+cur.lo],12);
+        MP.m.attributionControl.setPrefix('');mapSat(0);
+        MP.m.on('movestart',function(){var b=m.querySelector('.ok');b.disabled=true;});
+        MP.m.on('moveend',function(){clearTimeout(MP.t);MP.t=setTimeout(mapRev,600);});}
+      else MP.m.setView([+cur.la,+cur.lo],12);
+      setTimeout(function(){MP.m.invalidateSize();mapRev();},120);
+      if(q.length>=2){m.querySelector('.sr input').value=q;}
+    }).catch(function(){if(!mv.querySelector('.msg2')){var d=document.createElement('div');d.className='msg2';d.textContent='📶 نقشہ کھولنے کے لیے انٹرنیٹ چاہیے — نیٹ آن کر کے دوبارہ کوشش کریں';mv.appendChild(d);}});}
+  function mapClose(){var m=document.getElementById('rc62m');if(m)m.classList.remove('on');}
+  function mapSat(on){if(!MP.m)return;MP.sat=on?1:0;if(MP.lay)MP.m.removeLayer(MP.lay);if(MP.lab){MP.m.removeLayer(MP.lab);MP.lab=null;}
+    if(on){MP.lay=L.tileLayer('https://server.arcgisonline.com/ArcGIS/rest/services/World_Imagery/MapServer/tile/{z}/{y}/{x}',{maxZoom:19,attribution:'Esri'}).addTo(MP.m);
+      MP.lab=L.tileLayer('https://server.arcgisonline.com/ArcGIS/rest/services/Reference/World_Boundaries_and_Places/MapServer/tile/{z}/{y}/{x}',{maxZoom:19}).addTo(MP.m);}
+    else MP.lay=L.tileLayer('https://tile.openstreetmap.org/{z}/{x}/{y}.png',{maxZoom:19,attribution:'© OpenStreetMap'}).addTo(MP.m);
+    var b=document.querySelector('#rc62m [data-m=sat]');if(b){b.classList.toggle('on',!!on);b.textContent=on?'🗺️ نقشہ':'🛰️ سیٹلائٹ';}}
+  function mapGps(){if(!navigator.geolocation||!MP.m){toast('اس فون میں GPS دستیاب نہیں');return;}toast('⏳ آپ کی جگہ معلوم ہو رہی ہے…');
+    navigator.geolocation.getCurrentPosition(function(p){MP.m.setView([p.coords.latitude,p.coords.longitude],14);},function(){toast('مقام نہیں ملا — فون کی Location آن کریں');},{enableHighAccuracy:true,timeout:15000,maximumAge:6e4});}
+  function mapFind(){var m=mapEl(),q=m.querySelector('.sr input').value.trim(),box=m.querySelector('.sl2');if(q.length<2||!MP.m)return;
+    box.innerHTML='<div>⏳ تلاش ہو رہی ہے…</div>';
+    fetch('https://nominatim.openstreetmap.org/search?format=jsonv2&addressdetails=1&limit=8&accept-language=ur,en&q='+encodeURIComponent(q)).then(function(r){return r.json();}).then(function(j){
+      MP.res=(j||[]).filter(function(x){return isFinite(+x.lat);}).map(function(x){var a=x.address||{};return{n:x.name||String(x.display_name||'').split(',')[0],e:[a.county||a.state_district||a.district||'',a.state||''].filter(Boolean).join('، '),la:+x.lat,lo:+x.lon};});
+      if(MP.res.length===1){MP.m.setView([MP.res[0].la,MP.res[0].lo],13);box.innerHTML='';return;}
+      box.innerHTML=MP.res.length?MP.res.map(function(r,i){return'<div data-m="r" data-i="'+i+'"><span>'+esc(r.n)+'</span><small>'+esc(r.e)+'</small></div>';}).join(''):'<div>کچھ نہیں ملا — نقشے کو ہاتھ سے کھسکا کر اپنی جگہ ڈھونڈیں</div>';
+    }).catch(function(){box.innerHTML='<div>📶 انٹرنیٹ نہیں — نقشے کو ہاتھ سے کھسکائیں</div>';});}
+  function mapRev(){if(!MP.m)return;var m=mapEl(),c=MP.m.getCenter(),la=+c.lat.toFixed(5),lo=+c.lng.toFixed(5),n=++MP.seq,inp=m.querySelector('.nm'),ok=m.querySelector('.ok');
+    MP.c={la:la,lo:lo,n:'',e:'',tz:'',edit:0};inp.value='';inp.placeholder='⏳ نام معلوم ہو رہا ہے…';m.querySelector('.l2').textContent=la.toFixed(4)+', '+lo.toFixed(4);
+    var z=Math.max(10,Math.min(16,Math.round(MP.m.getZoom())));
+    fetch('https://nominatim.openstreetmap.org/reverse?format=jsonv2&addressdetails=1&zoom='+z+'&accept-language=en&lat='+la+'&lon='+lo).then(function(r){return r.json();}).then(function(x){
+      if(n!==MP.seq)return;var a=(x&&x.address)||{},cc=a.country_code,
+        nm=a.village||a.town||a.hamlet||a.city||a.suburb||a.neighbourhood||a.isolated_dwelling||a.locality||a.municipality||a.county||'',
+        ds=a.county||a.state_district||a.district||'',tz=TZC[cc]||'';
+      if(!tz){try{tz=Intl.DateTimeFormat().resolvedOptions().timeZone;}catch(e){}tz=tz||'Asia/Karachi';}
+      MP.c.e=[ds&&ds!==nm?ds:'',a.state||'',cc&&cc!=='pk'?(a.country||''):''].filter(Boolean).join('، ');MP.c.tz=tz;
+      if(!MP.c.edit){inp.value=nm;}inp.placeholder='جگہ کا نام لکھیں';
+      m.querySelector('.l2').textContent=(MP.c.e?MP.c.e+' · ':'')+la.toFixed(4)+', '+lo.toFixed(4);ok.disabled=false;
+    }).catch(function(){if(n!==MP.seq)return;MP.c.tz='Asia/Karachi';inp.placeholder='نام نہیں ملا — خود لکھیں (مثلاً Jahan Khan)';ok.disabled=false;});}
+  function mapOk(){var m=mapEl(),c=MP.c;if(!c)return;var nm=m.querySelector('.nm').value.trim();
+    if(!nm){toast('✍️ پہلے جگہ کا نام لکھیں');m.querySelector('.nm').focus();return;}
+    var tz=c.tz||'Asia/Karachi';mapClose();set({n:nm,e:c.e||(c.la.toFixed(3)+', '+c.lo.toFixed(3)),la:c.la,lo:c.lo,tz:tz,fa:fajrA(tz)});toast('✅ '+nm+' — کیلنڈر تیار');}
 
   /* ── خوبصورت تصویر (فون کے سائز کی، 1080 چوڑی) ── */
   function wrap(x,t,w){var ws=t.split(' '),L=[],c='';ws.forEach(function(v){var n=c?c+' '+v:v;if(x.measureText(n).width>w&&c){L.push(c);c=v;}else c=n;});if(c)L.push(c);return L;}
@@ -2680,7 +2776,7 @@ body #welcomeOverlay #wlcVerTag2{display:inline-block;margin:3px 0 0!important;f
         var rg=x.createLinearGradient(0,RY,0,RY+RHh);rg.addColorStop(0,'#fb923c');rg.addColorStop(1,'#ea580c');x.shadowColor='rgba(0,0,0,.3)';x.shadowBlur=10;x.shadowOffsetY=4;rr(x,RX1,RY,RX2-RX1,RHh,14);x.fillStyle=rg;x.fill();x.shadowColor='transparent';
         x.lineWidth=2;x.strokeStyle='rgba(255,255,255,.75)';x.setLineDash([8,6]);rr(x,RX1+7,RY+7,RX2-RX1-14,RHh-14,10);x.stroke();x.setLineDash([]);x.restore();
         x.save();x.translate(RX1+60,RY+RHh/2);x.rotate(-.18);star(x,0,0,74,12);x.fillStyle='#facc15';x.fill();x.lineWidth=3;x.strokeStyle='#fff';x.stroke();x.font='bold 22px '+UF;x.fillStyle='#7c2d12';x.textAlign='center';x.direction='rtl';x.fillText('خود',0,-4);x.fillText('بنائیں!',0,22);x.restore();
-        var RCX=(RX1+130+RX2-20)/2,RW=RX2-RX1-170,R1='🎨 اپنی مرضی کا رمضان کیلنڈر خود بنائیں!',R2='اپنے کاروبار کے نام سے، اپنی طرف سے، اپنے شہر کا',R3='Hifz Pro ڈاؤن لوڈ کریں — ڈاؤن لوڈ کر کے دوستوں عزیزوں کو شیئر کریں';   /* HFZ#085 */
+        var RCX=(RX1+130+RX2-20)/2,RW=RX2-RX1-170,R1='🎨 اپنی مرضی کا رمضان کیلنڈر خود بنائیں!',R2='اپنے کاروبار کے نام سے، اپنی طرف سے، اپنے شہر کا',R3='Hifz Pro ڈاؤن لوڈ کریں — ڈاؤن لوڈ کر کے دوستوں عزیزوں کو شیئر کریں';   /* HFZ#086 */
         t(R1,fit(R1,34,'bold PX '+KQ,RW),'bold PX '+KQ,'#fff',RY+46,'center',RCX);t(R2,fit(R2,28,'bold PX '+UF,RW),'bold PX '+UF,'#fff',RY+90,'center',RCX);t(R3,fit(R3,22,'bold PX '+UF,RW),'bold PX '+UF,'#fff7ed',RY+128,'center',RCX);}
       y=RY+RHh+40;
       var QL='🎙️ قراء کرام: شیخ عبدالرحمٰن السدیس، مشاری راشد العفاسی، عبدالباسط عبدالصمد، محمود خلیل الحصری، محمد صدیق المنشاوی، ماہر المعیقلی، سعود الشریم، قاری شاکر قاسمی، سید صداقت علی اور دیگر',
@@ -2792,7 +2888,7 @@ body #welcomeOverlay #wlcVerTag2{display:inline-block;margin:3px 0 0!important;f
     x.lineWidth=2;x.strokeStyle='rgba(255,255,255,.75)';x.setLineDash([8,6]);rr(x,RX1+7,RY+7,RX2-RX1-14,RHh-14,10);x.stroke();x.setLineDash([]);x.restore();
     var SX=RX1+62,SY=RY+RHh/2;x.save();x.translate(SX,SY);x.rotate(-.18);x.shadowColor='rgba(0,0,0,.35)';x.shadowBlur=8;star(x,0,0,78,12);x.fillStyle='#facc15';x.fill();x.shadowColor='transparent';x.lineWidth=3;x.strokeStyle='#fff';x.stroke();
     x.font='bold 23px '+UF2;x.fillStyle='#7c2d12';x.textAlign='center';x.direction='rtl';x.fillText('خود',0,-4);x.fillText('بنائیں!',0,24);x.restore();
-        /* HFZ#085 (مالک کا حکم): ربن میں تین لائنیں — اپنی مرضی کا، اپنے کاروبار کے نام سے، اپنی طرف سے، اپنے شہر کا کیلنڈر */
+        /* HFZ#086 (مالک کا حکم): ربن میں تین لائنیں — اپنی مرضی کا، اپنے کاروبار کے نام سے، اپنی طرف سے، اپنے شہر کا کیلنڈر */
     var RCX=(RX1+130+RX2-20)/2,RW=RX2-RX1-170,R1='🎨 اپنی مرضی کا رمضان کیلنڈر خود بنائیں!',R2='اپنے کاروبار کے نام سے، اپنی طرف سے، اپنے شہر کا',R3='Hifz Pro ڈاؤن لوڈ کریں — ڈاؤن لوڈ کر کے دوستوں عزیزوں کو شیئر کریں';
     t(R1,fit(R1,36,'bold PX '+KQ,RW),'bold PX '+KQ,'#fff',RY+50,'center',RCX);
     t(R2,fit(R2,30,'bold PX '+UF2,RW),'bold PX '+UF2,'#fff',RY+96,'center',RCX);
@@ -3159,7 +3255,7 @@ body #welcomeOverlay #wlcVerTag2{display:inline-block;margin:3px 0 0!important;f
   <div style="display:none" id="splashNetStatus"><span class="net-dot online" id="splashNetDot"></span><span id="splashNetLabel">آن لائن</span></div>
   <div class="status-block" style="margin-top:10px;">
     <span class="ver-pill" id="splashVerPill">Online</span>
-    <span class="ver-code" id="splashVerCode">HFZ#085</span>
+    <span class="ver-code" id="splashVerCode">HFZ#086</span>
   </div>
 </div>
 
@@ -7016,9 +7112,9 @@ function plOnEnded(){
 // ── ورژن کوڈ کا قاعدہ (مالک کی ہدایت): HFZ + تاریخ + مہینہ + دن کے دو حروف + تین ہندسوں کا سیریل ──
 //    مثال: HFZ610TU018 = 6 اکتوبر، منگل (TU)، سیریل 012 — اگلا ورژن 013، پھر 014، 015… (سیریل کبھی دوبارہ شروع نہیں ہوتا)
 //    دن: MO پیر، TU منگل، WE بدھ، TH جمعرات، FR جمعہ، SA ہفتہ، SU اتوار — زِپ کا نام بھی یہی: HFZ610TU018.zip
-const APP_VERSION='HFZ#085';
-const UPDATE_NOTE='🌙 رمضان کیلنڈر کے نارنجی ربن میں نیا جملہ: اپنے کاروبار کے نام سے، اپنی طرف سے، اپنے شہر کا کیلنڈر';
-const APP_VERSION_DISPLAY='HFZ#085';
+const APP_VERSION='HFZ#086';
+const UPDATE_NOTE='🗺️ رمضان کیلنڈر: جو قصبہ / گاؤں فہرست میں نہیں، اب نقشہ کھول کر خود پن لگائیں — اسی جگہ کا نام اور اسی کے اوقات';
+const APP_VERSION_DISPLAY='HFZ#086';
 
 // ══ ONLINE / OFFLINE INDICATOR + VERSION BADGE ══
 function updateNetStatus(){
@@ -8349,7 +8445,7 @@ if('serviceWorker' in navigator){
 })();
 </script>
 
-<script src="https://pbtcodelabs-pbt.github.io/help/widget.js" data-app="hafiz-musab-app" data-ver="HFZ#085" defer></script> <!-- 🆘 HFZ0511TH042: PBT Help Desk -->
+<script src="https://pbtcodelabs-pbt.github.io/help/widget.js" data-app="hafiz-musab-app" data-ver="HFZ#086" defer></script> <!-- 🆘 HFZ0511TH042: PBT Help Desk -->
 <!-- HFZ0312TH052 (#528): ہوم کا نیا ڈیزائن — چار بٹن ایک قطار، خوش آمدید، شیڈول کی پٹی، اصل گنتی -->
 <style id="hfz528css">
 .hh-home .hh-head{padding-bottom:10px!important}
