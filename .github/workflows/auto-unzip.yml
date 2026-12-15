@@ -48,7 +48,9 @@ jobs:
           ALLOWED = {"index.html", "sw.js", "hifz-pro-poster.png"}   # صرف یہی فائلیں زِپ سے نکلیں گی
           REQUIRED = {"index.html"}
           # نام کا قاعدہ: HFZ + تاریخ(1-31) + مہینہ(1-12) + دن(MO..SU) + سیریل(3 ہندسے) مثلاً HFZ610TU012.zip
-          NAME_OK = re.compile(r"^HFZ(?:0?[1-9]|[12][0-9]|3[01])(?:0?[1-9]|1[0-2])(?:MO|TU|WE|TH|FR|SA|SU)[0-9]{3}\.zip$")   # مالک کا حکم 2 دسمبر: 01 اور 1 ایک ہی (پہلے HFZ0112TU046 / 047 حذف ہو جاتی تھیں)
+          NAME_OK = re.compile(r"^HFZ(?:0?[1-9]|[12][0-9]|3[01])(?:0?[1-9]|1[0-2])(?:MO|TU|WE|TH|FR|SA|SU)[0-9]{3}\.zip$")
+          # نیا انداز (6 دسمبر 2026): HFZ + 3 ہندسے، مثلاً HFZ091.zip (اندر ورژن HFZ#091) — پہلے یہ رد ہو کر حذف ہو جاتی تھی
+          NAME_NEW = re.compile(r"^HFZ[0-9]{3}\.zip$")   # مالک کا حکم 2 دسمبر: 01 اور 1 ایک ہی (پہلے HFZ0112TU046 / 047 حذف ہو جاتی تھیں)
 
           def git(*a):
               subprocess.run(["git", *a], check=True)
@@ -72,7 +74,7 @@ jobs:
               in_root = os.path.dirname(os.path.normpath(path)) in ("", ".")
 
               # ① نام HFZ سے شروع نہیں، یا روٹ میں نہیں → ڈیلیٹ
-              if not NAME_OK.match(name) or not in_root:
+              if not (NAME_OK.match(name) or NAME_NEW.match(name)) or not in_root:
                   print(f"❌ ڈیلیٹ (HFZ والی نہیں / غلط جگہ): {path}")
                   git("rm", "-q", "-f", path); removed.append(name); continue
 
@@ -99,12 +101,12 @@ jobs:
 
               # ③ تصدیق: یہ واقعی Hifz Pro کی index.html ہے اور ورژن زِپ کے نام سے ملتا ہے
               html = z.read(picked["index.html"]).decode("utf-8", "ignore")
-              m = re.search(r"APP_VERSION\s*=\s*'(HFZ[0-9A-Za-z_-]+)'", html)
+              m = re.search(r"APP_VERSION\s*=\s*'(HFZ#?[0-9A-Za-z_-]+)'", html)
               ver = name[:-4]
               if not m:
                   print(f"❌ یہ Hifz Pro کی فائل نہیں (APP_VERSION='HFZ…' نہیں ملا)، ڈیلیٹ: {name}")
                   z.close(); git("rm", "-q", "-f", path); removed.append(name); continue
-              if m.group(1) != ver:
+              if m.group(1).replace("#", "") != ver:   # HFZ#091 = HFZ091.zip
                   print(f"❌ ورژن مختلف: زِپ {ver} مگر اندر {m.group(1)} — ڈیلیٹ: {name}")
                   z.close(); git("rm", "-q", "-f", path); removed.append(name); continue
 
