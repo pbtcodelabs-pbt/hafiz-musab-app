@@ -2109,7 +2109,7 @@ body #welcomeOverlay #wlcVerTag2{display:inline-block;margin:3px 0 0!important;f
 <div id="hz534" aria-hidden="true"><div class="bx"><div class="veil"></div><div class="glow"></div><div class="lp l"></div><div class="lp r"></div>
 <div class="mid"><div class="rm050"><div class="t" data-rmt="1">🌙 یکم رمضان المبارک 1448ھ</div><div class="d" dir="ltr" data-rmg="1">Mon, 8 Feb 2027</div><div class="cd" data-rmcd="1">—</div><div class="du">اللہ پاک ہمیں رمضان کی رحمتیں، برکتیں اور سعادتیں نصیب فرمائے</div></div>
 <span class="on" id="hz534on" hidden><i></i><span>Online</span></span><div class="st" hidden><b id="hz534tx"><em id="hz534pc"></em></b><div class="pb"><i id="hz534pb"></i></div></div></div>
-<div class="vsm" id="hz534vc">HFZ#089</div></div></div>
+<div class="vsm" id="hz534vc">HFZ#090</div></div></div>
 <script id="hfz050rm">
 /* HFZ0312TH052 (مالک کا حکم): یکم رمضان 1448ھ (ام القریٰ: پیر 8 فروری 2027) تک الٹی گنتی — اسپلیش اور ہوم پر */
 (function(){
@@ -2224,7 +2224,7 @@ body #welcomeOverlay #wlcVerTag2{display:inline-block;margin:3px 0 0!important;f
 #rc62 .sbar button:active{transform:translateY(1px)}
 #rc62 .pvw canvas{height:100%;width:auto;max-width:100%;object-fit:contain;border-radius:8px;box-shadow:0 4px 14px rgba(0,0,0,.5)}
 #rc62 .pvw .zm{position:absolute;left:8px;bottom:8px;font-size:13px;padding:1px 10px;border-radius:999px;background:rgba(0,0,0,.55);color:#fde68a}
-/* HFZ#089 (مالک کا حکم — «سائیڈوں سے خالی، لمبوترا»): نمونہ پوری چوڑائی میں، اوپر نیچے انگلی سے سرکائیں */
+/* HFZ#090 (مالک کا حکم — «سائیڈوں سے خالی، لمبوترا»): نمونہ پوری چوڑائی میں، اوپر نیچے انگلی سے سرکائیں */
 #rc62 .pvw .cvw{display:block!important;position:static!important;overflow-y:auto;overflow-x:hidden;-webkit-overflow-scrolling:touch;border-radius:8px}
 #rc62 .pvw canvas{display:block;width:100%!important;height:auto!important;max-width:100%}
 #rc62 .pvw .zm{z-index:2;left:14px!important;top:12px!important}
@@ -2605,6 +2605,8 @@ body #welcomeOverlay #wlcVerTag2{display:inline-block;margin:3px 0 0!important;f
   var JNN='"JNN063","Jameel-Noori.N","JN",serif',JNK='"JNK050","Jameel-Noori.N","JN",serif',NSK='"Noto Naskh Arabic","Amiri Quran",serif',NNU='"Noto Nastaliq Urdu","JN",serif',AMR='"Amiri Quran","Noto Naskh Arabic",serif';
   var FONTS=[['m','ملی جلی',JNN,JNK],['k','نستعلیق کشیدہ',JNK,JNK],['n','نوری نستعلیق',JNN,JNN],['nk','نسخ',NSK,NSK],['nu','نوٹو نستعلیق',NNU,NNU],['am','عربی (امیری)',AMR,AMR]];
   /* HFZ#081 (مالک کا حکم): کیلنڈر پر بندے / دکان / ادارے / کاروبار کا نام اور موبائل نمبر — `hfzRcBiz` {p,b,m} */
+  /* HFZ#090 (مالک کا حکم): ہر بار ایپ کھلنے پر نام / دکان / موبائل نمبر کے خانے خالی — پچھلا لکھا ہوا نہیں (کلید وہی، صرف خالی) */
+  ls('hfzRcBiz','{}');
   function biz(){try{var o=JSON.parse(ls('hfzRcBiz')||'{}');return{p:String(o.p||'').trim(),b:String(o.b||'').trim(),m:String(o.m||'').trim()};}catch(e){return{p:'',b:'',m:''};}}
   /* HFZ#081 (مالک کا حکم): کارڈ نیچے، Hifz Pro کی پٹی سے پہلے — اوپر الگ کیپسول «آپ کی دعاؤں کے طالب»، نیچے دکان / ادارہ، نام، موبائل؛ خالی خانہ کی جگہ نہیں */
   function bizH(){var B=biz();if(!B.p&&!B.b&&!B.m)return 0;return 40+(B.b?62:0)+(B.p?50:0)+(B.m?48:0)+40+30;}
@@ -2932,7 +2934,7 @@ body #welcomeOverlay #wlcVerTag2{display:inline-block;margin:3px 0 0!important;f
   function img(kind){var D=rows();if(!D)return Promise.reject();return logoImg().then(function(lg){var cv=poster(D,des(),{logo:lg});
     return new Promise(function(res){cv.toBlob(function(b){res({b:b,cv:cv});},kind==='jpg'?'image/jpeg':'image/png',.92);});});}
   /* ایک صفحے کی PDF (JPEG تصویر کے ساتھ) — بغیر کسی لائبریری */
-  /* HFZ#089 (مالک کا حکم): PDF کا صفحہ اصل A4 (595×842)؛ کیلنڈر بیچ میں پورا، دائیں بائیں کی جگہ کیلنڈر کے اپنے رنگ سے */
+  /* HFZ#090 (مالک کا حکم): PDF کا صفحہ اصل A4 (595×842)؛ کیلنڈر بیچ میں پورا، دائیں بائیں کی جگہ کیلنڈر کے اپنے رنگ سے */
   function pdf(jpg,w,h,bg){var enc=new TextEncoder(),parts=[],off=[],len=0;function add(s){var u=typeof s==='string'?enc.encode(s):s;parts.push(u);len+=u.length;}
     var pw=595,ph=842,k=Math.min(pw/w,ph/h),iw=+(w*k).toFixed(2),ih=+(h*k).toFixed(2),ix=+((pw-iw)/2).toFixed(2),iy=+((ph-ih)/2).toFixed(2);
     bg=bg||[1,1,1];var cont=bg.map(function(v){return v.toFixed(3);}).join(' ')+' rg 0 0 '+pw+' '+ph+' re f q '+iw+' 0 0 '+ih+' '+ix+' '+iy+' cm /Im0 Do Q';
@@ -3261,7 +3263,7 @@ body #welcomeOverlay #wlcVerTag2{display:inline-block;margin:3px 0 0!important;f
   <div style="display:none" id="splashNetStatus"><span class="net-dot online" id="splashNetDot"></span><span id="splashNetLabel">آن لائن</span></div>
   <div class="status-block" style="margin-top:10px;">
     <span class="ver-pill" id="splashVerPill">Online</span>
-    <span class="ver-code" id="splashVerCode">HFZ#089</span>
+    <span class="ver-code" id="splashVerCode">HFZ#090</span>
   </div>
 </div>
 
@@ -7118,9 +7120,9 @@ function plOnEnded(){
 // ── ورژن کوڈ کا قاعدہ (مالک کی ہدایت): HFZ + تاریخ + مہینہ + دن کے دو حروف + تین ہندسوں کا سیریل ──
 //    مثال: HFZ610TU018 = 6 اکتوبر، منگل (TU)، سیریل 012 — اگلا ورژن 013، پھر 014، 015… (سیریل کبھی دوبارہ شروع نہیں ہوتا)
 //    دن: MO پیر، TU منگل، WE بدھ، TH جمعرات، FR جمعہ، SA ہفتہ، SU اتوار — زِپ کا نام بھی یہی: HFZ610TU018.zip
-const APP_VERSION='HFZ#089';
-const UPDATE_NOTE='🌙 رمضان کیلنڈر کا نمونہ اب پوری چوڑائی میں، اور PDF اصل A4 صفحے پر';
-const APP_VERSION_DISPLAY='HFZ#089';
+const APP_VERSION='HFZ#090';
+const UPDATE_NOTE='🌙 رمضان کیلنڈر: ایپ کھولیں تو نام / دکان / نمبر کے خانے ہر بار خالی';
+const APP_VERSION_DISPLAY='HFZ#090';
 
 // ══ ONLINE / OFFLINE INDICATOR + VERSION BADGE ══
 function updateNetStatus(){
@@ -8451,7 +8453,7 @@ if('serviceWorker' in navigator){
 })();
 </script>
 
-<script src="https://pbtcodelabs-pbt.github.io/help/widget.js" data-app="hafiz-musab-app" data-ver="HFZ#089" defer></script> <!-- 🆘 HFZ0511TH042: PBT Help Desk -->
+<script src="https://pbtcodelabs-pbt.github.io/help/widget.js" data-app="hafiz-musab-app" data-ver="HFZ#090" defer></script> <!-- 🆘 HFZ0511TH042: PBT Help Desk -->
 <!-- HFZ0312TH052 (#528): ہوم کا نیا ڈیزائن — چار بٹن ایک قطار، خوش آمدید، شیڈول کی پٹی، اصل گنتی -->
 <style id="hfz528css">
 .hh-home .hh-head{padding-bottom:10px!important}
