@@ -8828,7 +8828,7 @@ html body .pbtPw686:active{transform:scale(.92)}
   }
   function restore(){
     if(busy) return; busy = true; prog(10, 'گوگل اکاؤنٹ…');
-    getToken().then(function(){ prog(35, 'ڈرائیو میں فولڈر…'); return folder(); }).then(function(){ prog(55, 'بیک اپ ڈھونڈا جا رہا ہے…'); return findFile(); })
+    getToken().then(function(){ return meta.email ? null : api('https://www.googleapis.com/oauth2/v3/userinfo').then(function(r){ return r.json(); }).then(function(j){ if(j.email){ meta.email = j.email; saveMeta(); } }).catch(function(){}); }).then(function(){ prog(35, 'ڈرائیو میں فولڈر…'); return folder(); }).then(function(){ prog(55, 'بیک اپ ڈھونڈا جا رہا ہے…'); return findFile(); })
       .then(function(f){ if(!f) throw new Error('nofile'); prog(75, 'سیٹنگز واپس آ رہی ہیں…'); return api(DRIVE + '/' + f.id + '?alt=media').then(function(r){ return r.json(); }); })
       .then(function(j){ var kv = (j && j.kv) || {}, n = 0; for(var k in kv){ if(KEEP.test(k) && !SKIP.test(k)){ try{ localStorage.setItem(k, kv[k]); n++; }catch(e){} } }
         try{ var w = JSON.parse(kv.hfzWant || 'null'); if(w && window.idbSet) idbSet('dlWant', w); }catch(e){}
@@ -8863,7 +8863,7 @@ html body .pbtPw686:active{transform:scale(.92)}
   try{ if(typeof enqueue === 'function'){ var _enq = enqueue; enqueue = function(){ try{ if(window.hfzAskPersist) hfzAskPersist(); }catch(e){} return _enq.apply(this, arguments); }; } }catch(e){}
   /* (3) یاد دہانی: ڈاؤن لوڈز ہوں اور ڈرائیو کبھی نہ جڑی ہو — دن میں ایک بار؛ نیا / خالی فون — «پرانا بیک اپ واپس لائیں؟» (اسی سیشن میں ایک بار) */
   function nudge(){
-    if(meta.email || $('hfz092ov') || document.hidden) return;
+    if(meta.email || meta.last || $('hfz092ov') || document.hidden) return;
     var vis = function(i){ var e = $(i); return !!(e && e.getClientRects().length && getComputedStyle(e).display !== 'none'); };
     if(vis('hz534') || vis('welcomeOverlay')) return;
     var s = stats(collect());
