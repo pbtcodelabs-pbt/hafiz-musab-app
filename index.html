@@ -2109,7 +2109,7 @@ body #welcomeOverlay #wlcVerTag2{display:inline-block;margin:3px 0 0!important;f
 <div id="hz534" aria-hidden="true"><div class="bx"><div class="veil"></div><div class="glow"></div><div class="lp l"></div><div class="lp r"></div>
 <div class="mid"><div class="rm050"><div class="t" data-rmt="1">🌙 یکم رمضان المبارک 1448ھ</div><div class="d" dir="ltr" data-rmg="1">Mon, 8 Feb 2027</div><div class="cd" data-rmcd="1">—</div><div class="du">اللہ پاک ہمیں رمضان کی رحمتیں، برکتیں اور سعادتیں نصیب فرمائے</div></div>
 <span class="on" id="hz534on" hidden><i></i><span>Online</span></span><div class="st" hidden><b id="hz534tx"><em id="hz534pc"></em></b><div class="pb"><i id="hz534pb"></i></div></div></div>
-<div class="vsm" id="hz534vc">HFZ#091</div></div></div>
+<div class="vsm" id="hz534vc">HFZ#092</div></div></div>
 <script id="hfz050rm">
 /* HFZ0312TH052 (مالک کا حکم): یکم رمضان 1448ھ (ام القریٰ: پیر 8 فروری 2027) تک الٹی گنتی — اسپلیش اور ہوم پر */
 (function(){
@@ -3270,7 +3270,7 @@ body #welcomeOverlay #wlcVerTag2{display:inline-block;margin:3px 0 0!important;f
   <div style="display:none" id="splashNetStatus"><span class="net-dot online" id="splashNetDot"></span><span id="splashNetLabel">آن لائن</span></div>
   <div class="status-block" style="margin-top:10px;">
     <span class="ver-pill" id="splashVerPill">Online</span>
-    <span class="ver-code" id="splashVerCode">HFZ#091</span>
+    <span class="ver-code" id="splashVerCode">HFZ#092</span>
   </div>
 </div>
 
@@ -7127,9 +7127,9 @@ function plOnEnded(){
 // ── ورژن کوڈ کا قاعدہ (مالک کی ہدایت): HFZ + تاریخ + مہینہ + دن کے دو حروف + تین ہندسوں کا سیریل ──
 //    مثال: HFZ610TU018 = 6 اکتوبر، منگل (TU)، سیریل 012 — اگلا ورژن 013، پھر 014، 015… (سیریل کبھی دوبارہ شروع نہیں ہوتا)
 //    دن: MO پیر، TU منگل، WE بدھ، TH جمعرات، FR جمعہ، SA ہفتہ، SU اتوار — زِپ کا نام بھی یہی: HFZ610TU018.zip
-const APP_VERSION='HFZ#091';
-const UPDATE_NOTE='🌙 رمضان کیلنڈر کا پوسٹر اب A4 ناپ (1654×2339) پر — پورا صفحہ، کوئی خالی جگہ نہیں';
-const APP_VERSION_DISPLAY='HFZ#091';
+const APP_VERSION='HFZ#092';
+const UPDATE_NOTE='☁️ اوپر گوگل ڈرائیو کا گول نشان: سیٹنگز، قاری اور ڈاؤن لوڈ کی فہرست ڈرائیو پر محفوظ — نئے فون پر ایک ٹچ میں واپس اور تلاوتیں خود دوبارہ ڈاؤن لوڈ؛ فیس بک کے اندر کھلنے پر تنبیہ';
+const APP_VERSION_DISPLAY='HFZ#092';
 
 // ══ ONLINE / OFFLINE INDICATOR + VERSION BADGE ══
 function updateNetStatus(){
@@ -8460,7 +8460,7 @@ if('serviceWorker' in navigator){
 })();
 </script>
 
-<script src="https://pbtcodelabs-pbt.github.io/help/widget.js" data-app="hafiz-musab-app" data-ver="HFZ#091" defer></script> <!-- 🆘 HFZ0511TH042: PBT Help Desk -->
+<script src="https://pbtcodelabs-pbt.github.io/help/widget.js" data-app="hafiz-musab-app" data-ver="HFZ#092" defer></script> <!-- 🆘 HFZ0511TH042: PBT Help Desk -->
 <!-- HFZ0312TH052 (#528): ہوم کا نیا ڈیزائن — چار بٹن ایک قطار، خوش آمدید، شیڈول کی پٹی، اصل گنتی -->
 <style id="hfz528css">
 .hh-home .hh-head{padding-bottom:10px!important}
@@ -8728,6 +8728,152 @@ html body .pbtPw686:active{transform:scale(.92)}
   }
   window.addEventListener('load', function(){ setTimeout(paint, 1200); });
   setInterval(paint, 2500);
+})();
+</script>
+<style id="hfz092css">
+/* HFZ#092 (مالک کا حکم): اوپر پٹی میں گول گوگل ڈرائیو نشان — آج بیک اپ = سبز ✓، ورنہ سرخ ✕ + تیز چمک (مکتبہ MA#182 جیسا) */
+#hfzDot{position:relative;flex:0 0 auto;width:30px;height:30px;min-width:30px;padding:0;border-radius:50%;background:#fff;border:2.5px solid #d93025;cursor:pointer;display:inline-flex;align-items:center;justify-content:center;box-sizing:border-box}
+#hfzDot svg{width:17px;height:15px;display:block}
+#hfzDot .bd{position:absolute;top:-5px;right:-5px;width:14px;height:14px;border-radius:50%;font:900 8.5px/12px Arial,sans-serif;color:#fff;text-align:center;border:1.5px solid #fff;box-sizing:border-box;background:#d93025}
+#hfzDot.ok{border-color:#1e9e4a}#hfzDot.ok .bd{background:#188038}
+#hfzDot.no{animation:hfzBeat092 1.2s ease-in-out infinite}
+#hfzDot.no::before{content:'';position:absolute;inset:-5px;border-radius:50%;pointer-events:none;box-shadow:0 0 12px 6px rgba(229,57,53,.9),0 0 0 3px rgba(229,57,53,.45);animation:hfzGlow092 1.2s ease-in-out infinite}
+@keyframes hfzGlow092{0%,100%{opacity:.15}50%{opacity:1}}@keyframes hfzBeat092{0%,100%{transform:scale(1)}50%{transform:scale(1.12)}}
+#hfz092ov{position:fixed;inset:0;z-index:2147483500;background:rgba(10,40,20,.72);display:flex;align-items:center;justify-content:center;padding:16px;direction:rtl}
+#hfz092ov .bx{background:#fffaf0;border-radius:20px;max-width:420px;width:100%;padding:18px 16px;text-align:center;border-top:7px solid #15803d;line-height:1.9;color:#14532d;box-shadow:0 10px 30px rgba(0,0,0,.35);font-size:16px}
+#hfz092ov button{border:0;border-radius:12px;font:inherit;font-weight:800;cursor:pointer}
+#hfz092ov .go{width:100%;font-size:18px;padding:10px;background:#15803d;color:#fff;margin-top:6px}#hfz092ov .lt{margin-top:8px;padding:4px 14px;background:#f1f5f9;color:#334155}
+#hfz092ov .pg{height:14px;background:#e5e7eb;border-radius:999px;overflow:hidden;margin:8px 0;direction:ltr}#hfz092ov .pg i{display:block;height:100%;width:0;background:linear-gradient(90deg,#16a34a,#22c55e);transition:width .4s}
+#hfz092ov .sm{text-align:right;background:#ecfdf5;border-radius:12px;padding:8px 12px;margin-top:8px}
+#hfz092iab{position:fixed;left:8px;right:8px;top:8px;z-index:2147483400;background:#fff7ed;border:2px solid #fb923c;color:#7c2d12;border-radius:14px;padding:8px 12px;direction:rtl;font-size:15px;line-height:1.8;box-shadow:0 6px 18px rgba(0,0,0,.25)}
+#hfz092iab .r{display:flex;gap:6px;flex-wrap:wrap;margin-top:4px}#hfz092iab a,#hfz092iab button{border:0;border-radius:10px;padding:5px 10px;font:inherit;font-weight:700;text-decoration:none;cursor:pointer}
+#hfz092iab .c{background:#1a73e8;color:#fff}#hfz092iab .p{background:#15803d;color:#fff}#hfz092iab .x{background:#fff;color:#7c2d12;border:1px solid #fdba74}
+</style>
+<script id="hfz092">
+/* 🛡️ HFZ#092 (مالک کا حکم — «ڈاؤن لوڈ کی ہوئی تلاوت بند کر کے کھولنے پر غائب؛ تلاوت ڈرائیو پر نہیں، باقی محفوظ»):
+   (1) فیس بک / انسٹاگرام وغیرہ کے اندر والے براؤزر (جو بند ہوتے ہی سب مٹا دیتے ہیں) میں کھلے تو اوپر نارنجی پٹی «Chrome میں کھولیں» / «Play Store سے ایپ»؛
+   (2) ڈاؤن لوڈ شروع ہوتے ہی «پکا محفوظ» (navigator.storage.persist) خود — `enqueue` لپیٹا؛
+   (3) اوپر پٹی میں گول گوگل ڈرائیو نشان `#hfzDot`: سیٹنگز، قاری، رنگ / فونٹ، «میرے ڈاؤن لوڈز» کی فہرست، آخری تلاوت (تلاوت کی آڈیو نہیں) →
+       ڈرائیو فولڈر «Hifz Pro Backup» / `hifzpro-settings.json` (اسی جی میل کا مکتبہ والا گوگل کلائنٹ، GIS)؛ آج ہو چکا = `pbtAskAgain` «دوبارہ لیں؟»؛
+       پراگرس + خلاصہ؛ «☁️ ڈرائیو سے واپس لائیں» — سیٹنگز واپس + فہرست والی تلاوتیں خود دوبارہ ڈاؤن لوڈ (`verifyAndRestore`)۔
+       ڈاؤن لوڈز ہوں اور ڈرائیو کبھی نہ جڑی ہو تو دن میں ایک بار نرم کارڈ؛ نئے / خالی فون پر «پرانی سیٹنگز واپس لائیں؟»۔ */
+(function(){
+  'use strict';
+  window.pbtAskAgain = window.pbtAskAgain || function(msg, ok, en){   /* «آج کا بیک اپ مکمل ہے — دوبارہ لیں؟» ایپ کا اپنا ڈبہ (فون کا confirm نہیں — «ہاں» کا ٹچ گوگل کی کھڑکی کھلنے دیتا ہے) */
+    var o = document.createElement('div'); o.setAttribute('role', 'dialog');
+    o.style.cssText = 'position:fixed;inset:0;z-index:2147483600;background:rgba(10,40,20,.6);display:flex;align-items:center;justify-content:center;padding:16px;direction:' + (en ? 'ltr' : 'rtl');
+    o.innerHTML = '<div style="background:#fff;border-radius:18px;max-width:380px;width:100%;padding:16px;text-align:center;border-top:6px solid #15803d;line-height:1.9;color:#14532d;font-size:16px;box-shadow:0 10px 30px rgba(0,0,0,.35)"><div style="font-size:36px;line-height:1.2">✅</div><div data-m style="white-space:pre-line"></div>'
+      + '<div style="display:flex;gap:8px;margin-top:10px"><button type="button" data-a="y" style="flex:1;border:0;border-radius:12px;padding:10px;background:#15803d;color:#fff;font:inherit;font-weight:800;cursor:pointer">' + (en ? '☁️ Yes, back up again' : '☁️ ہاں، دوبارہ بیک اپ لیں') + '</button>'
+      + '<button type="button" data-a="n" style="border:1px solid #cbd5e1;border-radius:12px;padding:10px 14px;background:#f1f5f9;color:#334155;font:inherit;font-weight:700;cursor:pointer">' + (en ? 'No' : 'نہیں') + '</button></div></div>';
+    o.querySelector('[data-m]').textContent = msg;
+    o.addEventListener('click', function(e){ var b = e.target.closest('[data-a]'); if(!b && e.target !== o) return; o.remove(); if(b && b.dataset.a === 'y') ok(); });
+    document.body.appendChild(o);
+  };
+  
+  var CID = '954131537356-2be2rne30mje71l9qibosblvj3j0eqoj.apps.googleusercontent.com', SCOPE = 'https://www.googleapis.com/auth/drive.file openid email';
+  var FOLDER = 'Hifz Pro Backup', FILE = 'hifzpro-settings.json', MK = 'hfzDrive092', DRIVE = 'https://www.googleapis.com/drive/v3/files', UPLOAD = 'https://www.googleapis.com/upload/drive/v3/files';
+  var KEEP = /^(hfz|qtheme$|qlang$|qvolume$|qtranslator$|qfontsize_|dlSt$|defaultQari$|vtPrefs$|ur_font_idx$|pageZoom|pickerFontPct$)/, SKIP = /^(hfzDrive092|hfz_ad_poster$|hfz-seen-version$|hfz092)/;
+  var meta = {}; try{ meta = JSON.parse(localStorage.getItem(MK) || '{}') || {}; }catch(e){}
+  function saveMeta(){ try{ localStorage.setItem(MK, JSON.stringify(meta)); }catch(e){} }
+  function $(i){ return document.getElementById(i); }
+  function day(d){ d = d || new Date(); return d.getFullYear() + '-' + (d.getMonth() + 1) + '-' + d.getDate(); }
+  function toast(m){ try{ showToast(m); }catch(e){} }
+  var token = null, tokenExp = 0, tc = null, busy = false;
+  function gis(){ return window.google && google.accounts && google.accounts.oauth2 ? Promise.resolve() : new Promise(function(res, rej){ var s = document.createElement('script'); s.src = 'https://accounts.google.com/gsi/client'; s.async = true; s.onload = res; s.onerror = function(){ rej(new Error('gis')); }; document.head.appendChild(s); }); }
+  function getToken(){
+    if(token && Date.now() < tokenExp - 60000) return Promise.resolve(token);
+    if(!navigator.onLine) return Promise.reject(new Error('offline'));
+    return gis().then(function(){ return new Promise(function(res, rej){
+      if(!tc) tc = google.accounts.oauth2.initTokenClient({ client_id: CID, scope: SCOPE, callback: function(){} });
+      tc.callback = function(r){ if(r.error){ rej(new Error(r.error)); return; } token = r.access_token; tokenExp = Date.now() + (+r.expires_in || 3600) * 1000; res(token); };
+      tc.error_callback = function(e){ rej(new Error((e && e.type) || 'popup')); };
+      var o = { prompt: meta.email ? '' : 'consent' }; if(meta.email) o.hint = meta.email; tc.requestAccessToken(o);
+    }); });
+  }
+  function api(u, o){ o = o || {}; o.headers = Object.assign({ Authorization: 'Bearer ' + token }, o.headers || {});
+    return fetch(u, o).then(function(r){ if(r.status === 401){ token = null; throw new Error('expired'); } if(!r.ok) throw new Error('http ' + r.status); return r; }); }
+  function folder(){
+    var chk = meta.folderId ? api(DRIVE + '/' + meta.folderId + '?fields=id,trashed').then(function(r){ return r.json(); }).then(function(j){ return j.trashed ? null : j.id; }).catch(function(){ return null; }) : Promise.resolve(null);
+    return chk.then(function(id){ if(id) return id;
+      var q = encodeURIComponent("name='" + FOLDER + "' and mimeType='application/vnd.google-apps.folder' and trashed=false");
+      return api(DRIVE + '?q=' + q + '&fields=files(id)').then(function(r){ return r.json(); }).then(function(f){
+        if(f.files && f.files[0]) return f.files[0].id;
+        return api(DRIVE + '?fields=id', { method: 'POST', headers: { 'Content-Type': 'application/json' }, body: JSON.stringify({ name: FOLDER, mimeType: 'application/vnd.google-apps.folder' }) }).then(function(r){ return r.json(); }).then(function(j){ return j.id; });
+      }); }).then(function(id){ meta.folderId = id; saveMeta(); return id; });
+  }
+  function findFile(){ var q = encodeURIComponent("name='" + FILE + "' and '" + meta.folderId + "' in parents and trashed=false");
+    return api(DRIVE + '?q=' + q + '&orderBy=modifiedTime desc&fields=files(id,modifiedTime)').then(function(r){ return r.json(); }).then(function(j){ return (j.files || [])[0] || null; }); }
+  function collect(){ var o = {}; try{ for(var i = 0; i < localStorage.length; i++){ var k = localStorage.key(i); if(KEEP.test(k) && !SKIP.test(k)){ var v = localStorage.getItem(k); if(v != null && v.length < 400000) o[k] = v; } } }catch(e){} return o; }
+  function stats(kv){ var w = {}, n = 0, q = 0; try{ w = JSON.parse(kv.hfzWant || '{}') || {}; }catch(e){} for(var k in w){ if(w[k] && w[k].length){ q++; n += w[k].length; } } return { s: n, q: q, k: Object.keys(kv).length }; }
+  /* ——— پراگرس کارڈ ——— */
+  var ov = null;
+  function card(html){ if(!ov || !document.body.contains(ov)){ ov = document.createElement('div'); ov.id = 'hfz092ov'; ov.setAttribute('role', 'dialog'); document.body.appendChild(ov);
+      ov.addEventListener('click', function(e){ var b = e.target.closest('[data-h]'); if(!b) return; var a = b.dataset.h; if(a === 'x'){ ov.remove(); ov = null; } else if(a === 'go'){ ov.remove(); ov = null; run(); } else if(a === 'rs'){ ov.remove(); ov = null; restore(); } else if(a === 'later'){ try{ localStorage.setItem('hfz092g', day()); }catch(x){} ov.remove(); ov = null; } }); }
+    ov.innerHTML = '<div class="bx"><div style="font-size:40px;line-height:1.2">☁️</div>' + html + '</div>'; return ov; }
+  function prog(p, t){ card('<b style="font-size:19px">گوگل ڈرائیو بیک اپ</b><div>' + t + '</div><div class="pg"><i style="width:' + p + '%"></i></div><b style="font:800 19px Arial,sans-serif">' + p + '%</b>'); }
+  function err(e){ var m = (e && e.message) || ''; card('<b style="font-size:19px">⚠️ کام نہیں ہوا</b><div>' + (/denied|popup|access/i.test(m) ? 'گوگل کی اجازت نہیں ملی — دوبارہ دبائیں، اپنا جی میل چنیں اور Continue دبائیں۔' : 'انٹرنیٹ چیک کر کے دوبارہ کوشش کریں۔') + '</div><button type="button" class="go" data-h="x">ٹھیک ہے</button>'); }
+  function run(){
+    if(busy) return; busy = true; prog(5, 'گوگل اکاؤنٹ…');
+    getToken().then(function(){ prog(20, 'جی میل…'); return meta.email ? null : api('https://www.googleapis.com/oauth2/v3/userinfo').then(function(r){ return r.json(); }).then(function(j){ if(j.email){ meta.email = j.email; saveMeta(); } }).catch(function(){}); })
+      .then(function(){ prog(40, 'ڈرائیو میں فولڈر «' + FOLDER + '»…'); return folder(); })
+      .then(function(){ prog(60, 'سیٹنگز اور ڈاؤن لوڈ کی فہرست جمع…'); return findFile(); })
+      .then(function(f){ var kv = collect(), body = JSON.stringify({ app: 'hifz-pro', ver: (typeof APP_VERSION !== 'undefined' ? APP_VERSION : ''), savedAt: new Date().toISOString(), kv: kv }), bd = 'hz' + Date.now();
+        var mo = f ? { name: FILE } : { name: FILE, parents: [meta.folderId], mimeType: 'application/json' };
+        prog(80, 'ڈرائیو پر بھیجا جا رہا ہے…');
+        return api(UPLOAD + (f ? '/' + f.id : '') + '?uploadType=multipart&fields=id', { method: f ? 'PATCH' : 'POST', headers: { 'Content-Type': 'multipart/related; boundary=' + bd },
+          body: '--' + bd + '\r\nContent-Type: application/json; charset=UTF-8\r\n\r\n' + JSON.stringify(mo) + '\r\n--' + bd + '\r\nContent-Type: application/json\r\n\r\n' + body + '\r\n--' + bd + '--' }).then(function(){ return kv; }); })
+      .then(function(kv){ busy = false; meta.last = new Date().toISOString(); saveMeta(); dot(); var s = stats(kv);
+        card('<b style="font-size:19px">✅ بیک اپ مکمل — 100%</b><div class="pg"><i style="width:100%"></i></div><div class="sm">🎧 ڈاؤن لوڈ کی فہرست: <b>' + s.s + '</b> سورتیں (' + s.q + ' قاری)<br>⚙️ سیٹنگز / قاری / رنگ و فونٹ: <b>' + s.k + '</b> چیزیں<br>☁️ ' + (meta.email ? '<span dir="ltr">' + meta.email + '</span> ← ' : '') + 'فولڈر <b dir="ltr">«' + FOLDER + '»</b><br><span dir="ltr" style="font:600 13px Arial">📄 ' + FILE + '</span><br><small>تلاوت کی آواز والی فائلیں ڈرائیو پر نہیں جاتیں (بہت بڑی) — نئے فون پر یہ فہرست واپس آتے ہی خود دوبارہ ڈاؤن لوڈ ہو جاتی ہیں۔</small></div><button type="button" class="go" data-h="x">ٹھیک ہے</button>'); })
+      .catch(function(e){ busy = false; err(e); });
+  }
+  function restore(){
+    if(busy) return; busy = true; prog(10, 'گوگل اکاؤنٹ…');
+    getToken().then(function(){ prog(35, 'ڈرائیو میں فولڈر…'); return folder(); }).then(function(){ prog(55, 'بیک اپ ڈھونڈا جا رہا ہے…'); return findFile(); })
+      .then(function(f){ if(!f) throw new Error('nofile'); prog(75, 'سیٹنگز واپس آ رہی ہیں…'); return api(DRIVE + '/' + f.id + '?alt=media').then(function(r){ return r.json(); }); })
+      .then(function(j){ var kv = (j && j.kv) || {}, n = 0; for(var k in kv){ if(KEEP.test(k) && !SKIP.test(k)){ try{ localStorage.setItem(k, kv[k]); n++; }catch(e){} } }
+        try{ var w = JSON.parse(kv.hfzWant || 'null'); if(w && window.idbSet) idbSet('dlWant', w); }catch(e){}
+        busy = false; meta.last = meta.last || new Date().toISOString(); saveMeta(); prog(100, '✅ ' + n + ' چیزیں واپس آ گئیں — ایپ دوبارہ کھل رہی ہے، ڈاؤن لوڈ کی فہرست والی تلاوتیں خود دوبارہ ڈاؤن لوڈ ہوں گی');
+        setTimeout(function(){ location.reload(); }, 2200); })
+      .catch(function(e){ busy = false; if(e && e.message === 'nofile') card('<b>اس جی میل کی ڈرائیو میں حفظ پرو کا کوئی بیک اپ نہیں ملا</b><button type="button" class="go" data-h="x">ٹھیک ہے</button>'); else err(e); });
+  }
+  function tap(){
+    var L = meta.last ? new Date(meta.last) : null;
+    if(L && day(L) === day()) return window.pbtAskAgain('آج کا گوگل ڈرائیو بیک اپ مکمل ہے (' + L.toLocaleTimeString('en-US', { hour: 'numeric', minute: '2-digit' }) + ' بجے)۔\n\nکیا آپ دوبارہ بیک اپ لینا چاہتے ہیں؟', run);
+    if(!meta.email) return card('<b style="font-size:19px">اپنی سیٹنگز محفوظ کریں</b><div>آپ کے قاری، رنگ و فونٹ، سیٹنگز اور «میرے ڈاؤن لوڈز» کی فہرست آپ کی اپنی گوگل ڈرائیو میں — فون بدلے یا صاف ہو تو ایک ٹچ میں سب واپس، اور تلاوتیں خود دوبارہ ڈاؤن لوڈ۔</div><button type="button" class="go" data-h="go">☁️ گوگل ڈرائیو پر محفوظ کریں</button><button type="button" class="go" data-h="rs" style="background:#0f6b4a">↩️ پرانا بیک اپ ڈرائیو سے واپس لائیں</button><br><button type="button" class="lt" data-h="x">بعد میں</button>');
+    run();
+  }
+  window.hfzDrive092 = { tap: tap, backup: run, restore: restore };
+  function dot(){
+    var tb = $('topBar'); if(!tb) return; var b = $('hfzDot');
+    if(!b){ b = document.createElement('button'); b.type = 'button'; b.id = 'hfzDot'; b.title = 'Google Drive Backup'; b.setAttribute('aria-label', 'Google Drive Backup'); b.innerHTML = '<svg viewBox="0 0 87.3 78" xmlns="http://www.w3.org/2000/svg"><path d="m6.6 66.85 3.85 6.65c.8 1.4 1.95 2.5 3.3 3.3l13.75-23.8h-27.5c0 1.55.4 3.1 1.2 4.5z" fill="#0066da"/><path d="m43.65 25-13.75-23.8c-1.35.8-2.5 1.9-3.3 3.3l-25.4 44a9.06 9.06 0 0 0 -1.2 4.5h27.5z" fill="#00ac47"/><path d="m73.55 76.8c1.35-.8 2.5-1.9 3.3-3.3l1.6-2.75 7.65-13.25c.8-1.4 1.2-2.95 1.2-4.5h-27.502l5.852 11.5z" fill="#ea4335"/><path d="m43.65 25 13.75-23.8c-1.35-.8-2.9-1.2-4.5-1.2h-18.5c-1.6 0-3.15.45-4.5 1.2z" fill="#00832d"/><path d="m59.8 53h-32.3l-13.75 23.8c1.35.8 2.9 1.2 4.5 1.2h50.8c1.6 0 3.15-.45 4.5-1.2z" fill="#2684fc"/><path d="m73.4 26.5-12.7-22c-.8-1.4-1.95-2.5-3.3-3.3l-13.75 23.8 16.15 28h27.45c0-1.55-.4-3.1-1.2-4.5z" fill="#ffba00"/></svg><span class="bd">✕</span>'; b.onclick = tap;
+      var pd = $('pdot'); if(pd && pd.parentNode === tb) tb.insertBefore(b, pd.nextSibling); else tb.appendChild(b); }
+    var ok = !!(meta.last && day(new Date(meta.last)) === day()); b.className = ok ? 'ok' : 'no'; var bd = b.querySelector('.bd'); if(bd) bd.textContent = ok ? '✓' : '✕';
+  }
+  /* (1) اندر والا براؤزر */
+  function iab(){
+    var ua = navigator.userAgent || ''; if(!/FBAN|FBAV|FB_IAB|Instagram|Snapchat|Line\/|MicroMessenger|TikTok|musical_ly/i.test(ua)) return;
+    try{ if(sessionStorage.getItem('hfz092iab')) return; }catch(e){}
+    var p = location.href.replace(/^https?:\/\//, ''), w = document.createElement('div'); w.id = 'hfz092iab';
+    w.innerHTML = '<b>⚠️ ایپ فیس بک / انسٹاگرام کے اندر کھلی ہے</b><div>یہاں ڈاؤن لوڈ کی ہوئی تلاوت ایپ بند ہوتے ہی مٹ جاتی ہے۔ محفوظ رکھنے کے لیے Chrome میں کھولیں یا Play Store والی ایپ لگائیں۔</div>'
+      + '<div class="r"><a class="c" href="intent://' + p + '#Intent;scheme=https;package=com.android.chrome;end">🌐 Chrome میں کھولیں</a><a class="p" href="https://play.google.com/store/apps/details?id=io.github.pbtcodelabs_pbt.twa">▶ Play Store</a><button type="button" class="x">✕</button></div>';
+    w.querySelector('.x').onclick = function(){ try{ sessionStorage.setItem('hfz092iab', '1'); }catch(e){} w.remove(); };
+    document.body.appendChild(w);
+  }
+  /* (2) ڈاؤن لوڈ شروع ہوتے ہی پکا محفوظ */
+  try{ if(typeof enqueue === 'function'){ var _enq = enqueue; enqueue = function(){ try{ if(window.hfzAskPersist) hfzAskPersist(); }catch(e){} return _enq.apply(this, arguments); }; } }catch(e){}
+  /* (3) یاد دہانی: ڈاؤن لوڈز ہوں اور ڈرائیو کبھی نہ جڑی ہو — دن میں ایک بار؛ نیا / خالی فون — «پرانا بیک اپ واپس لائیں؟» (اسی سیشن میں ایک بار) */
+  function nudge(){
+    if(meta.email || $('hfz092ov') || document.hidden) return;
+    var vis = function(i){ var e = $(i); return !!(e && e.getClientRects().length && getComputedStyle(e).display !== 'none'); };
+    if(vis('hz534') || vis('welcomeOverlay')) return;
+    var s = stats(collect());
+    if(s.s > 0){ try{ if(localStorage.getItem('hfz092g') === day()) return; }catch(e){}
+      card('<b style="font-size:19px">اپنی سیٹنگز اور ڈاؤن لوڈ کی فہرست محفوظ کر لیں</b><div>آپ نے ' + s.s + ' سورتیں ڈاؤن لوڈ کی ہیں۔ ان کی فہرست، قاری اور سیٹنگز اپنی گوگل ڈرائیو میں رکھ لیں — فون صاف ہو یا بدلے تو ایک ٹچ میں سب واپس۔ (تلاوت کی بڑی فائلیں ڈرائیو پر نہیں جاتیں، ڈیٹا کم خرچ ہوتا ہے۔)</div><button type="button" class="go" data-h="go">☁️ ابھی گوگل ڈرائیو جوڑیں</button><br><button type="button" class="lt" data-h="later">آج بعد میں</button>'); return; }
+    try{ if(sessionStorage.getItem('hfz092rs') || localStorage.getItem('hfz092rsAsk')) return; sessionStorage.setItem('hfz092rs', '1'); localStorage.setItem('hfz092rsAsk', '1'); }catch(e){ return; }
+    card('<b style="font-size:19px">نیا فون یا ایپ دوبارہ لگائی؟</b><div>اگر پہلے حفظ پرو کا بیک اپ گوگل ڈرائیو پر لیا تھا تو اپنی سیٹنگز اور ڈاؤن لوڈ کی فہرست ایک ٹچ میں واپس لائیں۔</div><button type="button" class="go" data-h="rs">↩️ ڈرائیو سے واپس لائیں</button><br><button type="button" class="lt" data-h="x">نہیں، نیا شروع کریں</button>');
+  }
+  function boot(){ dot(); iab(); setInterval(dot, 3000); setTimeout(nudge, 12000); }
+  if(document.readyState === 'loading') document.addEventListener('DOMContentLoaded', boot); else boot();
 })();
 </script>
 </body>
