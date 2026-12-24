@@ -135,6 +135,7 @@ jobs:
             exit 0
           fi
           git commit -m "🤖 Auto: unzipped [${HFZ_DONE}] · removed [${HFZ_REMOVED}]"
+          git pull -q --rebase   # جانچ کے دوران main بدلا ہو تو
           git push
           echo "HFZ_PUSHED=1" >> "$GITHUB_ENV"
 
