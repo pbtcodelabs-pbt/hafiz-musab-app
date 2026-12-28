@@ -903,25 +903,6 @@ html,body{height:100vh;height:100svh;height:calc(100svh / var(--pz,1));overflow:
 .wlc-ps-main{font-family:Arial,sans-serif;font-size:16px;font-weight:700;color:#fff;}
 .wlc-from-label{font-family:'Jameel-Noori.N','JN',serif;font-size:13px;font-weight:900;
   color:rgba(253,230,138,0.75);margin-bottom:4px;letter-spacing:0.05em;text-align:center;}
-.wlc-chatdev-btn{display:none;margin:4px auto 0;padding:clamp(7px,1.3svh,10px) 22px;border-radius:14px;
-  border:1.5px solid #93c5fd;cursor:pointer;
-  background:linear-gradient(145deg,#3b82f6,#1d4ed8);
-  color:#fff;font-family:'Jameel-Noori.N','JN',serif;font-size:clamp(12px,2.2svh,15px);font-weight:900;
-  box-shadow:0 3px 0 #1e3a8a,0 0 12px rgba(59,130,246,0.5);touch-action:manipulation;}
-.wlc-chatdev-btn:active{transform:translateY(2px);box-shadow:0 1px 0 #1e3a8a;}
-.wlc-chatdev-opts{display:none;flex-direction:column;gap:8px;margin:10px auto 0;max-width:220px;}
-.wlc-chatdev-opts.open{display:flex;}
-.cd-opt{display:flex;align-items:center;justify-content:center;gap:8px;
-  padding:9px 14px;border-radius:12px;text-decoration:none;
-  font-family:'Jameel-Noori.N','JN',serif;font-size:14px;font-weight:900;
-  box-shadow:0 3px 0 rgba(0,0,0,0.35);touch-action:manipulation;}
-.cd-opt:active{transform:translateY(2px);box-shadow:0 1px 0 rgba(0,0,0,0.35);}
-.cd-opt.cd-wa{background:linear-gradient(145deg,#25d366,#128c3e);color:#fff;}
-.cd-opt.cd-sms{background:linear-gradient(145deg,#38bdf8,#0369a1);color:#fff;}
-.cd-opt.cd-mail{background:linear-gradient(145deg,#f59e0b,#b45309);color:#fff;}
-.cd-edit-btn{padding:7px 10px;border-radius:10px;border:1.5px dashed rgba(253,230,138,0.6);
-  background:transparent;color:#fde68a;font-family:'Jameel-Noori.N','JN',serif;font-size:11px;font-weight:900;
-  cursor:pointer;touch-action:manipulation;}
 .wlc-manzil-btn,.wlc-tilawat-btn{display:inline-flex;align-items:center;justify-content:center;gap:6px;margin:0;
   padding:10px 8px;border-radius:14px;flex:1 1 0;min-width:0;min-height:52px;
   cursor:pointer;touch-action:manipulation;
@@ -2005,6 +1986,7 @@ body #welcomeOverlay #wlcVerTag2{display:inline-block;margin:3px 0 0!important;f
   padding:6px 6px calc(6px + env(safe-area-inset-bottom));border-radius:22px 22px 0 0;background:linear-gradient(#0f7048,#064e3b);box-shadow:0 -4px 16px rgba(0,0,0,.25);
   border-top:1.5px solid rgba(212,175,55,.6)}
 .hh-ni{flex:1 1 0;min-width:0;min-height:58px;display:flex;flex-direction:column;align-items:center;justify-content:center;gap:0;padding:4px 0;background:none;border:0;color:#e9f6ee;cursor:pointer;font-family:inherit;touch-action:manipulation;border-radius:14px}
+.hh-ni.two{flex:2 1 2px} /* بائیں ایک، دائیں دو — ہوم عین بیچ میں رہے */
 .hh-ni:active{background:rgba(255,255,255,.1)}
 .hh-ni svg{width:26px;height:26px}
 .hh-ni .u{font-size:13.5px;line-height:1.6;white-space:nowrap}
@@ -2109,7 +2091,7 @@ body #welcomeOverlay #wlcVerTag2{display:inline-block;margin:3px 0 0!important;f
 <div id="hz534" aria-hidden="true"><div class="bx"><div class="veil"></div><div class="glow"></div><div class="lp l"></div><div class="lp r"></div>
 <div class="mid"><div class="rm050"><div class="t" data-rmt="1">🌙 یکم رمضان المبارک 1448ھ</div><div class="d" dir="ltr" data-rmg="1">Mon, 8 Feb 2027</div><div class="cd" data-rmcd="1">—</div><div class="du">اللہ پاک ہمیں رمضان کی رحمتیں، برکتیں اور سعادتیں نصیب فرمائے</div></div>
 <span class="on" id="hz534on" hidden><i></i><span>Online</span></span><div class="st" hidden><b id="hz534tx"><em id="hz534pc"></em></b><div class="pb"><i id="hz534pb"></i></div></div></div>
-<div class="vsm" id="hz534vc">HFZ#091</div></div></div>
+<div class="vsm" id="hz534vc">HFZ#092</div></div></div>
 <script id="hfz050rm">
 /* HFZ0312TH052 (مالک کا حکم): یکم رمضان 1448ھ (ام القریٰ: پیر 8 فروری 2027) تک الٹی گنتی — اسپلیش اور ہوم پر */
 (function(){
@@ -3144,29 +3126,12 @@ body #welcomeOverlay #wlcVerTag2{display:inline-block;margin:3px 0 0!important;f
       <span class="go">‹</span>
     </button>
 
-    <button class="wlc-chatdev-btn" onclick="openHelpDesk()"><span class="pbthd-sos" style="display:inline-flex;align-items:center;gap:4px;background:linear-gradient(#fde047,#facc15);color:#111;border-radius:999px;padding:2px 9px;font:800 12px/1.35 Arial,sans-serif;box-shadow:0 2px 0 #ca8a04;white-space:nowrap;vertical-align:middle;direction:ltr"><b style="background:#111;color:#facc15;border-radius:50%;width:15px;height:15px;display:inline-flex;align-items:center;justify-content:center;font-size:11px">?</b>Help Desk</span> ہمیں اپنا مسئلہ یا مشورہ بتائیں</button>
-    <div class="wlc-chatdev-opts" id="chatDevOpts">
-      <a class="cd-opt cd-wa" id="cdWaLink" href="#" target="_blank">
-        <span>📱</span><span>واٹس ایپ</span>
-      </a>
-      <a class="cd-opt cd-sms" id="cdSmsLink" href="#">
-        <span>💬</span><span>ایس ایم ایس</span>
-      </a>
-      <a class="cd-opt cd-mail" id="cdMailLink" href="#">
-        <span>📧</span><span>جی میل</span>
-      </a>
-      <button class="cd-edit-btn" onclick="editChatDevMsg()">✎ پیغام تبدیل کریں</button>
-    </div>
     <div class="hh-hint wlc-auto-hint" id="wlcAutoHint">⏳ خود بخود چند سیکنڈ میں شروع ہو رہا ہے…</div>
   </div>
 
-  <!-- نچلی نیویگیشن بار: ٹھیک پانچ آئٹم -->
+  <!-- نچلی نیویگیشن بار: چار آئٹم (ہیلپ HFZ#092 سے کنارے کی پٹی میں) -->
   <nav class="hh-nav" aria-label="مین نیویگیشن">
-    <button type="button" class="hh-ni" onclick="hfzHomeHelp()">
-      <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M4 14v-2a8 8 0 0 1 16 0v2"/><rect x="2.5" y="13.500" width="4.500" height="6" rx="2" fill="currentColor"/><rect x="17" y="13.500" width="4.500" height="6" rx="2" fill="currentColor"/><path d="M19.500 19.500c0 1.700-2 2.500-5 2.500"/></svg>
-      <span class="u">ہیلپ ڈیسک</span><span class="e">Help Desk</span>
-    </button>
-    <button type="button" class="hh-ni" onclick="hfzOpenSchedule()">
+    <button type="button" class="hh-ni two" onclick="hfzOpenSchedule()">
       <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><rect x="3" y="4.500" width="18" height="16.500" rx="3"/><path d="M8 2.500v4M16 2.500v4M3 9.500h18M8 13.500h2M14 13.500h2M8 17.500h2M14 17.500h2"/></svg>
       <span class="u">میرا شیڈول</span><span class="e">My Schedule</span>
     </button>
@@ -3270,7 +3235,7 @@ body #welcomeOverlay #wlcVerTag2{display:inline-block;margin:3px 0 0!important;f
   <div style="display:none" id="splashNetStatus"><span class="net-dot online" id="splashNetDot"></span><span id="splashNetLabel">آن لائن</span></div>
   <div class="status-block" style="margin-top:10px;">
     <span class="ver-pill" id="splashVerPill">Online</span>
-    <span class="ver-code" id="splashVerCode">HFZ#091</span>
+    <span class="ver-code" id="splashVerCode">HFZ#092</span>
   </div>
 </div>
 
@@ -3289,7 +3254,7 @@ body #welcomeOverlay #wlcVerTag2{display:inline-block;margin:3px 0 0!important;f
       <span id="timerCountdown">--:--</span>
     </div>
     <span class="pdot" id="pdot"></span>
-    <button type="button" onclick="openHelpDesk()" title="PBT Help Desk" style="background:none;border:0;padding:0;cursor:pointer;flex:0 0 auto;display:inline-flex;align-items:center"><span class="pbthd-sos" style="display:inline-flex;align-items:center;gap:4px;background:linear-gradient(#fde047,#facc15);color:#111;border-radius:999px;padding:2px 9px;font:800 12px/1.35 Arial,sans-serif;box-shadow:0 2px 0 #ca8a04;white-space:nowrap;vertical-align:middle;direction:ltr"><b style="background:#111;color:#facc15;border-radius:50%;width:15px;height:15px;display:inline-flex;align-items:center;justify-content:center;font-size:11px">?</b>Help Desk</span></button>
+    <button type="button" onclick="openHelpDesk()" title="PBT Help Desk" style="background:none;border:0;padding:0;cursor:pointer;flex:0 0 auto;display:inline-flex;align-items:center"><span class="pbthd-sos"></span></button>
     <div class="unified-share-wrap tb-share-wrap">
       <button class="tb-share-btn-lg" onclick="toggleShareMenu()">
         <svg viewBox="0 0 24 24" width="19" height="19" fill="currentColor"><path d="M18 16.08c-.76 0-1.44.3-1.96.77L8.91 12.7c.05-.23.09-.46.09-.7s-.04-.47-.09-.7l7.05-4.11c.54.5 1.25.81 2.04.81 1.66 0 3-1.34 3-3s-1.34-3-3-3-3 1.34-3 3c0 .24.04.47.09.7L8.04 9.81C7.5 9.31 6.79 9 6 9c-1.66 0-3 1.34-3 3s1.34 3 3 3c.79 0 1.5-.31 2.04-.81l7.12 4.16c-.05.21-.08.43-.08.65 0 1.61 1.31 2.92 2.92 2.92s2.92-1.31 2.92-2.92-1.31-2.92-2.92-2.92z"/></svg>
@@ -6063,35 +6028,6 @@ function getShareText(){try{return localStorage.getItem('shareText')||'Hifz Pro 
 // saved link/text (in localStorage) applies to BOTH buttons automatically — you only need
 // to set it once, from either the welcome page or the home page button.
 const SHARE_LONGPRESS_MS=600;
-const DEFAULT_CHATDEV_MSG='Assalamu Alaikum, I am using the Hafiz Quran app and would like to get in touch.';
-function getChatDevMsg(){
-  try{return localStorage.getItem('chatdev_msg')||DEFAULT_CHATDEV_MSG;}catch{return DEFAULT_CHATDEV_MSG;}
-}
-function refreshChatDevLinks(){
-  const msg=getChatDevMsg();
-  const enc=encodeURIComponent(msg);
-  const wa=document.getElementById('cdWaLink'),sms=document.getElementById('cdSmsLink'),mail=document.getElementById('cdMailLink');
-  if(wa)wa.href='https://wa.me/923206793793?text='+enc;
-  if(sms)sms.href='sms:03206793793?body='+enc;
-  if(mail)mail.href='mailto:pbtcodelabs@gmail.com?subject=Hafiz%20Quran%20App&body='+enc;
-}
-function editChatDevMsg(){
-  const cur=getChatDevMsg();
-  const next=prompt('چیٹ پیغام تبدیل کریں (انگلش میں لکھیں):',cur);
-  if(next===null)return;
-  const trimmed=next.trim();
-  try{
-    if(trimmed)localStorage.setItem('chatdev_msg',trimmed);
-    else localStorage.removeItem('chatdev_msg');
-  }catch{}
-  refreshChatDevLinks();
-  showToast('✓ پیغام محفوظ ہو گیا');
-}
-function toggleChatDev(){
-  refreshChatDevLinks();
-  document.getElementById('chatDevOpts')?.classList.toggle('open');
-}
-
 // ══ خوش آمدید پیغام — سیدھا گٹ ہب کی welcome.txt فائل سے پڑھا جاتا ہے۔
 // بدلنے کے لیے: گٹ ہب پر welcome.txt کھولیں → ایڈٹ (پنسل) → نیا متن لکھیں → Commit۔
 // نہ ایپ کھولنی، نہ کوئی اور قدم — خودکار سب صارفین تک پہنچ جائے گا۔
@@ -7127,9 +7063,9 @@ function plOnEnded(){
 // ── ورژن کوڈ کا قاعدہ (مالک کی ہدایت): HFZ + تاریخ + مہینہ + دن کے دو حروف + تین ہندسوں کا سیریل ──
 //    مثال: HFZ610TU018 = 6 اکتوبر، منگل (TU)، سیریل 012 — اگلا ورژن 013، پھر 014، 015… (سیریل کبھی دوبارہ شروع نہیں ہوتا)
 //    دن: MO پیر، TU منگل، WE بدھ، TH جمعرات، FR جمعہ، SA ہفتہ، SU اتوار — زِپ کا نام بھی یہی: HFZ610TU018.zip
-const APP_VERSION='HFZ#091';
-const UPDATE_NOTE='🌙 رمضان کیلنڈر کا پوسٹر اب A4 ناپ (1654×2339) پر — پورا صفحہ، کوئی خالی جگہ نہیں';
-const APP_VERSION_DISPLAY='HFZ#091';
+const APP_VERSION='HFZ#092';
+const UPDATE_NOTE='🎧 «PBT HELP» کا بٹن اب کنارے کی پٹی میں، شیئر اور Other Apps کے ساتھ، تینوں ایک برابر۔ پرانے الگ ہیلپ بٹن ختم۔';
+const APP_VERSION_DISPLAY='HFZ#092';
 
 // ══ ONLINE / OFFLINE INDICATOR + VERSION BADGE ══
 function updateNetStatus(){
@@ -8460,7 +8396,7 @@ if('serviceWorker' in navigator){
 })();
 </script>
 
-<script src="https://pbtcodelabs-pbt.github.io/help/widget.js" data-app="hafiz-musab-app" data-ver="HFZ#091" defer></script> <!-- 🆘 HFZ0511TH042: PBT Help Desk -->
+<script src="https://pbtcodelabs-pbt.github.io/help/widget.js" data-app="hafiz-musab-app" data-ver="HFZ#092" defer></script> <!-- 🆘 HFZ0511TH042: PBT Help Desk -->
 <!-- HFZ0312TH052 (#528): ہوم کا نیا ڈیزائن — چار بٹن ایک قطار، خوش آمدید، شیڈول کی پٹی، اصل گنتی -->
 <style id="hfz528css">
 .hh-home .hh-head{padding-bottom:10px!important}
