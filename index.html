@@ -1705,17 +1705,6 @@ html,body{height:100vh;height:100svh;height:calc(100svh / var(--pz,1));overflow:
 #welcomeOverlay .wlc-hero-icon{width:min(56%,215px,25svh) !important;}
 #welcomeOverlay .wlc-card{flex-shrink:0;}
 #welcomeOverlay .wlc-auto-hint{margin-top:clamp(4px,1svh,10px);}
-#posterOverlay{display:none;position:fixed;inset:0;z-index:100000;background:rgba(2,20,14,.94);
-  align-items:center;justify-content:center;padding:12px;box-sizing:border-box;}
-#posterOverlay.open{display:flex;}
-#posterOverlay .pv-wrap{display:flex;flex-direction:column;align-items:center;gap:12px;max-height:100%;width:100%;}
-#posterBigImg{max-width:100%;max-height:calc(100vh - 110px);height:auto;border-radius:14px;border:2px solid #e8bf5e;}
-#posterOverlay .pv-row{display:flex;gap:10px;flex-wrap:wrap;justify-content:center;}
-#posterOverlay .pv-btn{border:none;border-radius:14px;padding:10px 18px;min-height:44px;cursor:pointer;
-  font-family:'Jameel-Noori.N','JN',serif;font-size:17px;font-weight:700;color:#fff;}
-#posterOverlay .pv-share{background:linear-gradient(145deg,#16a34a,#15803d);}
-#posterOverlay .pv-save{background:linear-gradient(145deg,#2563eb,#1d4ed8);}
-#posterOverlay .pv-close{background:#7f1d1d;}
 
 /* ══ 🎗 ہمیشہ مفت — ویلکم پیج پر سرخ ترچھا ربن؛ سائز JS خود Hifz Pro کے ساتھ تک طے کرتا ہے (HFZ610TU018) ══ */
 .wlc-free-wrap{position:absolute;top:0;left:0;width:140px;height:140px;overflow:hidden;pointer-events:none;z-index:15;}
@@ -1946,7 +1935,7 @@ body #welcomeOverlay #wlcVerTag2{display:inline-block;margin:3px 0 0!important;f
   font-family:inherit;text-align:right;touch-action:manipulation;transition:transform .12s}
 .hh-btn:active{transform:scale(.97)}
 .hh-btn.g{--c1:#f0fbf1;--c2:#d6f0dc;--bd:#9fd6ad}.hh-btn.y{--c1:#fffbe3;--c2:#fbeeb4;--bd:#ebd070}
-.hh-btn.b{--c1:#eef7ff;--c2:#d2e7fa;--bd:#9cc7ee}.hh-btn.p{--c1:#f5f0ff;--c2:#e0d5fb;--bd:#bba7ee}
+.hh-btn.p{--c1:#f5f0ff;--c2:#e0d5fb;--bd:#bba7ee}
 .hh-bt{flex:1;min-width:0;display:flex;flex-direction:column}
 .hh-bt b{font-size:clamp(15px,4.3vw,19px);font-weight:700;line-height:1.5}
 .hh-bt small{font-size:11.5px;line-height:1.55;color:#4b5f55}
@@ -2091,7 +2080,7 @@ body #welcomeOverlay #wlcVerTag2{display:inline-block;margin:3px 0 0!important;f
 <div id="hz534" aria-hidden="true"><div class="bx"><div class="veil"></div><div class="glow"></div><div class="lp l"></div><div class="lp r"></div>
 <div class="mid"><div class="rm050"><div class="t" data-rmt="1">🌙 یکم رمضان المبارک 1448ھ</div><div class="d" dir="ltr" data-rmg="1">Mon, 8 Feb 2027</div><div class="cd" data-rmcd="1">—</div><div class="du">اللہ پاک ہمیں رمضان کی رحمتیں، برکتیں اور سعادتیں نصیب فرمائے</div></div>
 <span class="on" id="hz534on" hidden><i></i><span>Online</span></span><div class="st" hidden><b id="hz534tx"><em id="hz534pc"></em></b><div class="pb"><i id="hz534pb"></i></div></div></div>
-<div class="vsm" id="hz534vc">HFZ#093</div></div></div>
+<div class="vsm" id="hz534vc">HFZ#094</div></div></div>
 <script id="hfz050rm">
 /* HFZ0312TH052 (مالک کا حکم): یکم رمضان 1448ھ (ام القریٰ: پیر 8 فروری 2027) تک الٹی گنتی — اسپلیش اور ہوم پر */
 (function(){
@@ -3096,11 +3085,6 @@ body #welcomeOverlay #wlcVerTag2{display:inline-block;margin:3px 0 0!important;f
         <span class="hh-bi"><svg viewBox="0 0 48 48"><rect x="5" y="9" width="38" height="30" rx="8" fill="#6d4fd6"/><path d="M20 17l12 7-12 7z" fill="#fff"/></svg></span>
         <span class="hh-chev">‹</span>
       </button>
-      <button type="button" class="hh-btn b" onclick="hfzOpenPoster()">
-        <span class="hh-bt"><b>پوسٹر شیئر کریں</b><small>پرنٹ یا شیئر کے لیے پوسٹر</small></span>
-        <span class="hh-bi"><svg viewBox="0 0 48 48"><rect x="13" y="5" width="22" height="12" rx="2" fill="#fff" stroke="#2f7fcf" stroke-width="2.2"/><rect x="5" y="16" width="38" height="18" rx="5" fill="#2f7fcf"/><rect x="13" y="26" width="22" height="16" rx="2" fill="#fff" stroke="#2f7fcf" stroke-width="2.2"/><path d="M17 31h14M17 36h14" stroke="#7fb4e6" stroke-width="2" stroke-linecap="round"/><circle cx="37" cy="21" r="1.6" fill="#bfe0ff"/></svg></span>
-        <span class="hh-chev">‹</span>
-      </button>
     </div>
     <button type="button" class="hfz-home-sel" onclick="hfzOpenSelPanel()"><span>🎧</span><span>تلاوت سلیکٹ کریں<br><small>قاری، ترجمہ، سورت، پارہ، آیت سے-تک، ریپیٹ</small></span></button>
 
@@ -3198,21 +3182,10 @@ body #welcomeOverlay #wlcVerTag2{display:inline-block;margin:3px 0 0!important;f
     <div class="hh-card"><div class="hh-cap">آپ کا شیڈول اور نام صرف آپ کے فون میں محفوظ ہوتے ہیں؛ کوئی لاگ اِن یا ادائیگی درکار نہیں۔</div></div>
     <div class="hh-acts">
       <button type="button" class="hh-act" onclick="hfzCloseAccount();hfzHomeSettings()">⚙ ترتیبات</button>
-      <button type="button" class="hh-act" onclick="hfzCloseAccount();hfzHomeHelp()">🆘 HELP</button>
     </div>
   </div>
 </div>
 
-<div id="posterOverlay" onclick="if(event.target===this)hfzClosePoster()">
-  <div class="pv-wrap">
-    <img id="posterBigImg" alt="حفظ پرو کا پوسٹر">
-    <div class="pv-row">
-      <button class="pv-btn pv-share" onclick="hfzSharePoster()">📤 شیئر کریں</button>
-      <button class="pv-btn pv-save" onclick="hfzSavePoster()">⬇️ محفوظ کریں</button>
-      <button class="pv-btn pv-close" onclick="hfzClosePoster()">✕ بند</button>
-    </div>
-  </div>
-</div>
 
 <!-- منزل اوورلے — مخصوص حفاظتی آیات (شیخ الحدیث محمد زکریا رحمہ اللہ کی معروف ترتیب) -->
 <div id="manzilOverlay">
@@ -3235,7 +3208,7 @@ body #welcomeOverlay #wlcVerTag2{display:inline-block;margin:3px 0 0!important;f
   <div style="display:none" id="splashNetStatus"><span class="net-dot online" id="splashNetDot"></span><span id="splashNetLabel">آن لائن</span></div>
   <div class="status-block" style="margin-top:10px;">
     <span class="ver-pill" id="splashVerPill">Online</span>
-    <span class="ver-code" id="splashVerCode">HFZ#093</span>
+    <span class="ver-code" id="splashVerCode">HFZ#094</span>
   </div>
 </div>
 
@@ -3254,7 +3227,6 @@ body #welcomeOverlay #wlcVerTag2{display:inline-block;margin:3px 0 0!important;f
       <span id="timerCountdown">--:--</span>
     </div>
     <span class="pdot" id="pdot"></span>
-    <button type="button" onclick="openHelpDesk()" title="HELP" style="background:none;border:0;padding:0;cursor:pointer;flex:0 0 auto;display:inline-flex;align-items:center"><span class="pbthd-sos"></span></button>
     <div class="unified-share-wrap tb-share-wrap">
       <button class="tb-share-btn-lg" onclick="toggleShareMenu()">
         <svg viewBox="0 0 24 24" width="19" height="19" fill="currentColor"><path d="M18 16.08c-.76 0-1.44.3-1.96.77L8.91 12.7c.05-.23.09-.46.09-.7s-.04-.47-.09-.7l7.05-4.11c.54.5 1.25.81 2.04.81 1.66 0 3-1.34 3-3s-1.34-3-3-3-3 1.34-3 3c0 .24.04.47.09.7L8.04 9.81C7.5 9.31 6.79 9 6 9c-1.66 0-3 1.34-3 3s1.34 3 3 3c.79 0 1.5-.31 2.04-.81l7.12 4.16c-.05.21-.08.43-.08.65 0 1.61 1.31 2.92 2.92 2.92s2.92-1.31 2.92-2.92-1.31-2.92-2.92-2.92z"/></svg>
@@ -7063,9 +7035,9 @@ function plOnEnded(){
 // ── ورژن کوڈ کا قاعدہ (مالک کی ہدایت): HFZ + تاریخ + مہینہ + دن کے دو حروف + تین ہندسوں کا سیریل ──
 //    مثال: HFZ610TU018 = 6 اکتوبر، منگل (TU)، سیریل 012 — اگلا ورژن 013، پھر 014، 015… (سیریل کبھی دوبارہ شروع نہیں ہوتا)
 //    دن: MO پیر، TU منگل، WE بدھ، TH جمعرات، FR جمعہ، SA ہفتہ، SU اتوار — زِپ کا نام بھی یہی: HFZ610TU018.zip
-const APP_VERSION='HFZ#093';
-const UPDATE_NOTE='🎧 مدد کے ہر بٹن، پیغام اور شیئر ہونے والے میسج میں اب ایک ہی نام: «HELP»۔';
-const APP_VERSION_DISPLAY='HFZ#093';
+const APP_VERSION='HFZ#094';
+const UPDATE_NOTE='🧹 ایپ شیئر اور HELP کے بٹن اب صرف ایک ہی جگہ: دائیں کنارے پر عین درمیان۔ سیٹنگ، مینیو اور باقی ہر جگہ سے ہٹا دیے۔';
+const APP_VERSION_DISPLAY='HFZ#094';
 
 // ══ ONLINE / OFFLINE INDICATOR + VERSION BADGE ══
 function updateNetStatus(){
@@ -7121,6 +7093,7 @@ async function _hfzPosterFile(){
   const b=await r.blob();
   return new File([b],'Hifz-Pro-Poster.png',{type:b.type||'image/png'});
 }
+/* کنارے کا شیئر بٹن (help/widget.js، NATIVE) یہی چلاتا ہے */
 async function hfzSharePoster(){
   try{cancelWlcAutoStart();}catch(e){}
   let file=null;
@@ -7144,12 +7117,6 @@ async function hfzSavePoster(){
     showToast('⬇️ پوسٹر فون میں محفوظ ہو گیا');
   }catch(e){showToast('پوسٹر ابھی دستیاب نہیں — ایک بار انٹرنیٹ کے ساتھ ایپ کھولیں');}
 }
-function hfzOpenPoster(){
-  try{cancelWlcAutoStart();}catch(e){}
-  const o=document.getElementById('posterOverlay'),im=document.getElementById('posterBigImg');
-  if(!o||!im)return;im.src=HFZ_POSTER_URL;o.classList.add('open');
-}
-function hfzClosePoster(){const o=document.getElementById('posterOverlay');if(o)o.classList.remove('open');}
 // ویلکم پیج پر اسکرول/چھونے سے بھی خودکار آغاز رک جائے (تاکہ پوسٹر آرام سے دیکھا جا سکے)
 document.addEventListener('DOMContentLoaded',()=>{
   const wl=document.getElementById('welcomeOverlay');if(!wl)return;
@@ -7572,7 +7539,7 @@ var VT=(function(){
   function setSize(s){P.size=Math.max(MIN_S,Math.min(MAX_S,Math.round(s)));place();saveP();syncSet();}
   function syncSet(){var sz=document.getElementById('vtSize');if(sz)sz.value=P.size;}
   function syncLang(){[].forEach.call(document.querySelectorAll('.vt-langs button'),function(b){b.classList.toggle('on',b.dataset.l===P.lang);});}
-  var HIDE_IDS=['welcomeOverlay','pickerOverlay','manzilOverlay','cardPreviewOverlay','vleOverlay','wlcEditOverlay','posterOverlay','hfzClosedBox','hfzResumeBox','splash'];
+  var HIDE_IDS=['welcomeOverlay','pickerOverlay','manzilOverlay','cardPreviewOverlay','vleOverlay','wlcEditOverlay','hfzClosedBox','hfzResumeBox','splash'];
   function shown(id){var el=document.getElementById(id);if(!el)return false;var cs=getComputedStyle(el);return cs.display!=='none'&&cs.visibility!=='hidden'&&cs.opacity!=='0';}
   var lastZ=1;
   function vis(){
@@ -8382,9 +8349,6 @@ if('serviceWorker' in navigator){
   window.hfzCloseAccount=function(){$('hhAccPg').classList.remove('open');};
 
   /* ── نیویگیشن ── */
-  window.hfzHomeHelp=function(){
-    if(typeof openHelpDesk==='function')openHelpDesk();else toast('🆘 HELP لوڈ ہو رہا ہے — انٹرنیٹ چیک کر کے دوبارہ دبائیں');
-  };
   window.hfzHomeSettings=function(){try{openSettings();}catch(e){toast('ترتیبات ابھی نہیں کھل سکیں');}};
   window.hfzHomeTop=function(){var w=$('welcomeOverlay');if(w)w.scrollTo({top:0,behavior:'smooth'});};
 
@@ -8396,7 +8360,7 @@ if('serviceWorker' in navigator){
 })();
 </script>
 
-<script src="https://pbtcodelabs-pbt.github.io/help/widget.js" data-app="hafiz-musab-app" data-ver="HFZ#093" defer></script> <!-- 🆘 HFZ0511TH042: PBT Help Desk -->
+<script src="https://pbtcodelabs-pbt.github.io/help/widget.js" data-app="hafiz-musab-app" data-ver="HFZ#094" defer></script> <!-- 🆘 HFZ0511TH042: PBT Help Desk -->
 <!-- HFZ0312TH052 (#528): ہوم کا نیا ڈیزائن — چار بٹن ایک قطار، خوش آمدید، شیڈول کی پٹی، اصل گنتی -->
 <style id="hfz528css">
 .hh-home .hh-head{padding-bottom:10px!important}
@@ -8406,9 +8370,9 @@ if('serviceWorker' in navigator){
 .hh-home .hh-wel span{display:block;margin-top:2px;font-size:10.5px;line-height:1.65;color:#0b3d2e;text-shadow:0 0 4px #fff,0 0 6px #fff}
 .hh-home .hh-free{z-index:4}
 .hh-home .hh-video{margin-top:8px!important;padding-top:6px!important;padding-bottom:6px!important}
-.hh-home .hh-grid{grid-template-columns:repeat(4,1fr)!important;gap:6px!important;margin:10px 8px 0!important}
+.hh-home .hh-grid{grid-template-columns:repeat(3,1fr)!important;gap:6px!important;margin:10px 8px 0!important}
 .hh-home .hh-btn{flex-direction:column-reverse!important;justify-content:center;gap:3px!important;min-height:86px!important;padding:7px 3px 6px!important;border-radius:15px!important;text-align:center}
-.hh-home .hh-btn.p{order:1}.hh-home .hh-btn.b{order:2}.hh-home .hh-btn.g{order:3}.hh-home .hh-btn.y{order:4}
+.hh-home .hh-btn.p{order:1}.hh-home .hh-btn.g{order:3}.hh-home .hh-btn.y{order:4}
 .hh-home .hh-bi{width:34px!important;height:30px!important;padding:0!important;border:0!important}
 .hh-home .hh-bi svg{width:30px;height:30px}
 .hh-home .hh-bt{align-items:center;flex:none!important}
